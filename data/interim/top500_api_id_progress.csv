@@ -366,34 +366,34 @@ rank,player_id,name,age_list,nationality_list,club_list,club_id,market_value_eur
 365,1045972,Mario Dorgeles,22,Elfenbeinküste,SC Braga,1075,10000000,Mittelfeld,2004,Midfielder,mario dorgeles,dorgeles,m dorgeles,380434.0,M. Dorgeles,matched
 366,875337,Demir Ege Tıknaz,22,Türkei,SC Braga,1075,10000000,Mittelfeld,2004,Midfielder,demir ege tiknaz,tiknaz,d tiknaz,,,unmatched
 367,957241,Elijah Dijkstra,20,Niederlande|Curacao,AZ Alkmaar,1090,10000000,Abwehr,2006,Defender,elijah dijkstra,dijkstra,e dijkstra,370475.0,E. Dijkstra,matched
-368,1121298,Juma Bah,20,Sierra Leone,FC Augsburg,167,10000000,Abwehr,2006,Defender,juma bah,bah,j bah,,,pending
-369,932187,Sascha Britschgi,20,Schweiz|Kamerun,Parma Calcio 1913,130,10000000,Abwehr,2006,Defender,sascha britschgi,britschgi,s britschgi,,,pending
-370,997947,Otávio,20,Brasilien,EC Cruzeiro Belo Horizonte,609,10000000,Torwart,2005,Goalkeeper,otavio,otavio,o otavio,,,pending
-371,680218,Matthieu Epolo,21,DR Kongo|Belgien,Standard Lüttich,3057,10000000,Torwart,2005,Goalkeeper,matthieu epolo,epolo,m epolo,,,pending
-372,800946,Dennis Seimen,20,Deutschland|Rumänien,VfB Stuttgart,79,10000000,Torwart,2005,Goalkeeper,dennis seimen,seimen,d seimen,,,pending
-373,865414,Kirill Glebov,21,Russland,ZSKA Moskau,2410,10000000,Sturm,2005,Attacker,kirill glebov,glebov,k glebov,,,pending
-374,1236853,Edmund Baidoo,20,Ghana,FC Red Bull Salzburg,409,10000000,Sturm,2006,Attacker,edmund baidoo,baidoo,e baidoo,,,pending
-375,916623,Keisuke Goto,21,Japan,SC Freiburg,60,10000000,Sturm,2005,Attacker,keisuke goto,goto,k goto,,,pending
-376,967319,Romain Esse,21,England|Elfenbeinküste,FC Millwall,1028,10000000,Sturm,2005,Attacker,romain esse,esse,r esse,,,pending
-377,955281,Nhoa Sangui,20,Frankreich|Kongo,Paris FC,10004,10000000,Abwehr,2006,Defender,nhoa sangui,sangui,n sangui,,,pending
-378,1081219,Othmane Maamma,21,Marokko|Frankreich,FC Watford,1010,10000000,Sturm,2005,Attacker,othmane maamma,maamma,o maamma,,,pending
-379,1047280,Divine Mukasa,19,England|Litauen,West Ham United,379,10000000,Mittelfeld,2007,Midfielder,divine mukasa,mukasa,d mukasa,,,pending
-380,952771,Adem Avdic,19,Serbien,Roter Stern Belgrad,159,10000000,Abwehr,2007,Defender,adem avdic,avdic,a avdic,,,pending
-381,1231993,Adrian Lahdo,18,Schweden|Libanon,Como 1907,1047,10000000,Mittelfeld,2007,Midfielder,adrian lahdo,lahdo,a lahdo,,,pending
-382,1074990,Luca Reggiani,18,Italien,Borussia Dortmund,16,10000000,Abwehr,2008,Defender,luca reggiani,reggiani,l reggiani,,,pending
-383,1134199,Daniel Banjaqui,18,Portugal|Guinea-Bissau,Benfica Lissabon,294,10000000,Abwehr,2008,Defender,daniel banjaqui,banjaqui,d banjaqui,,,pending
-384,984964,Niccolò Fortini,20,Italien,FC Turin,416,10000000,Abwehr,2006,Defender,niccolo fortini,fortini,n fortini,,,pending
-385,925862,Esmir Bajraktarević,21,Bosnien-Herzegowina|Vereinigte Staaten,PSV Eindhoven,383,10000000,Sturm,2005,Attacker,esmir bajraktarevic,bajraktarevic,e bajraktarevic,,,pending
-386,955263,Kévin Pedro,20,DR Kongo|Frankreich,AS Saint-Étienne,618,10000000,Abwehr,2006,Defender,kevin pedro,pedro,k pedro,,,pending
-387,745461,Luca Koleosho,22,Italien|Vereinigte Staaten,Paris FC,10004,10000000,Sturm,2004,Attacker,luca koleosho,koleosho,l koleosho,,,pending
-388,1063292,Deniz Gül,22,Türkei|Schweden,Galatasaray,141,10000000,Sturm,2004,Attacker,deniz gul,gul,d gul,,,pending
-389,1297673,Believe Munongo,17,Frankreich|DR Kongo,FC Metz,347,10000000,Mittelfeld,2009,Midfielder,believe munongo,munongo,b munongo,,,pending
-390,1056966,Peio Canales,21,Spanien,Athletic Bilbao,621,10000000,Mittelfeld,2005,Midfielder,peio canales,canales,p canales,,,pending
-391,1009732,Cavan Sullivan,17,Vereinigte Staaten|Deutschland,Philadelphia Union,25467,10000000,Mittelfeld,2009,Midfielder,cavan sullivan,sullivan,c sullivan,,,pending
-392,744728,Arijon Ibrahimovic,20,Deutschland|Kosovo,FC Augsburg,167,10000000,Mittelfeld,2005,Midfielder,arijon ibrahimovic,ibrahimovic,a ibrahimovic,,,pending
-393,923535,Jens Hjertø-Dahl,21,Norwegen,Hull City,3008,10000000,Mittelfeld,2005,Midfielder,jens hjert dahl,dahl,j dahl,,,pending
-394,889435,Obed Vargas,21,Mexiko|Spanien,Atlético Madrid,13,10000000,Mittelfeld,2005,Midfielder,obed vargas,vargas,o vargas,,,pending
-395,743387,Stanis Idumbo,21,DR Kongo|Belgien,AS Monaco,162,10000000,Mittelfeld,2005,Midfielder,stanis idumbo,idumbo,s idumbo,,,pending
+368,1121298,Juma Bah,20,Sierra Leone,FC Augsburg,167,10000000,Abwehr,2006,Defender,juma bah,bah,j bah,,,unmatched
+369,932187,Sascha Britschgi,20,Schweiz|Kamerun,Parma Calcio 1913,130,10000000,Abwehr,2006,Defender,sascha britschgi,britschgi,s britschgi,499380.0,S. Britschgi,matched
+370,997947,Otávio,20,Brasilien,EC Cruzeiro Belo Horizonte,609,10000000,Torwart,2005,Goalkeeper,otavio,otavio,o otavio,360306.0,Otávio Eleodoro Rezende Costa,matched
+371,680218,Matthieu Epolo,21,DR Kongo|Belgien,Standard Lüttich,3057,10000000,Torwart,2005,Goalkeeper,matthieu epolo,epolo,m epolo,314509.0,M. Epolo,matched
+372,800946,Dennis Seimen,20,Deutschland|Rumänien,VfB Stuttgart,79,10000000,Torwart,2005,Goalkeeper,dennis seimen,seimen,d seimen,327993.0,D. Seimen,matched
+373,865414,Kirill Glebov,21,Russland,ZSKA Moskau,2410,10000000,Sturm,2005,Attacker,kirill glebov,glebov,k glebov,,,unmatched
+374,1236853,Edmund Baidoo,20,Ghana,FC Red Bull Salzburg,409,10000000,Sturm,2006,Attacker,edmund baidoo,baidoo,e baidoo,,,unmatched
+375,916623,Keisuke Goto,21,Japan,SC Freiburg,60,10000000,Sturm,2005,Attacker,keisuke goto,goto,k goto,375930.0,K. Goto,matched
+376,967319,Romain Esse,21,England|Elfenbeinküste,FC Millwall,1028,10000000,Sturm,2005,Attacker,romain esse,esse,r esse,,,unmatched
+377,955281,Nhoa Sangui,20,Frankreich|Kongo,Paris FC,10004,10000000,Abwehr,2006,Defender,nhoa sangui,sangui,n sangui,389322.0,N. Sangui,matched
+378,1081219,Othmane Maamma,21,Marokko|Frankreich,FC Watford,1010,10000000,Sturm,2005,Attacker,othmane maamma,maamma,o maamma,399906.0,O. Maamma,matched
+379,1047280,Divine Mukasa,19,England|Litauen,West Ham United,379,10000000,Mittelfeld,2007,Midfielder,divine mukasa,mukasa,d mukasa,380681.0,D. Mukasa,matched
+380,952771,Adem Avdic,19,Serbien,Roter Stern Belgrad,159,10000000,Abwehr,2007,Defender,adem avdic,avdic,a avdic,448027.0,A. Avdić,matched
+381,1231993,Adrian Lahdo,18,Schweden|Libanon,Como 1907,1047,10000000,Mittelfeld,2007,Midfielder,adrian lahdo,lahdo,a lahdo,459029.0,A. Lahdo,matched
+382,1074990,Luca Reggiani,18,Italien,Borussia Dortmund,16,10000000,Abwehr,2008,Defender,luca reggiani,reggiani,l reggiani,480754.0,L. Reggiani,matched
+383,1134199,Daniel Banjaqui,18,Portugal|Guinea-Bissau,Benfica Lissabon,294,10000000,Abwehr,2008,Defender,daniel banjaqui,banjaqui,d banjaqui,514215.0,Daniel Banjaqui,matched
+384,984964,Niccolò Fortini,20,Italien,FC Turin,416,10000000,Abwehr,2006,Defender,niccolo fortini,fortini,n fortini,437093.0,N. Fortini,matched
+385,925862,Esmir Bajraktarević,21,Bosnien-Herzegowina|Vereinigte Staaten,PSV Eindhoven,383,10000000,Sturm,2005,Attacker,esmir bajraktarevic,bajraktarevic,e bajraktarevic,329409.0,E. Bajraktarevic,matched
+386,955263,Kévin Pedro,20,DR Kongo|Frankreich,AS Saint-Étienne,618,10000000,Abwehr,2006,Defender,kevin pedro,pedro,k pedro,,,unmatched
+387,745461,Luca Koleosho,22,Italien|Vereinigte Staaten,Paris FC,10004,10000000,Sturm,2004,Attacker,luca koleosho,koleosho,l koleosho,,,unmatched
+388,1063292,Deniz Gül,22,Türkei|Schweden,Galatasaray,141,10000000,Sturm,2004,Attacker,deniz gul,gul,d gul,,,unmatched
+389,1297673,Believe Munongo,17,Frankreich|DR Kongo,FC Metz,347,10000000,Mittelfeld,2009,Midfielder,believe munongo,munongo,b munongo,514248.0,B. Munongo,matched
+390,1056966,Peio Canales,21,Spanien,Athletic Bilbao,621,10000000,Mittelfeld,2005,Midfielder,peio canales,canales,p canales,437643.0,Peio Canales,matched
+391,1009732,Cavan Sullivan,17,Vereinigte Staaten|Deutschland,Philadelphia Union,25467,10000000,Mittelfeld,2009,Midfielder,cavan sullivan,sullivan,c sullivan,330514.0,C. O'Sullivan,matched
+392,744728,Arijon Ibrahimovic,20,Deutschland|Kosovo,FC Augsburg,167,10000000,Mittelfeld,2005,Midfielder,arijon ibrahimovic,ibrahimovic,a ibrahimovic,327897.0,A. Ibrahimović,matched
+393,923535,Jens Hjertø-Dahl,21,Norwegen,Hull City,3008,10000000,Mittelfeld,2005,Midfielder,jens hjert dahl,dahl,j dahl,396407.0,J. Hjertø-Dahl,matched
+394,889435,Obed Vargas,21,Mexiko|Spanien,Atlético Madrid,13,10000000,Mittelfeld,2005,Midfielder,obed vargas,vargas,o vargas,313383.0,O. Vargas,matched
+395,743387,Stanis Idumbo,21,DR Kongo|Belgien,AS Monaco,162,10000000,Mittelfeld,2005,Midfielder,stanis idumbo,idumbo,s idumbo,340152.0,S. Idumbo-Muzambo,matched
 396,1236677,Milton Delgado,21,Argentinien,CA Boca Juniors,189,10000000,Mittelfeld,2005,Midfielder,milton delgado,delgado,m delgado,,,pending
 397,799993,Ayoube Amaimouni-Echghouyab,21,Marokko|Spanien,Eintracht Frankfurt,24,10000000,Sturm,2004,Attacker,ayoube amaimouni echghouyab,echghouyab,a echghouyab,,,pending
 398,780817,Chupe,22,Spanien,FC Málaga,1084,10000000,Sturm,2004,Attacker,chupe,chupe,c chupe,,,pending
