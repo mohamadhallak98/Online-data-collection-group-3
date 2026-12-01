@@ -1,0 +1,501 @@
+rank,player_id,name,age_list,nationality_list,club_list,club_id,market_value_eur,position_group,birth_year_filter
+1,937958,Lamine Yamal,19,Spanien,FC Barcelona,131,220000000,Sturm,2007
+2,670681,João Neves,22,Portugal,Paris Saint-Germain,583,140000000,Mittelfeld,2004
+3,1390649,Yan Diomande,20,Elfenbeinküste,Real Madrid,418,120000000,Sturm,2006
+4,914562,Désiré Doué,21,Frankreich|Elfenbeinküste,Paris Saint-Germain,583,120000000,Sturm,2005
+5,861410,Arda Güler,21,Türkei,Real Madrid,418,100000000,Mittelfeld,2005
+6,962110,Pau Cubarsí,19,Spanien,FC Barcelona,131,100000000,Abwehr,2007
+7,792380,Aleksandar Pavlovic,22,Deutschland|Serbien,FC Bayern München,27,90000000,Mittelfeld,2004
+8,1097139,Ayyoub Bouaddi,19,Marokko|Frankreich,Manchester City,281,90000000,Mittelfeld,2007
+9,810092,Warren Zaïre-Emery,20,Frankreich|Martinique,Paris Saint-Germain,583,80000000,Mittelfeld,2006
+10,948294,Nico Paz,22,Argentinien|Spanien,Como 1907,1047,80000000,Mittelfeld,2004
+11,1056993,Estêvão,19,Brasilien,FC Chelsea,631,80000000,Sturm,2007
+12,845654,Kenan Yıldız,21,Türkei|Deutschland,Juventus Turin,506,75000000,Sturm,2005
+13,744149,Adam Wharton,22,England,Crystal Palace,873,75000000,Mittelfeld,2004
+14,820374,Kobbie Mainoo,21,England|Ghana,Manchester United,985,75000000,Mittelfeld,2005
+15,743413,Nico O'Reilly,21,England|Jamaika,Manchester City,281,70000000,Abwehr,2005
+16,880245,Mateus Fernandes,22,Portugal,Tottenham Hotspur,148,70000000,Mittelfeld,2004
+17,955357,Junior Kroupi,20,Frankreich|Portugal,AFC Bournemouth,989,70000000,Sturm,2006
+18,973085,Carlos Baleba,22,Kamerun,Manchester United,985,65000000,Mittelfeld,2004
+19,892160,Luka Vuskovic,19,Kroatien,Brighton & Hove Albion,1237,65000000,Abwehr,2007
+20,927353,Johan Manzambi,21,Schweiz,Aston Villa,405,65000000,Mittelfeld,2005
+21,890721,Myles Lewis-Skelly,20,England|Barbados,FC Arsenal,11,65000000,Mittelfeld,2006
+22,1004301,Jérémy Jacquet,21,Frankreich|Guadeloupe,FC Liverpool,31,65000000,Abwehr,2005
+23,890290,Dean Huijsen,21,Spanien|Niederlande,Real Madrid,418,60000000,Abwehr,2005
+24,1075147,Lennart Karl,18,Deutschland,FC Bayern München,27,60000000,Mittelfeld,2008
+25,1012564,Rayan,20,Brasilien,AFC Bournemouth,989,60000000,Sturm,2006
+26,918969,Lamine Camara,22,Senegal,AS Monaco,162,55000000,Mittelfeld,2004
+27,670858,Lewis Hall,22,England,Newcastle United,762,55000000,Abwehr,2004
+28,724129,Matias Fernandez-Pardo,21,Belgien|Spanien,Newcastle United,762,55000000,Sturm,2005
+29,1012534,Yankuba Minteh,22,Gambia,Brighton & Hove Albion,1237,55000000,Sturm,2004
+30,1185888,Ibrahim Mbaye,18,Senegal|Frankreich,Aston Villa,405,50000000,Sturm,2008
+31,1187629,Max Dowman,16,England,FC Arsenal,11,50000000,Sturm,2009
+32,926993,Victor Froholdt,20,Dänemark,FC Porto,720,50000000,Mittelfeld,2006
+33,743591,Sávio,22,Brasilien,Tottenham Hotspur,148,50000000,Sturm,2004
+34,905011,Ibrahim Maza,21,Algerien|Deutschland,Bayer 04 Leverkusen,15,50000000,Mittelfeld,2005
+35,930781,Pio Esposito,21,Italien,Inter Mailand,46,50000000,Sturm,2005
+36,1067904,Bazoumana Touré,20,Elfenbeinküste,Newcastle United,762,50000000,Sturm,2006
+37,1108466,Rio Ngumoha,18,England|Nigeria,FC Liverpool,31,50000000,Sturm,2008
+38,1168219,Said El Mala,20,Deutschland,1.FC Köln,3,50000000,Sturm,2006
+39,763079,Abdukodir Khusanov,22,Usbekistan,Manchester City,281,50000000,Abwehr,2004
+40,894914,Antonio Nusa,21,Norwegen|Nigeria,RB Leipzig,23826,45000000,Sturm,2005
+41,1057316,Franco Mastantuono,19,Argentinien|Italien,AC Florenz,430,45000000,Sturm,2007
+42,655006,Diego Moreira,22,Belgien|Portugal,AC Mailand,5,45000000,Mittelfeld,2004
+43,816585,Can Uzun,21,Türkei|Deutschland,Eintracht Frankfurt,24,45000000,Mittelfeld,2005
+44,904802,Jorrel Hato,20,Niederlande|Curacao,FC Chelsea,631,45000000,Abwehr,2006
+45,743600,Andrey Santos,22,Brasilien,Manchester United,985,45000000,Mittelfeld,2004
+46,923831,Leny Yoro,21,Frankreich|Elfenbeinküste,Manchester United,985,45000000,Abwehr,2005
+47,948278,Jacobo Ramón,21,Spanien,Como 1907,1047,45000000,Abwehr,2005
+48,895937,Marco Palestra,21,Italien,FC Chelsea,631,45000000,Abwehr,2005
+49,822959,Tom Bischof,21,Deutschland,FC Bayern München,27,45000000,Mittelfeld,2005
+50,1138758,Geovany Quenda,19,Portugal|Guinea-Bissau,FC Chelsea,631,42000000,Sturm,2007
+51,974982,Ousmane Diomande,22,Elfenbeinküste,Nottingham Forest,703,42000000,Abwehr,2003
+52,727089,Noah Sadiki,21,DR Kongo|Belgien,AFC Sunderland,289,40000000,Mittelfeld,2004
+53,849410,Valentín Barco,22,Argentinien,FC Chelsea,631,40000000,Mittelfeld,2004
+54,646750,Cristhian Mosquera,22,Spanien|Kolumbien,FC Arsenal,11,40000000,Abwehr,2004
+55,823486,Michael Kayode,22,Italien|Nigeria,FC Brentford,1148,40000000,Abwehr,2004
+56,1077175,Honest Ahanor,18,Italien|Nigeria,Crystal Palace,873,40000000,Abwehr,2008
+57,1060087,Charalampos Kostoulas,19,Griechenland,Brighton & Hove Albion,1237,40000000,Sturm,2007
+58,991268,Samu Aghehowa,22,Spanien|Nigeria,FC Porto,720,40000000,Sturm,2004
+59,796297,Jobe Bellingham,21,England|Irland,Borussia Dortmund,16,40000000,Mittelfeld,2005
+60,903693,Senny Mayulu,20,Frankreich|DR Kongo,Paris Saint-Germain,583,40000000,Mittelfeld,2006
+61,866246,Lucas Bergvall,20,Schweden,Tottenham Hotspur,148,40000000,Mittelfeld,2006
+62,670103,Andreas Schjelderup,22,Norwegen,Benfica Lissabon,294,40000000,Sturm,2004
+63,1018920,Marc Bernal,19,Spanien,FC Barcelona,131,40000000,Mittelfeld,2007
+64,1011131,Josh King,19,England,FC Fulham,931,40000000,Mittelfeld,2007
+65,748804,Mika Godts,21,Belgien,Paris Saint-Germain,583,40000000,Sturm,2005
+66,1063338,Carlos Espí,21,Spanien,Real Madrid,418,40000000,Sturm,2005
+67,1364454,Christian Kofane,20,Kamerun,Bayer 04 Leverkusen,15,40000000,Sturm,2006
+68,1000674,Gianluca Prestianni,20,Argentinien|Italien,Benfica Lissabon,294,40000000,Sturm,2006
+69,971570,Endrick,20,Brasilien,Real Madrid,418,40000000,Sturm,2006
+70,957653,Rodrigo Mora,19,Portugal,AS Rom,12,38000000,Mittelfeld,2007
+71,943837,Vitor Roque,21,Brasilien,SE Palmeiras São Paulo,1023,38000000,Sturm,2005
+72,571604,Giorgio Scalvini,22,Italien,Atalanta Bergamo,800,38000000,Abwehr,2003
+73,1061282,Assane Diao,21,Senegal|Spanien,Como 1907,1047,35000000,Sturm,2005
+74,654982,Bilal El Khannouss,22,Marokko|Belgien,VfB Stuttgart,79,35000000,Mittelfeld,2004
+75,876631,Habib Diarra,22,Senegal|Frankreich,AFC Sunderland,289,35000000,Mittelfeld,2004
+76,990148,Konstantinos Karetsas,19,Griechenland|Belgien,Borussia Dortmund,16,35000000,Mittelfeld,2007
+77,890719,Ethan Nwaneri,19,England|Nigeria,Borussia Dortmund,16,35000000,Mittelfeld,2007
+78,922693,Archie Gray,20,England|Schottland,Tottenham Hotspur,148,35000000,Abwehr,2006
+79,924117,Finn Jeltsch,20,Deutschland,VfB Stuttgart,79,35000000,Abwehr,2006
+80,1111589,El Hadji Malick Diouf,21,Senegal,FC Brentford,1148,35000000,Abwehr,2004
+81,867688,Jack Hinshelwood,21,England,Brighton & Hove Albion,1237,35000000,Mittelfeld,2005
+82,935230,Gonzalo García,22,Spanien,FC Fulham,931,35000000,Sturm,2004
+83,1006411,Jaydee Canvot,20,Frankreich|Senegal,Crystal Palace,873,35000000,Abwehr,2006
+84,717329,Nicolò Tresoldi,22,Deutschland|Italien,Club Brügge,2282,35000000,Sturm,2004
+85,926952,Patrick Dorgu,22,Dänemark|Nigeria,Manchester United,985,35000000,Sturm,2004
+86,893661,Joel Ordóñez,22,Ecuador,Club Brügge,2282,33000000,Abwehr,2004
+87,780136,Aleksandar Stanković,21,Serbien|Italien,Inter Mailand,46,32000000,Mittelfeld,2005
+88,929994,Kerim Alajbegovic,19,Bosnien-Herzegowina|Deutschland,Juventus Turin,506,32000000,Sturm,2007
+89,717411,Yegor Yarmolyuk,22,Ukraine,FC Brentford,1148,32000000,Mittelfeld,2004
+90,849520,Santiago Castro,22,Argentinien|Italien,AS Rom,12,32000000,Sturm,2004
+91,922769,Lewis Miley,20,England,Newcastle United,762,30000000,Mittelfeld,2006
+92,1107733,Harrison Armstrong,19,England,FC Everton,29,30000000,Mittelfeld,2007
+93,1020191,Ismaëlo Ganiou,21,Frankreich|Burkina Faso,RC Lens,826,30000000,Abwehr,2005
+94,1078163,Ayden Heaven,20,England|Ghana,Manchester United,985,30000000,Abwehr,2006
+95,1004708,Josh Acheampong,20,England|Ghana,FC Chelsea,631,30000000,Abwehr,2006
+96,743515,Robin Risser,21,Frankreich,RC Lens,826,30000000,Torwart,2004
+97,952282,Afonso Moreira,21,Portugal,Bayer 04 Leverkusen,15,30000000,Sturm,2005
+98,660867,Julio Enciso,22,Paraguay,Ipswich Town,677,30000000,Mittelfeld,2004
+99,667457,Leon Avdullahu,22,Kosovo|Schweiz,TSG 1899 Hoffenheim,533,30000000,Mittelfeld,2004
+100,1190411,Jesús Rodríguez,21,Spanien,Como 1907,1047,30000000,Sturm,2005
+101,743386,Malick Fofana,21,Belgien|Guinea,AFC Sunderland,289,30000000,Sturm,2005
+102,1082631,Allan,22,Brasilien,Manchester City,281,30000000,Sturm,2004
+103,813137,Niccolò Pisilli,22,Italien,AS Rom,12,30000000,Mittelfeld,2004
+104,1005575,Vitor Reis,20,Brasilien,Manchester City,281,30000000,Abwehr,2006
+105,997903,Givairo Read,20,Niederlande|Suriname,Feyenoord Rotterdam,234,30000000,Abwehr,2006
+106,1004725,William Gomes,20,Brasilien,FC Porto,720,30000000,Sturm,2006
+107,1279526,Christ Inao Oulaï,20,Elfenbeinküste,AC Florenz,430,28000000,Mittelfeld,2006
+108,1084638,Karim Coulibaly,19,Deutschland|Elfenbeinküste,Racing Straßburg,667,28000000,Abwehr,2007
+109,720286,Aleksey Batrakov,21,Russland,Galatasaray,141,28000000,Mittelfeld,2005
+110,700106,Brajan Gruda,22,Deutschland|Albanien,RB Leipzig,23826,28000000,Mittelfeld,2004
+111,1075577,Joane Gadou,19,Frankreich|Elfenbeinküste,Borussia Dortmund,16,28000000,Abwehr,2007
+112,981196,Joaquin Seys,21,Belgien,Club Brügge,2282,27000000,Abwehr,2005
+113,1105541,Nathan De Cat,18,Belgien,TSG 1899 Hoffenheim,533,27000000,Mittelfeld,2008
+114,947411,Chris Rigg,19,England,AFC Sunderland,289,25000000,Mittelfeld,2007
+115,655217,Samson Baidoo,22,Österreich,RC Lens,826,25000000,Abwehr,2004
+116,859035,Kees Smit,20,Niederlande,AZ Alkmaar,1090,25000000,Mittelfeld,2006
+117,1162012,Oskar Pietuszewski,18,Polen,FC Porto,720,25000000,Sturm,2008
+118,651580,Matvey Kislyak,21,Russland,ZSKA Moskau,2410,25000000,Mittelfeld,2005
+119,743599,Emersonn,22,Brasilien,Ipswich Town,677,25000000,Sturm,2004
+120,743384,Chemsdine Talbi,21,Marokko|Belgien,AFC Sunderland,289,25000000,Sturm,2005
+121,1018912,Xavi Espart,19,Spanien,FC Barcelona,131,25000000,Abwehr,2007
+122,939964,Jean-Mattéo Bahoya,21,Frankreich|Kamerun,Leeds United,399,25000000,Sturm,2005
+123,628451,Roméo Lavia,22,Belgien|Ghana,FC Chelsea,631,25000000,Mittelfeld,2004
+124,646740,Gavi,22,Spanien,FC Barcelona,131,25000000,Mittelfeld,2004
+125,984096,Jair Cunha,21,Brasilien,Nottingham Forest,703,25000000,Abwehr,2005
+126,1155723,Gilberto Mora,18,Mexiko,Club Tijuana,13353,25000000,Mittelfeld,2008
+127,1073632,Vasilije Kostov,18,Serbien,Roter Stern Belgrad,159,25000000,Mittelfeld,2008
+128,975347,Aladji Bamba,20,Frankreich|Guinea,Newcastle United,762,25000000,Mittelfeld,2006
+129,1421433,Zadok Yohanna,19,Nigeria,Brighton & Hove Albion,1237,25000000,Sturm,2007
+130,670882,Jamie Gittens,22,England|Barbados,FC Chelsea,631,25000000,Sturm,2004
+131,1018938,Jon Martín,20,Spanien,Real Sociedad San Sebastián,681,25000000,Abwehr,2006
+132,1191444,Dayann Méthalie,20,Frankreich|Martinique,AFC Sunderland,289,25000000,Abwehr,2006
+133,1029227,Breno Bidon,21,Brasilien|Italien,Corinthians São Paulo,199,25000000,Mittelfeld,2005
+134,701057,Rico Lewis,22,England|Jamaika,Manchester City,281,25000000,Abwehr,2004
+135,936874,Tyrique George,20,England|Nigeria,FC Everton,29,25000000,Sturm,2006
+136,1086619,Giovanni Leoni,19,Italien,FC Liverpool,31,25000000,Abwehr,2006
+137,834397,Mike Penders,21,Belgien,FC Chelsea,631,25000000,Torwart,2005
+138,923945,Noahkai Banks,19,Deutschland|Vereinigte Staaten,FC Augsburg,167,25000000,Abwehr,2006
+139,819636,Dzenan Pejcinovic,21,Deutschland|Montenegro,VfB Stuttgart,79,25000000,Sturm,2005
+140,948279,Chema Andrés,21,Spanien,Brighton & Hove Albion,1237,24000000,Mittelfeld,2005
+141,945021,Anan Khalaili,22,Israel,Crystal Palace,873,23000000,Abwehr,2004
+142,931838,Hugo Larsson,22,Schweden,FC Fulham,931,23000000,Mittelfeld,2004
+143,1230661,Mateus Mané,19,Portugal|England,Wolverhampton Wanderers,543,23000000,Sturm,2007
+144,742451,Carlos Forbs,22,Portugal|Guinea-Bissau,Club Brügge,2282,23000000,Sturm,2004
+145,864121,Abdul Fatawu,22,Ghana,Ipswich Town,677,23000000,Sturm,2004
+146,1111063,Sean Steur,18,Niederlande,Newcastle United,762,22000000,Mittelfeld,2008
+147,1240763,Caleb Yirenkyi,20,Ghana,Coventry City,990,22000000,Mittelfeld,2006
+148,910905,Mamadou Sarr,21,Senegal|Frankreich,Real Sociedad San Sebastián,681,22000000,Abwehr,2005
+149,887638,Davide Bartesaghi,20,Italien,AC Mailand,5,22000000,Abwehr,2005
+150,897424,Assan Ouédraogo,20,Deutschland|Burkina Faso,RB Leipzig,23826,22000000,Mittelfeld,2006
+151,741257,Álex Jiménez,21,Spanien,AC Florenz,430,22000000,Abwehr,2005
+152,801734,Mathys Tel,21,Frankreich|Guadeloupe,Tottenham Hotspur,148,22000000,Sturm,2005
+153,718303,Ernest Poku,22,Niederlande|Ghana,Besiktas JK,114,22000000,Sturm,2004
+154,1178758,Malick Yalcouyé,21,Elfenbeinküste|Mali,Brighton & Hove Albion,1237,22000000,Mittelfeld,2005
+155,1130514,Samir El Mourabet,21,Marokko|Frankreich,Racing Straßburg,667,22000000,Mittelfeld,2005
+156,865682,Ezechiel Banzuzi,21,DR Kongo|Niederlande,RB Leipzig,23826,22000000,Mittelfeld,2005
+157,900909,Paul Wanner,20,Österreich|Deutschland,PSV Eindhoven,383,22000000,Mittelfeld,2005
+158,811779,Alejandro Garnacho,22,Argentinien|Spanien,Aston Villa,405,22000000,Sturm,2004
+159,915418,Jannik Schuster,20,Österreich,FC Brentford,1148,22000000,Abwehr,2006
+160,929090,Franculino,22,Guinea-Bissau|Portugal,Trabzonspor,449,22000000,Sturm,2004
+161,982575,Gustavo Sá,22,Portugal,Olympiakos Piräus,683,22000000,Mittelfeld,2004
+162,1064471,Fer López,22,Spanien,Wolverhampton Wanderers,543,22000000,Mittelfeld,2004
+163,711999,Lesley Ugochukwu,22,Frankreich|Nigeria,Galatasaray,141,22000000,Mittelfeld,2004
+164,986288,Sidiki Chérif,19,Frankreich|Guinea,Coventry City,990,22000000,Sturm,2006
+165,1226357,Brian Madjo,17,England|Luxemburg,Aston Villa,405,22000000,Sturm,2009
+166,660860,Diego Coppola,22,Italien|Niederlande,Paris FC,10004,20000000,Abwehr,2003
+167,669380,Konstantinos Koulierakis,22,Griechenland,AS Rom,12,20000000,Abwehr,2003
+168,946883,Iván Fresneda,22,Spanien,Sporting Lissabon,336,20000000,Abwehr,2004
+169,684315,Nnamdi Collins,22,Deutschland|Nigeria,Eintracht Frankfurt,24,20000000,Abwehr,2004
+170,1034853,Nobel Mendy,22,Senegal|Guinea-Bissau,Hull City,3008,20000000,Abwehr,2004
+171,810895,Eliesse Ben Seghir,21,Marokko|Frankreich,Bayer 04 Leverkusen,15,20000000,Sturm,2005
+172,1153105,Yassir Zabiri,21,Marokko,Racing Santander,630,20000000,Sturm,2005
+173,651005,Cher Ndour,22,Italien|Senegal,AC Florenz,430,20000000,Mittelfeld,2004
+174,1074628,Arthur Avom,21,Kamerun,FC Lorient,1158,20000000,Mittelfeld,2004
+175,571149,Gjivai Zechiël,22,Niederlande|Suriname,Feyenoord Rotterdam,234,20000000,Mittelfeld,2004
+176,743496,Kévin Danois,22,Frankreich|Guadeloupe,AJ Auxerre,290,20000000,Mittelfeld,2004
+177,745173,Mamadou Coulibaly,22,Frankreich|Mali,AS Monaco,162,20000000,Mittelfeld,2004
+178,747720,Jayden Addai,21,Niederlande|Ghana,Como 1907,1047,20000000,Sturm,2005
+179,989112,Veljko Milosavljević,19,Serbien,AFC Bournemouth,989,20000000,Abwehr,2007
+180,1004741,Pedro,20,Brasilien,Zenit St. Petersburg,964,20000000,Sturm,2006
+181,1134251,Abdelhamid Ait Boudlal,20,Marokko,FC Stade Rennes,273,20000000,Abwehr,2006
+182,961297,Rodrigo Mendoza,21,Spanien,Atlético Madrid,13,20000000,Mittelfeld,2005
+183,1151929,Gessime Yassine,21,Marokko|Frankreich,Racing Straßburg,667,20000000,Sturm,2005
+184,906329,Roger Fernandes,21,Portugal|Guinea-Bissau,Al-Ittihad Club,8023,20000000,Sturm,2005
+185,1191154,Ibrahima Ba,21,Senegal,Sporting Lissabon,336,20000000,Abwehr,2005
+186,923832,Nathan Zézé,21,Frankreich|Elfenbeinküste,NEOM SC,34911,20000000,Abwehr,2005
+187,964087,Alphadjo Cisse,20,Italien|Guinea,AC Mailand,5,20000000,Mittelfeld,2006
+188,1105547,Lucca Brughmans,18,Belgien,KRC Genk,1184,20000000,Torwart,2008
+189,1375227,Thiago Pitarch,19,Spanien|Marokko,Real Madrid,418,20000000,Mittelfeld,2007
+190,1058359,Samuele Inácio,18,Italien|Brasilien,Borussia Dortmund,16,20000000,Sturm,2008
+191,935828,Mohamed Alì Zoma,22,Italien|Elfenbeinküste,1.FC Nürnberg,4,20000000,Sturm,2003
+192,660438,Orri Óskarsson,22,Island,Real Sociedad San Sebastián,681,20000000,Sturm,2004
+193,1171981,Mathys Detourbet,19,Frankreich,AS Monaco,162,20000000,Sturm,2007
+194,948275,Álvaro Rodríguez,22,Uruguay|Spanien,AFC Bournemouth,989,20000000,Sturm,2004
+195,764859,Williot Swedberg,22,Schweden,Celta Vigo,940,20000000,Sturm,2004
+196,881116,Darío Osorio,22,Chile,Crystal Palace,873,20000000,Sturm,2004
+197,1214123,Kennet Eichhorn,17,Deutschland,Bayer 04 Leverkusen,15,20000000,Mittelfeld,2009
+198,964426,Christos Mouzakitis,19,Griechenland,Hull City,3008,20000000,Mittelfeld,2006
+199,1363293,Patrick Zabi,20,Elfenbeinküste,Paris FC,10004,20000000,Mittelfeld,2006
+200,1241211,Rudy Matondo,18,Frankreich|Kongo,Paris FC,10004,20000000,Mittelfeld,2008
+201,934878,Jeff Ekhator,20,Italien|Nigeria,Juventus Turin,506,18000000,Sturm,2006
+202,1131161,Robinio Vaz,19,Frankreich|Guinea-Bissau,Hull City,3008,18000000,Sturm,2007
+203,1141560,Kader Meïté,19,Elfenbeinküste|Frankreich,Al-Hilal SFC,1114,18000000,Sturm,2007
+204,817665,Pablo,22,Brasilien|Portugal,West Ham United,379,18000000,Sturm,2004
+205,923759,Valentin Atangana,21,Frankreich|Kamerun,Al-Ahli SFC,18487,18000000,Mittelfeld,2005
+206,735701,Ruben van Bommel,22,Niederlande,PSV Eindhoven,383,18000000,Sturm,2004
+207,787912,El Chadaille Bitshiabu,21,Frankreich|DR Kongo,Galatasaray,141,18000000,Abwehr,2005
+208,746712,Pietro Comuzzo,21,Italien,FC Turin,416,18000000,Abwehr,2005
+209,1045123,Trey Nyoni,19,England|Simbabwe,FC Liverpool,31,18000000,Mittelfeld,2007
+210,991487,Abdoul Ouattara,21,Elfenbeinküste|Frankreich,Ipswich Town,677,18000000,Abwehr,2005
+211,1011147,Mikey Moore,19,England|Wales,1.FC Köln,3,18000000,Sturm,2007
+212,743498,Wilson Odobert,21,Frankreich|Martinique,Tottenham Hotspur,148,18000000,Sturm,2004
+213,923757,Ewen Jaouen,20,Frankreich|Deutschland,Newcastle United,762,18000000,Torwart,2005
+214,912902,Guillaume Restes,21,Frankreich|Elfenbeinküste,FC Toulouse,415,18000000,Torwart,2005
+215,926978,Lucas Høgsberg,20,Dänemark,Racing Straßburg,667,18000000,Abwehr,2006
+216,645686,Lamare Bogarde,22,Niederlande|Suriname,Aston Villa,405,18000000,Mittelfeld,2004
+217,1189172,Ruud Nijstad,18,Niederlande,FC Twente Enschede,317,18000000,Abwehr,2008
+218,879768,Will Lankshear,21,England,FC Middlesbrough,641,18000000,Sturm,2005
+219,967346,Eliezer Mayenda,21,Spanien|Frankreich,FC Stade Rennes,273,18000000,Sturm,2005
+220,1073748,Kacper Potulski,19,Polen,1.FSV Mainz 05,39,18000000,Abwehr,2007
+221,950091,Stefanos Tzimas,20,Griechenland,Brighton & Hove Albion,1237,18000000,Sturm,2006
+222,866655,Tyler Dibling,20,England,FC Everton,29,17000000,Sturm,2006
+223,807386,Conrad Harder,21,Dänemark,Racing Straßburg,667,17000000,Sturm,2005
+224,597432,Leopold Querfeld,22,Österreich,1.FC Union Berlin,89,17000000,Abwehr,2003
+225,1070979,Wael Mohya,17,Deutschland|Marokko,Borussia Mönchengladbach,18,17000000,Mittelfeld,2008
+226,983677,Mats Rots,20,Niederlande,TSG 1899 Hoffenheim,533,16000000,Abwehr,2006
+227,745851,Sydie Peck,22,England,Sheffield United,350,16000000,Mittelfeld,2004
+228,1221818,André,20,Brasilien,Corinthians São Paulo,199,16000000,Mittelfeld,2006
+229,1228661,Gabriel Mec,18,Brasilien,FC Porto,720,16000000,Sturm,2008
+230,670717,Dário Essugo,21,Portugal|Angola,Racing Straßburg,667,15000000,Mittelfeld,2005
+231,926694,Arthur Vermeeren,21,Belgien,Royal Antwerpen FC,1096,15000000,Mittelfeld,2005
+232,1058514,Montrell Culbreath,19,Deutschland|Vereinigte Staaten,Bayer 04 Leverkusen,15,15000000,Sturm,2007
+233,655012,Lucas Stassin,21,Belgien,FC Sevilla,368,15000000,Sturm,2004
+234,742770,Mohamed Touré,22,Australien|Liberia,Norwich City,1123,15000000,Sturm,2004
+235,670688,Youssef Chermiti,22,Portugal|Tunesien,Glasgow Rangers,124,15000000,Sturm,2004
+236,1294120,Flávio Gonçalves,19,Portugal|Frankreich,Sporting Lissabon,336,15000000,Sturm,2007
+237,670847,Mohamed-Ali Cho,22,Frankreich|England,Hull City,3008,15000000,Sturm,2004
+238,846310,Oscar Højlund,21,Dänemark,Eintracht Frankfurt,24,15000000,Mittelfeld,2005
+239,834899,Felipe Augusto,22,Brasilien,Zenit St. Petersburg,964,15000000,Sturm,2004
+240,648046,Evan Ferguson,22,Irland|England,Brighton & Hove Albion,1237,15000000,Sturm,2004
+241,649317,Jhon Durán,22,Kolumbien,Benfica Lissabon,294,15000000,Sturm,2003
+242,1169411,Luca Weinhandl,17,Österreich,SK Sturm Graz,122,15000000,Mittelfeld,2009
+243,1002305,Sondre Ørjasæter,22,Norwegen,FC Twente Enschede,317,15000000,Sturm,2003
+244,1035765,Ilyas Ansah,22,Deutschland|Ghana,Hull City,3008,15000000,Sturm,2004
+245,802515,Noah Nartey,21,Dänemark|Ghana,Olympique Lyon,1041,15000000,Mittelfeld,2005
+246,1105532,Jorthy Mokio,18,DR Kongo|Belgien,Ajax Amsterdam,610,15000000,Mittelfeld,2008
+247,1071596,Dro Fernández,18,Spanien|Philippinen,Paris Saint-Germain,583,15000000,Mittelfeld,2008
+248,1200427,Alexis Vossah,18,Frankreich|Togo,FC Toulouse,415,15000000,Mittelfeld,2008
+249,994536,Claudio Echeverri,20,Argentinien,Benfica Lissabon,294,15000000,Mittelfeld,2006
+250,1170286,Darryl Bakola,18,Frankreich|Kongo,US Sassuolo,6574,15000000,Mittelfeld,2007
+251,620295,Mio Backhaus,22,Deutschland|Japan,SC Freiburg,60,15000000,Torwart,2004
+252,1058368,Francesco Camarda,18,Italien,AC Mailand,5,15000000,Sturm,2008
+253,955356,Saïmon Bouabré,20,Frankreich|Elfenbeinküste,Al-Hilal SFC,1114,15000000,Mittelfeld,2006
+254,944570,Vasilije Adžić,20,Montenegro,US Sassuolo,6574,15000000,Mittelfeld,2006
+255,911224,Alessandro Romano,20,Italien|Schweiz,Cagliari Calcio,1390,15000000,Mittelfeld,2006
+256,1453066,Carlos Macià,18,Spanien,FC Villarreal,1050,15000000,Mittelfeld,2008
+257,1130445,Abdoul Koné,21,Frankreich|Elfenbeinküste,RB Leipzig,23826,15000000,Abwehr,2005
+258,1005240,Christian Mawissa,21,Frankreich|DR Kongo,AS Monaco,162,15000000,Abwehr,2005
+259,1061336,Pau Navarro,21,Spanien,FC Villarreal,1050,15000000,Abwehr,2005
+260,743598,Ângelo,21,Brasilien,Al-Nassr FC,18544,15000000,Sturm,2004
+261,955448,Tidiam Gomis,20,Frankreich|Senegal,RB Leipzig,23826,15000000,Sturm,2006
+262,683620,Antoni Milambo,21,Niederlande|DR Kongo,FC Brentford,1148,15000000,Mittelfeld,2005
+263,1023191,George Hemmings,19,England,Aston Villa,405,15000000,Sturm,2007
+264,719673,Ben Gannon-Doak,21,Schottland,AFC Bournemouth,989,15000000,Sturm,2005
+265,934527,Alieu Njie,21,Schweden|Gambia,AC Florenz,430,15000000,Sturm,2005
+266,1233473,Arthur Dias,19,Brasilien,Athletico Paranaense,679,15000000,Abwehr,2007
+267,1279984,Lucas Herrington,19,Australien|Deutschland,Hull City,3008,15000000,Abwehr,2007
+268,710886,Leo Sauer,20,Slowakei,VfB Stuttgart,79,15000000,Sturm,2005
+269,937955,Héctor Fort,20,Spanien,Real Sociedad San Sebastián,681,15000000,Abwehr,2006
+270,956920,Nestory Irankunda,20,Australien|Tansania,Sporting Lissabon,336,15000000,Sturm,2006
+271,1119009,Kauã Elias,20,Brasilien,Shakhtar Donetsk,660,15000000,Sturm,2006
+272,1005583,Alysson,20,Brasilien,Aston Villa,405,15000000,Sturm,2006
+273,654234,Anton Kade,22,Deutschland,FC Augsburg,167,15000000,Mittelfeld,2004
+274,842420,Nathan Saliba,22,Kanada|Haiti,FC Villarreal,1050,15000000,Mittelfeld,2004
+275,1166473,Raphaël Le Guen,20,Frankreich,Stade Brest 29,3911,15000000,Abwehr,2006
+276,1016015,Ngal'ayel Mukau,22,DR Kongo|Belgien,LOSC Lille,1082,15000000,Mittelfeld,2004
+277,1112449,Tiago Gabriel,21,Portugal,US Lecce,1005,15000000,Abwehr,2004
+278,918414,Paris Brunner,20,Deutschland|DR Kongo,AS Monaco,162,15000000,Sturm,2006
+279,923504,Sindre Walle Egeli,20,Norwegen,Ipswich Town,677,15000000,Sturm,2006
+280,1301775,Jan Virgili,20,Spanien,Club Brügge,2282,15000000,Sturm,2006
+281,994389,Winsley Boteli,20,Schweiz|DR Kongo,FC Sion,321,15000000,Sturm,2006
+282,1241207,Tylel Tati,18,Frankreich|Senegal,FC Nantes,995,15000000,Abwehr,2008
+283,958937,João Simões,19,Portugal,Sporting Lissabon,336,15000000,Mittelfeld,2007
+284,1245948,Jeremy Monga,17,England|Sambia,Swansea City,2288,15000000,Sturm,2009
+285,728733,Brooke Norton-Cuffy,22,England|Dominica,Hull City,3008,15000000,Abwehr,2004
+286,990637,Zachary Athekame,21,Schweiz|Nigeria,Olympique Lyon,1041,15000000,Abwehr,2004
+287,985806,Alex Freeman,22,Vereinigte Staaten,FC Villarreal,1050,15000000,Abwehr,2004
+288,646707,Wouter Goes,22,Niederlande,AZ Alkmaar,1090,15000000,Abwehr,2004
+289,1187942,Khalis Merah,19,Frankreich|Algerien,Olympique Lyon,1041,15000000,Mittelfeld,2007
+290,1088199,Arsène Kouassi,22,Burkina Faso|Elfenbeinküste,FC Lorient,1158,15000000,Abwehr,2004
+291,1119447,Christopher Bonsu Baah,21,Ghana,Al-Qadsiah FC,26069,14000000,Sturm,2004
+292,1100642,Yusuf Akçiçek,20,Türkei,Al-Hilal SFC,1114,14000000,Abwehr,2006
+293,895334,Yarek Gąsiorowski,21,Spanien|Polen,PSV Eindhoven,383,14000000,Abwehr,2005
+294,1228231,Juan Rodríguez,21,Uruguay,Cagliari Calcio,1390,14000000,Abwehr,2005
+295,1228194,Álvaro Montoro,19,Argentinien|Italien,Botafogo Rio de Janeiro,537,14000000,Sturm,2007
+296,743122,Kyriani Sabbe,21,Belgien,Club Brügge,2282,13000000,Abwehr,2005
+297,930571,Oscar Gloukh,22,Israel,Ajax Amsterdam,610,13000000,Mittelfeld,2004
+298,881297,Adam Daghim,21,Dänemark,TSG 1899 Hoffenheim,533,13000000,Sturm,2005
+299,1083070,Alisson,21,Brasilien,Shakhtar Donetsk,660,13000000,Sturm,2005
+300,1113451,Kojo Oppong,22,Ghana,Fenerbahce,36,12000000,Abwehr,2004
+301,709957,Álex Valle,22,Spanien,Como 1907,1047,12000000,Abwehr,2004
+302,1111777,Sadibou Sané,22,Senegal,AS Monaco,162,12000000,Abwehr,2004
+303,854097,Stefan Džodić,21,Serbien|Frankreich,UD Almería,3302,12000000,Mittelfeld,2005
+304,777005,Mert Kömür,21,Deutschland|Türkei,FC Augsburg,167,12000000,Mittelfeld,2005
+305,904974,Noël Aséko,21,Deutschland|Äquatorialguinea,Eintracht Frankfurt,24,12000000,Mittelfeld,2005
+306,1083207,Jonathan Jesus,22,Brasilien,EC Cruzeiro Belo Horizonte,609,12000000,Abwehr,2004
+307,863759,Bruno Ogbus,20,Schweiz|Nigeria,SC Freiburg,60,12000000,Abwehr,2005
+308,922563,Oliver Scarles,20,England,West Ham United,379,12000000,Abwehr,2005
+309,951579,Saël Kumbedi,21,Frankreich|DR Kongo,VfL Wolfsburg,82,12000000,Abwehr,2005
+310,919515,Jeanuël Belocian,21,Frankreich|Guadeloupe,Racing Santander,630,12000000,Abwehr,2005
+311,709969,Ilias Akhomach,22,Marokko|Spanien,FC Villarreal,1050,12000000,Sturm,2004
+312,1110406,Ibrahim Osman,21,Ghana,Brighton & Hove Albion,1237,12000000,Sturm,2004
+313,741258,Sergi Domínguez,21,Spanien,GNK Dinamo Zagreb,419,12000000,Abwehr,2005
+314,708454,Romeo Vermant,22,Belgien,Club Brügge,2282,12000000,Sturm,2004
+315,671669,Noah Saviolo,22,Portugal|Belgien,Trabzonspor,449,12000000,Sturm,2004
+316,847278,Karim Konaté,22,Elfenbeinküste,FC Red Bull Salzburg,409,12000000,Sturm,2004
+317,1089144,Gabriel Carvalho,19,Brasilien,Shakhtar Donetsk,660,12000000,Sturm,2007
+318,1103958,Prosper Peter,19,Frankreich|Nigeria,Angers SCO,1420,12000000,Sturm,2007
+319,1095107,Noah Fernandez,18,Belgien|Jamaika,PSV Eindhoven,383,12000000,Mittelfeld,2008
+320,1089958,Gabriel Bontempo,21,Brasilien,FC Santos,221,12000000,Mittelfeld,2005
+321,950393,Viery,21,Brasilien,AC Florenz,430,12000000,Abwehr,2005
+322,998101,Alex Tóth,21,Ungarn,AFC Bournemouth,989,12000000,Mittelfeld,2005
+323,1046867,Jan Ziółkowski,21,Polen,AC Monza,2919,12000000,Abwehr,2005
+324,800948,Jan-Carlo Simić,21,Serbien|Deutschland,Al-Ittihad Club,8023,12000000,Abwehr,2005
+325,938158,Marc Guiu,20,Spanien,RB Leipzig,23826,12000000,Sturm,2006
+326,935480,Martim Fernandes,20,Portugal,FC Porto,720,12000000,Abwehr,2006
+327,1086258,Souza,20,Brasilien,FC Porto,720,12000000,Abwehr,2006
+328,667517,Jordan James,22,Wales|England,Wolverhampton Wanderers,543,12000000,Mittelfeld,2004
+329,1186245,Víctor Valdepeñas,20,Spanien,AC Florenz,430,12000000,Abwehr,2006
+330,1371793,Paul Mendy,19,Senegal,Cagliari Calcio,1390,12000000,Sturm,2007
+331,980787,Edvin Austbø,21,Norwegen,West Ham United,379,12000000,Sturm,2005
+332,668235,Marlon Gomes,22,Brasilien,Shakhtar Donetsk,660,12000000,Mittelfeld,2003
+333,1074584,Keny Arroyo,20,Ecuador,EC Cruzeiro Belo Horizonte,609,12000000,Sturm,2006
+334,903666,Ethan Mbappé,19,Frankreich|Kamerun,LOSC Lille,1082,12000000,Sturm,2006
+335,929943,Francis Onyeka,19,Deutschland|Nigeria,SV 07 Elversberg,64,12000000,Mittelfeld,2007
+336,1322355,Tomás Aranda,19,Argentinien,CA Boca Juniors,189,12000000,Mittelfeld,2007
+337,1188619,Alessio Cacciamani,19,Italien,FC Turin,416,12000000,Mittelfeld,2007
+338,947360,Kassoum Ouattara,22,Elfenbeinküste|Frankreich,Besiktas JK,114,12000000,Abwehr,2004
+339,991800,Luís Guilherme,20,Brasilien,Sporting Lissabon,336,12000000,Sturm,2006
+340,1074053,Matviy Ponomarenko,20,Ukraine,Dynamo Kyiv,338,12000000,Sturm,2006
+341,983989,Facundo Buonanotte,21,Argentinien|Italien,FC Elche,1531,12000000,Mittelfeld,2004
+342,1061975,Mathias de Amorim,21,Portugal|Frankreich,FC Famalicão,3329,12000000,Mittelfeld,2004
+343,948272,César Palacios,22,Spanien,FC Fulham,931,12000000,Mittelfeld,2004
+344,926309,Shea Lacey,19,England|Irland,Manchester United,985,12000000,Sturm,2007
+345,1007383,Zavier Gozo,19,Vereinigte Staaten|Elfenbeinküste,Crystal Palace,873,12000000,Sturm,2007
+346,692737,Aljoscha Kemlein,22,Deutschland,1.FC Union Berlin,89,12000000,Mittelfeld,2004
+347,655021,Kamiel Van de Perre,22,Belgien,Union Saint-Gilloise,3948,11000000,Mittelfeld,2004
+348,1219752,Isaque,19,Brasilien,Shakhtar Donetsk,660,11000000,Mittelfeld,2007
+349,1138089,Santiago Beltrán,22,Argentinien|Italien,CA River Plate,209,11000000,Torwart,2004
+350,849582,Agustín Giay,22,Argentinien,SE Palmeiras São Paulo,1023,11000000,Abwehr,2004
+351,1186789,Kyllian Antonio,18,Frankreich|Guadeloupe,RC Lens,826,10000000,Abwehr,2008
+352,1275068,Kauã Prates,18,Brasilien,Borussia Dortmund,16,10000000,Abwehr,2008
+353,1262996,Jorge Salinas,19,Spanien,Racing Santander,630,10000000,Abwehr,2007
+354,1007295,Wojciech Mońka,19,Polen,Lech Posen,238,10000000,Abwehr,2007
+355,1045852,Louey Ben Farhat,20,Deutschland|Tunesien,Karlsruher SC,48,10000000,Sturm,2006
+356,1004834,George Ilenikhena,20,Nigeria|Frankreich,Al-Ittihad Club,8023,10000000,Sturm,2006
+357,1001305,David Moses,22,Nigeria,SK Slavia Prag,62,10000000,Mittelfeld,2004
+358,931160,Djaoui Cissé,22,Frankreich|Mali,FC Stade Rennes,273,10000000,Mittelfeld,2004
+359,707450,Lorenzo Amatucci,22,Italien,Deportivo A Coruña,897,10000000,Mittelfeld,2004
+360,948273,Mario Martín,22,Spanien,FC Getafe,3709,10000000,Mittelfeld,2004
+361,1067225,Taras Mykhavko,21,Ukraine,Dynamo Kyiv,338,10000000,Abwehr,2005
+362,1145504,Aarón Anselmino,21,Argentinien,FC Chelsea,631,10000000,Abwehr,2005
+363,1176345,Mahamadou Nagida,21,Kamerun,FC Stade Rennes,273,10000000,Abwehr,2005
+364,926763,Chuki,22,Spanien,SV Werder Bremen,86,10000000,Mittelfeld,2004
+365,1045972,Mario Dorgeles,22,Elfenbeinküste,SC Braga,1075,10000000,Mittelfeld,2004
+366,875337,Demir Ege Tıknaz,22,Türkei,SC Braga,1075,10000000,Mittelfeld,2004
+367,957241,Elijah Dijkstra,20,Niederlande|Curacao,AZ Alkmaar,1090,10000000,Abwehr,2006
+368,1121298,Juma Bah,20,Sierra Leone,FC Augsburg,167,10000000,Abwehr,2006
+369,932187,Sascha Britschgi,20,Schweiz|Kamerun,Parma Calcio 1913,130,10000000,Abwehr,2006
+370,997947,Otávio,20,Brasilien,EC Cruzeiro Belo Horizonte,609,10000000,Torwart,2005
+371,680218,Matthieu Epolo,21,DR Kongo|Belgien,Standard Lüttich,3057,10000000,Torwart,2005
+372,800946,Dennis Seimen,20,Deutschland|Rumänien,VfB Stuttgart,79,10000000,Torwart,2005
+373,865414,Kirill Glebov,21,Russland,ZSKA Moskau,2410,10000000,Sturm,2005
+374,1236853,Edmund Baidoo,20,Ghana,FC Red Bull Salzburg,409,10000000,Sturm,2006
+375,916623,Keisuke Goto,21,Japan,SC Freiburg,60,10000000,Sturm,2005
+376,967319,Romain Esse,21,England|Elfenbeinküste,FC Millwall,1028,10000000,Sturm,2005
+377,955281,Nhoa Sangui,20,Frankreich|Kongo,Paris FC,10004,10000000,Abwehr,2006
+378,1081219,Othmane Maamma,21,Marokko|Frankreich,FC Watford,1010,10000000,Sturm,2005
+379,1047280,Divine Mukasa,19,England|Litauen,West Ham United,379,10000000,Mittelfeld,2007
+380,952771,Adem Avdic,19,Serbien,Roter Stern Belgrad,159,10000000,Abwehr,2007
+381,1231993,Adrian Lahdo,18,Schweden|Libanon,Como 1907,1047,10000000,Mittelfeld,2007
+382,1074990,Luca Reggiani,18,Italien,Borussia Dortmund,16,10000000,Abwehr,2008
+383,1134199,Daniel Banjaqui,18,Portugal|Guinea-Bissau,Benfica Lissabon,294,10000000,Abwehr,2008
+384,984964,Niccolò Fortini,20,Italien,FC Turin,416,10000000,Abwehr,2006
+385,925862,Esmir Bajraktarević,21,Bosnien-Herzegowina|Vereinigte Staaten,PSV Eindhoven,383,10000000,Sturm,2005
+386,955263,Kévin Pedro,20,DR Kongo|Frankreich,AS Saint-Étienne,618,10000000,Abwehr,2006
+387,745461,Luca Koleosho,22,Italien|Vereinigte Staaten,Paris FC,10004,10000000,Sturm,2004
+388,1063292,Deniz Gül,22,Türkei|Schweden,Galatasaray,141,10000000,Sturm,2004
+389,1297673,Believe Munongo,17,Frankreich|DR Kongo,FC Metz,347,10000000,Mittelfeld,2009
+390,1056966,Peio Canales,21,Spanien,Athletic Bilbao,621,10000000,Mittelfeld,2005
+391,1009732,Cavan Sullivan,17,Vereinigte Staaten|Deutschland,Philadelphia Union,25467,10000000,Mittelfeld,2009
+392,744728,Arijon Ibrahimovic,20,Deutschland|Kosovo,FC Augsburg,167,10000000,Mittelfeld,2005
+393,923535,Jens Hjertø-Dahl,21,Norwegen,Hull City,3008,10000000,Mittelfeld,2005
+394,889435,Obed Vargas,21,Mexiko|Spanien,Atlético Madrid,13,10000000,Mittelfeld,2005
+395,743387,Stanis Idumbo,21,DR Kongo|Belgien,AS Monaco,162,10000000,Mittelfeld,2005
+396,1236677,Milton Delgado,21,Argentinien,CA Boca Juniors,189,10000000,Mittelfeld,2005
+397,799993,Ayoube Amaimouni-Echghouyab,21,Marokko|Spanien,Eintracht Frankfurt,24,10000000,Sturm,2004
+398,780817,Chupe,22,Spanien,FC Málaga,1084,10000000,Sturm,2004
+399,864112,Başar Önal,22,Türkei|Niederlande,LOSC Lille,1082,10000000,Sturm,2004
+400,867357,Nacho Ferri,22,Spanien,Feyenoord Rotterdam,234,10000000,Sturm,2004
+401,960943,Adin Licina,19,Deutschland|Montenegro,US Cremonese,2239,10000000,Sturm,2007
+402,1058363,Christian Comotto,18,Italien,AC Mailand,5,10000000,Mittelfeld,2008
+403,1220143,Luca Meirelles,19,Brasilien,Shakhtar Donetsk,660,10000000,Sturm,2007
+404,897510,Mihajlo Cvetković,19,Serbien,RSC Anderlecht,58,10000000,Sturm,2007
+405,1019174,Matte Smets,22,Belgien,KRC Genk,1184,10000000,Abwehr,2004
+406,1045344,Artem Stepanov,19,Ukraine,FC Utrecht,200,10000000,Sturm,2007
+407,937729,Diogo Sousa,20,Portugal,Racing Straßburg,667,10000000,Mittelfeld,2006
+408,895606,Ognjen Ugresic,20,Serbien|Ungarn,PAOK Thessaloniki,1091,10000000,Mittelfeld,2006
+409,911736,Sverre Nypan,19,Norwegen,Lommel SK,5026,10000000,Mittelfeld,2006
+410,1132634,Martial Tia,20,Mali,Stade Reims,1421,10000000,Mittelfeld,2006
+411,938156,Tommy Marqués,20,Spanien,SC Braga,1075,10000000,Mittelfeld,2006
+412,924857,Lennon Miller,20,Schottland,Udinese Calcio,410,10000000,Mittelfeld,2006
+413,1047136,Cajetan Lenz,20,Deutschland|Schweiz,TSG 1899 Hoffenheim,533,10000000,Mittelfeld,2006
+414,988964,Mattia Liberali,19,Italien,Como 1907,1047,10000000,Mittelfeld,2007
+415,798043,Tom Rothe,22,Deutschland,1.FC Union Berlin,89,10000000,Abwehr,2004
+416,891998,Antoine Mendy,22,Senegal|Frankreich,OGC Nizza,417,10000000,Abwehr,2004
+417,1118873,Bartosz Mazurek,19,Polen,FC Red Bull Salzburg,409,10000000,Mittelfeld,2007
+418,960463,Jacob Peter Hödl,19,Österreich,SK Sturm Graz,122,10000000,Mittelfeld,2007
+419,1384266,Tobías Andrada,19,Argentinien,CA River Plate,209,10000000,Mittelfeld,2007
+420,1018035,Matias Siltanen,19,Finnland,Djurgårdens IF,1044,10000000,Mittelfeld,2007
+421,974488,Pedro Morisco,22,Brasilien,Coritiba FC,776,9000000,Torwart,2004
+422,942497,Jahmai Simpson-Pusey,21,England,1.FC Köln,3,9000000,Abwehr,2005
+423,1010854,Mathis Amougou,20,Frankreich|Kamerun,FC Toulouse,415,9000000,Mittelfeld,2006
+424,952779,Andrija Maksimovic,19,Serbien,RB Leipzig,23826,9000000,Mittelfeld,2007
+425,1108203,Min-su Kim,20,Südkorea,Glasgow Rangers,124,9000000,Sturm,2006
+426,849865,Mihailo Ivanović,21,Serbien|Kroatien,FC Millwall,1028,9000000,Sturm,2004
+427,888023,Kevin Kelsy,22,Venezuela,Glasgow Rangers,124,9000000,Sturm,2004
+428,1176295,Pape Moussa Fall,22,Senegal,FC Metz,347,9000000,Sturm,2004
+429,1297993,Ignacio Ovando,19,Argentinien,CA Rosario Central,1418,9000000,Abwehr,2007
+430,1033919,Mahamadou Doumbia,22,Mali,Al-Ittihad Club,8023,9000000,Mittelfeld,2004
+431,961046,Matheus Gonçalves,21,Brasilien,Al-Ahli SFC,18487,9000000,Sturm,2005
+432,707242,Badredine Bouanani,21,Algerien|Frankreich,Glasgow Rangers,124,9000000,Sturm,2004
+433,1283311,Mikel Amondarain,21,Argentinien,FC Bologna,1025,8500000,Mittelfeld,2005
+434,746833,Caleb Wiley,21,Vereinigte Staaten,Preston North End,466,8000000,Abwehr,2004
+435,1099668,Ousmane Diao,22,Senegal,FC Midtjylland,865,8000000,Abwehr,2004
+436,856068,Jeyland Mitchell,22,Costa Rica,Racing Straßburg,667,8000000,Abwehr,2004
+437,1004738,João Cruz,20,Brasilien,Athletico Paranaense,679,8000000,Mittelfeld,2006
+438,829838,Hennes Behrens,21,Deutschland,FC Augsburg,167,8000000,Abwehr,2005
+439,915421,Christian Zawieschitzky,19,Österreich,FC Red Bull Salzburg,409,8000000,Torwart,2007
+440,1178488,Idrissa Gueye,20,Senegal,Udinese Calcio,410,8000000,Sturm,2006
+441,1017261,Amin Chiakha,20,Algerien|Dänemark,Rosenborg BK,195,8000000,Sturm,2006
+442,961087,Pablo García,20,Spanien,Racing Santander,630,8000000,Sturm,2006
+443,1097113,Kaïl Boudache,20,Algerien|Frankreich,Olympique Lyon,1041,8000000,Sturm,2006
+444,1378320,Mbekezeli Mbokazi,21,Südafrika,Chicago Fire FC,432,8000000,Abwehr,2005
+445,1045124,Jay Robinson,19,England,AC Monza,2919,8000000,Sturm,2007
+446,1380311,Prince Amoako Junior,19,Ghana,FC Nordsjaelland,2778,8000000,Sturm,2007
+447,1011936,Kaye Furo,19,Belgien|Nigeria,FC Brentford,1148,8000000,Sturm,2007
+448,1291699,Leonel Flores,19,Argentinien,CA Boca Juniors,189,8000000,Sturm,2007
+449,1066953,Mateo Chávez,22,Mexiko,AZ Alkmaar,1090,8000000,Abwehr,2004
+450,1069801,Olwethu Makhanya,22,Südafrika,Glasgow Rangers,124,8000000,Abwehr,2004
+451,648032,James Abankwah,22,Irland|Ghana,Udinese Calcio,410,8000000,Abwehr,2004
+452,820635,Costantino Favasuli,22,Italien,SSC Neapel,6195,8000000,Abwehr,2004
+453,1160814,Rayan Fofana,20,Elfenbeinküste|Frankreich,Le Havre AC,738,8000000,Sturm,2006
+454,712117,Bobby Clark,21,England,Derby County,22,8000000,Mittelfeld,2005
+455,1294399,Marli Salmon,17,England|Mauritius,FC Arsenal U21,9249,8000000,Abwehr,2009
+456,1058354,Matteo Palma,18,Italien|Deutschland,Udinese Calcio,410,8000000,Abwehr,2008
+457,814976,Martin Adeline,22,Frankreich,Hamburger SV,41,8000000,Mittelfeld,2003
+458,960455,Valentin Zabransky,19,Österreich,FC Red Bull Salzburg,409,8000000,Abwehr,2007
+459,1019173,Tibe De Vlieger,21,Belgien,KAA Gent,157,8000000,Mittelfeld,2005
+460,916430,Edoardo Motta,21,Italien,Lazio Rom,398,8000000,Torwart,2005
+461,747016,Sami Ouaissa,22,Niederlande|Marokko,PSV Eindhoven,383,8000000,Sturm,2004
+462,800995,Ro-Zangelo Daal,22,Niederlande|Curacao,AZ Alkmaar,1090,8000000,Sturm,2004
+463,654991,Samuel Mbangula,22,Belgien|DR Kongo,FC Bologna,1025,8000000,Sturm,2004
+464,854885,Jovon Makama,22,England,Norwich City,1123,8000000,Sturm,2004
+465,749560,Giovani,22,Brasilien,Al-Sadd SC,656,8000000,Sturm,2004
+466,659520,Bilal Nadir,22,Marokko|Frankreich,Hamburger SV,41,8000000,Mittelfeld,2003
+467,792331,Roony Bardghji,21,Schweden|Syrien,FC Barcelona,131,8000000,Sturm,2005
+468,1460961,Jorge Domínguez,16,Spanien|Kongo,Atlético Madrileño,3679,8000000,Abwehr,2009
+469,1220614,Ruan Pablo,18,Brasilien,EC Bahia,10010,8000000,Sturm,2008
+470,1200423,Rémi Himbert,18,Frankreich,Olympique Lyon,1041,8000000,Sturm,2008
+471,1054470,Julian Hall,18,Vereinigte Staaten|Polen,Red Bull New York,623,8000000,Sturm,2008
+472,1259085,Hamza Abdelkarim,18,Ägypten,FC Barcelona,131,8000000,Sturm,2008
+473,1105549,Jesse Bisiwu,18,Belgien|Ghana,FC Barcelona,131,8000000,Sturm,2008
+474,1145064,Cyriaque Irié,21,Burkina Faso|Elfenbeinküste,SC Freiburg,60,8000000,Sturm,2005
+475,878150,Amario Cozier-Duberry,21,England|Montserrat,FC Middlesbrough,641,8000000,Sturm,2005
+476,1187640,Ryan McAidoo,18,England,Manchester City,281,8000000,Sturm,2008
+477,875334,Semih Kılıçsoy,21,Türkei,Besiktas JK,114,8000000,Sturm,2005
+478,749559,Victor Hugo,22,Brasilien,Clube Atlético Mineiro,330,8000000,Mittelfeld,2004
+479,1104114,Anthony Dennis,22,Nigeria,Al-Jazira Club,2524,8000000,Mittelfeld,2004
+480,1089004,Soumaïla Diabaté,22,Mali,FC Red Bull Salzburg,409,8000000,Mittelfeld,2004
+481,720948,Mika Baur,22,Deutschland,Celtic Glasgow,371,8000000,Mittelfeld,2004
+482,922462,Lewis Koumas,21,Wales|England,FC Liverpool,31,8000000,Sturm,2005
+483,742521,Jhon Solís,22,Kolumbien,Birmingham City,337,8000000,Mittelfeld,2004
+484,798929,Gvidas Gineitis,22,Litauen,FC Turin,416,8000000,Mittelfeld,2004
+485,1193844,Adri Mehmeti,17,Vereinigte Staaten|Albanien,Red Bull New York,623,8000000,Mittelfeld,2009
+486,1194905,Abdellah Ouazane,17,Marokko|Niederlande,Ajax Amsterdam II,8817,8000000,Mittelfeld,2009
+487,1225933,Edoardo Biondini,17,Italien,FC Empoli,749,8000000,Mittelfeld,2009
+488,1208968,Djibril Coulibaly,18,Frankreich|Mali,OGC Nizza,417,8000000,Mittelfeld,2008
+489,1067168,Harry Howell,18,England,Leicester City,1003,8000000,Mittelfeld,2008
+490,1125592,Elías Montiel,21,Mexiko,Atlas Guadalajara,8590,8000000,Mittelfeld,2005
+491,1078155,Louis Page,18,England,Leicester City,1003,8000000,Mittelfeld,2008
+492,1365897,Zé Lucas,18,Brasilien,EC Cruzeiro Belo Horizonte,609,8000000,Mittelfeld,2008
+493,986291,Andrija Bulatovic,19,Montenegro,RC Lens,826,8000000,Mittelfeld,2006
+494,843595,Max Alleyne,21,England|Barbados,FC Burnley,1132,8000000,Abwehr,2005
+495,1129198,Eivind Helland,21,Norwegen,FC Bologna,1025,8000000,Abwehr,2005
+496,1497653,Bara Sapoko Ndiaye,18,Senegal,FC Bayern München,27,8000000,Mittelfeld,2007
+497,1053206,Oumar Camara,19,Frankreich|Mali,Vitória Guimarães SC,2420,8000000,Sturm,2007
+498,987366,Aaron Bouwman,19,Niederlande|England,Ajax Amsterdam,610,8000000,Abwehr,2007
+499,1077670,Axel Tape,19,Frankreich|Elfenbeinküste,UD Levante,3368,8000000,Abwehr,2007
+500,1175298,Emanuele Lulli,19,Italien,AS Rom,12,8000000,Abwehr,2007

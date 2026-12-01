@@ -1,0 +1,15 @@
+# Credentials
+.env
+.env.*
+
+# Python temporary files
+__pycache__/
+.ipynb_checkpoints/
+
+# Ignore interim files except shared extraction progress
+data/interim/*
+!data/interim/.gitkeep
+!data/interim/top500_api_id_progress.csv
+!data/interim/raw_profiles_all.json
+!data/interim/stats_2024_raw.json
+!data/interim/player_stats_2024.csv

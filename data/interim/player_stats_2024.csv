@@ -1,0 +1,1032 @@
+tm_player_id,tm_rank,tm_name,api_player_id,api_player_name,season,league_id,league_name,league_country,team_id,team_name,appearances,minutes,rating,goals,assists,shots_total,passes_total
+937958,1,Lamine Yamal,386828,Lamine Yamal,2024,886.0,UEFA U17 Championship - Qualification,World,12520.0,Spain U17,0.0,0.0,,0.0,,,
+937958,1,Lamine Yamal,386828,Lamine Yamal,2024,140.0,La Liga,Spain,529.0,Barcelona,34.0,2771.0,7.785294,9.0,13.0,95.0,1365.0
+937958,1,Lamine Yamal,386828,Lamine Yamal,2024,143.0,Copa del Rey,Spain,529.0,Barcelona,3.0,287.0,8.433333,2.0,3.0,9.0,126.0
+937958,1,Lamine Yamal,386828,Lamine Yamal,2024,556.0,Super Cup,Spain,529.0,Barcelona,2.0,122.0,8.000000,2.0,0.0,5.0,41.0
+937958,1,Lamine Yamal,386828,Lamine Yamal,2024,2.0,UEFA Champions League,World,529.0,Barcelona,13.0,1101.0,7.684615,5.0,3.0,39.0,505.0
+937958,1,Lamine Yamal,386828,Lamine Yamal,2024,886.0,UEFA U17 Championship - Qualification,World,,,0.0,0.0,,0.0,,,
+937958,1,Lamine Yamal,386828,Lamine Yamal,2024,10.0,Friendlies,World,9.0,Spain,3.0,180.0,,0.0,,,
+937958,1,Lamine Yamal,386828,Lamine Yamal,2024,4.0,Euro Championship,World,9.0,Spain,7.0,506.0,7.26,1.0,4.0,14.0,178.0
+937958,1,Lamine Yamal,386828,Lamine Yamal,2024,5.0,UEFA Nations League,World,9.0,Spain,5.0,611.0,7.84,3.0,1.0,15.0,248.0
+937958,1,Lamine Yamal,386828,Lamine Yamal,2024,32.0,World Cup - Qualification Europe,World,9.0,Spain,2.0,152.0,8.7,0.0,3.0,6.0,78.0
+670681,2,João Neves,335051,João Neves,2024,2.0,UEFA Champions League,World,211.0,Benfica,0.0,0.0,7.382352,0.0,1.0,19.0,1019.0
+670681,2,João Neves,335051,João Neves,2024,94.0,Primeira Liga,Portugal,211.0,Benfica,0.0,0.0,,0.0,,,
+670681,2,João Neves,335051,João Neves,2024,32.0,World Cup - Qualification Europe,World,27.0,Portugal,4.0,337.0,7.98,3.0,0.0,9.0,273.0
+670681,2,João Neves,335051,João Neves,2024,61.0,Ligue 1,France,85.0,Paris Saint Germain,29.0,1857.0,7.450000,3.0,8.0,20.0,1568.0
+670681,2,João Neves,335051,João Neves,2024,66.0,Coupe de France,France,85.0,Paris Saint Germain,4.0,317.0,7.600000,1.0,0.0,3.0,347.0
+670681,2,João Neves,335051,João Neves,2024,526.0,Trophée des Champions,France,85.0,Paris Saint Germain,1.0,,,0.0,0.0,,
+670681,2,João Neves,335051,João Neves,2024,2.0,UEFA Champions League,World,85.0,Paris Saint Germain,17.0,1435.0,7.382352,1.0,1.0,19.0,1019.0
+670681,2,João Neves,335051,João Neves,2024,5.0,UEFA Nations League,World,27.0,Portugal,5.0,288.0,6.780000,,0.0,1.0,216.0
+670681,2,João Neves,335051,João Neves,2024,4.0,Euro Championship,World,27.0,Portugal,2.0,83.0,6.800000,,0.0,,73.0
+670681,2,João Neves,335051,João Neves,2024,10.0,Friendlies,World,27.0,Portugal,4.0,,,0.0,0.0,,
+1390649,3,Yan Diomande,513776,Y. Diomande,2024,140.0,La Liga,Spain,537.0,Leganes,10.0,551.0,7.120000,2.0,1.0,7.0,177.0
+1390649,3,Yan Diomande,513776,Y. Diomande,2024,977.0,Tercera División RFEF - Promotion - Play-offs,Spain,9710.0,Leganés II,3.0,147.0,,0.0,,,
+914562,4,Désiré Doué,343027,D. Doué,2024,61.0,Ligue 1,France,94.0,Rennes,0.0,0.0,7.319354,0.0,6.0,35.0,1030.0
+914562,4,Désiré Doué,343027,D. Doué,2024,61.0,Ligue 1,France,85.0,Paris Saint Germain,32.0,1734.0,7.319354,6.0,6.0,35.0,1030.0
+914562,4,Désiré Doué,343027,D. Doué,2024,66.0,Coupe de France,France,85.0,Paris Saint Germain,5.0,408.0,8.300000,4.0,5.0,13.0,285.0
+914562,4,Désiré Doué,343027,D. Doué,2024,526.0,Trophée des Champions,France,85.0,Paris Saint Germain,5.0,408.0,8.300000,4.0,5.0,13.0,285.0
+914562,4,Désiré Doué,343027,D. Doué,2024,2.0,UEFA Champions League,World,85.0,Paris Saint Germain,17.0,741.0,7.426666,5.0,3.0,25.0,324.0
+914562,4,Désiré Doué,343027,D. Doué,2024,480.0,Olympics Men,World,16621.0,France U23,2.0,54.0,7.700000,,0.0,2.0,25.0
+914562,4,Désiré Doué,343027,D. Doué,2024,893.0,UEFA U19 Championship - Qualification,World,10334.0,France U19,3.0,226.0,,1.0,,,
+914562,4,Désiré Doué,343027,D. Doué,2024,5.0,UEFA Nations League,World,2.0,France,2.0,138.0,7.03,0.0,0.0,6.0,60.0
+914562,4,Désiré Doué,343027,D. Doué,2024,32.0,World Cup - Qualification Europe,World,2.0,France,1.0,45.0,6.7,0.0,0.0,1.0,25.0
+861410,5,Arda Güler,291964,A. Güler,2024,140.0,La Liga,Spain,541.0,Real Madrid,28.0,1274.0,7.221428,3.0,4.0,25.0,815.0
+861410,5,Arda Güler,291964,A. Güler,2024,143.0,Copa del Rey,Spain,541.0,Real Madrid,4.0,220.0,7.925000,2.0,4.0,7.0,130.0
+861410,5,Arda Güler,291964,A. Güler,2024,556.0,Super Cup,Spain,541.0,Real Madrid,1.0,,,0.0,0.0,,
+861410,5,Arda Güler,291964,A. Güler,2024,2.0,UEFA Champions League,World,541.0,Real Madrid,7.0,148.0,6.833333,,0.0,5.0,101.0
+861410,5,Arda Güler,291964,A. Güler,2024,1168.0,FIFA Intercontinental Cup,World,541.0,Real Madrid,1.0,,,0.0,0.0,,
+861410,5,Arda Güler,291964,A. Güler,2024,531.0,UEFA Super Cup,World,541.0,Real Madrid,1.0,,,0.0,0.0,,
+861410,5,Arda Güler,291964,A. Güler,2024,4.0,Euro Championship,World,777.0,Türkiye,5.0,342.0,7.340000,1.0,2.0,7.0,170.0
+861410,5,Arda Güler,291964,A. Güler,2024,10.0,Friendlies,World,777.0,Türkiye,1.0,45.0,8.200000,,0.0,2.0,27.0
+861410,5,Arda Güler,291964,A. Güler,2024,5.0,UEFA Nations League,World,777.0,Türkiye,7.0,591.0,7.84,2.0,1.0,18.0,315.0
+861410,5,Arda Güler,291964,A. Güler,2024,32.0,World Cup - Qualification Europe,World,777.0,Türkiye,7.0,573.0,7.51,1.0,4.0,7.0,307.0
+962110,6,Pau Cubarsí,396623,Pau Cubarsí Paredes,2024,886.0,UEFA U17 Championship - Qualification,World,12520.0,Spain U17,0.0,0.0,,0.0,,,
+962110,6,Pau Cubarsí,396623,Pau Cubarsí Paredes,2024,140.0,La Liga,Spain,529.0,Barcelona,37.0,2620.0,6.962857,,3.0,6.0,2594.0
+962110,6,Pau Cubarsí,396623,Pau Cubarsí Paredes,2024,143.0,Copa del Rey,Spain,529.0,Barcelona,4.0,283.0,6.900000,,0.0,,263.0
+962110,6,Pau Cubarsí,396623,Pau Cubarsí Paredes,2024,556.0,Super Cup,Spain,529.0,Barcelona,2.0,180.0,6.800000,,0.0,,113.0
+962110,6,Pau Cubarsí,396623,Pau Cubarsí Paredes,2024,2.0,UEFA Champions League,World,529.0,Barcelona,13.0,981.0,6.584615,,1.0,2.0,858.0
+962110,6,Pau Cubarsí,396623,Pau Cubarsí Paredes,2024,480.0,Olympics Men,World,10182.0,Spain U23,4.0,139.0,6.633333,,0.0,,115.0
+962110,6,Pau Cubarsí,396623,Pau Cubarsí Paredes,2024,886.0,UEFA U17 Championship - Qualification,World,,,0.0,0.0,,0.0,,,
+962110,6,Pau Cubarsí,396623,Pau Cubarsí Paredes,2024,10.0,Friendlies,World,9.0,Spain,3.0,62.0,,0.0,,,
+962110,6,Pau Cubarsí,396623,Pau Cubarsí Paredes,2024,5.0,UEFA Nations League,World,9.0,Spain,3.0,139.0,6.63,0.0,0.0,,115.0
+962110,6,Pau Cubarsí,396623,Pau Cubarsí Paredes,2024,32.0,World Cup - Qualification Europe,World,9.0,Spain,4.0,315.0,7.23,0.0,0.0,1.0,379.0
+792380,7,Aleksandar Pavlovic,328033,A. Pavlović,2024,78.0,Bundesliga,Germany,157.0,Bayern München,24.0,1457.0,7.138095,1.0,0.0,6.0,1532.0
+792380,7,Aleksandar Pavlovic,328033,A. Pavlović,2024,81.0,DFB Pokal,Germany,157.0,Bayern München,2.0,94.0,7.000000,,0.0,1.0,112.0
+792380,7,Aleksandar Pavlovic,328033,A. Pavlović,2024,2.0,UEFA Champions League,World,157.0,Bayern München,8.0,298.0,7.160000,,0.0,,344.0
+792380,7,Aleksandar Pavlovic,328033,A. Pavlović,2024,667.0,Friendlies Clubs,World,157.0,Bayern München,0.0,0.0,,0.0,,,
+792380,7,Aleksandar Pavlovic,328033,A. Pavlović,2024,10.0,Friendlies,World,25.0,Germany,1.0,19.0,6.900000,0.0,0.0,,29.0
+792380,7,Aleksandar Pavlovic,328033,A. Pavlović,2024,5.0,UEFA Nations League,World,25.0,Germany,4.0,205.0,6.88,1.0,0.0,1.0,162.0
+792380,7,Aleksandar Pavlovic,328033,A. Pavlović,2024,32.0,World Cup - Qualification Europe,World,25.0,Germany,4.0,312.0,7.5,0.0,0.0,2.0,324.0
+1097139,8,Ayyoub Bouaddi,438688,A. Bouaddi,2024,886.0,UEFA U17 Championship - Qualification,World,26053.0,France U17	W,5.0,384.0,,0.0,,,
+1097139,8,Ayyoub Bouaddi,438688,A. Bouaddi,2024,61.0,Ligue 1,France,79.0,Lille,34.0,1154.0,6.756521,,1.0,1.0,548.0
+1097139,8,Ayyoub Bouaddi,438688,A. Bouaddi,2024,469.0,National 3 - Group J,France,9234.0,Lille II,0.0,0.0,,0.0,,,
+1097139,8,Ayyoub Bouaddi,438688,A. Bouaddi,2024,66.0,Coupe de France,France,79.0,Lille,2.0,2.0,,,0.0,,2.0
+1097139,8,Ayyoub Bouaddi,438688,A. Bouaddi,2024,2.0,UEFA Champions League,World,79.0,Lille,11.0,622.0,6.522222,,1.0,2.0,291.0
+1097139,8,Ayyoub Bouaddi,438688,A. Bouaddi,2024,886.0,UEFA U17 Championship - Qualification,World,12507.0,France U17,5.0,384.0,,0.0,,,
+810092,9,Warren Zaïre-Emery,336657,W. Zaïre-Emery,2024,61.0,Ligue 1,France,85.0,Paris Saint Germain,29.0,2052.0,6.968965,1.0,2.0,9.0,1616.0
+810092,9,Warren Zaïre-Emery,336657,W. Zaïre-Emery,2024,66.0,Coupe de France,France,85.0,Paris Saint Germain,4.0,178.0,7.125000,1.0,0.0,1.0,159.0
+810092,9,Warren Zaïre-Emery,336657,W. Zaïre-Emery,2024,526.0,Trophée des Champions,France,85.0,Paris Saint Germain,4.0,178.0,7.125000,1.0,0.0,1.0,159.0
+810092,9,Warren Zaïre-Emery,336657,W. Zaïre-Emery,2024,2.0,UEFA Champions League,World,85.0,Paris Saint Germain,15.0,603.0,6.827272,1.0,0.0,5.0,368.0
+810092,9,Warren Zaïre-Emery,336657,W. Zaïre-Emery,2024,10.0,Friendlies,World,2.0,France,2.0,87.0,6.700000,0.0,,,24.0
+810092,9,Warren Zaïre-Emery,336657,W. Zaïre-Emery,2024,4.0,Euro Championship,World,2.0,France,0.0,,,0.0,0.0,,
+810092,9,Warren Zaïre-Emery,336657,W. Zaïre-Emery,2024,5.0,UEFA Nations League,World,2.0,France,4.0,101.0,6.97,0.0,0.0,1.0,80.0
+810092,9,Warren Zaïre-Emery,336657,W. Zaïre-Emery,2024,32.0,World Cup - Qualification Europe,World,2.0,France,2.0,100.0,6.95,0.0,0.0,,98.0
+744149,13,Adam Wharton,288102,A. Wharton,2024,528.0,Community Shield,England,52.0,Crystal Palace,4.0,303.0,7.050000,,0.0,,127.0
+744149,13,Adam Wharton,288102,A. Wharton,2024,39.0,Premier League,England,52.0,Crystal Palace,21.0,1336.0,6.965000,,2.0,10.0,677.0
+744149,13,Adam Wharton,288102,A. Wharton,2024,45.0,FA Cup,England,52.0,Crystal Palace,4.0,307.0,7.000000,,0.0,,101.0
+744149,13,Adam Wharton,288102,A. Wharton,2024,48.0,League Cup,England,52.0,Crystal Palace,3.0,47.0,6.800000,,1.0,1.0,29.0
+744149,13,Adam Wharton,288102,A. Wharton,2024,10.0,Friendlies,World,10.0,England,1.0,28.0,6.900000,0.0,0.0,,36.0
+744149,13,Adam Wharton,288102,A. Wharton,2024,4.0,Euro Championship,World,10.0,England,0.0,,,0.0,0.0,,
+744149,13,Adam Wharton,288102,A. Wharton,2024,32.0,World Cup - Qualification Europe,World,10.0,England,2.0,85.0,6.85,0.0,0.0,,56.0
+820374,14,Kobbie Mainoo,284322,K. Mainoo,2024,39.0,Premier League,England,33.0,Manchester United,26.0,1656.0,6.736000,,0.0,7.0,818.0
+820374,14,Kobbie Mainoo,284322,K. Mainoo,2024,45.0,FA Cup,England,33.0,Manchester United,2.0,145.0,6.700000,,0.0,1.0,35.0
+820374,14,Kobbie Mainoo,284322,K. Mainoo,2024,48.0,League Cup,England,33.0,Manchester United,2.0,34.0,6.200000,,0.0,,16.0
+820374,14,Kobbie Mainoo,284322,K. Mainoo,2024,3.0,UEFA Europa League,World,33.0,Manchester United,10.0,192.0,6.912500,2.0,1.0,4.0,89.0
+820374,14,Kobbie Mainoo,284322,K. Mainoo,2024,10.0,Friendlies,World,10.0,England,3.0,179.0,6.700000,0.0,,,20.0
+820374,14,Kobbie Mainoo,284322,K. Mainoo,2024,4.0,Euro Championship,World,10.0,England,6.0,375.0,6.87,0.0,0.0,1.0,198.0
+820374,14,Kobbie Mainoo,284322,K. Mainoo,2024,5.0,UEFA Nations League,World,10.0,England,1.0,77.0,6.6,0.0,0.0,,78.0
+743413,15,Nico O'Reilly,307123,N. O&apos;Reilly,2024,987.0,U18 Premier League - Championship,England,15381.0,Manchester City U18,,,,,,,
+743413,15,Nico O'Reilly,307123,N. O&apos;Reilly,2024,39.0,Premier League,England,50.0,Manchester City,9.0,527.0,6.955555,2.0,0.0,6.0,306.0
+743413,15,Nico O'Reilly,307123,N. O&apos;Reilly,2024,702.0,Premier League 2 Division One,England,7197.0,Manchester City U21,6.0,469.0,,2.0,,,
+743413,15,Nico O'Reilly,307123,N. O&apos;Reilly,2024,48.0,League Cup,England,50.0,Manchester City,2.0,163.0,7.000000,0.0,0.0,3.0,88.0
+743413,15,Nico O'Reilly,307123,N. O&apos;Reilly,2024,45.0,FA Cup,England,50.0,Manchester City,6.0,476.0,7.640000,3.0,2.0,3.0,205.0
+743413,15,Nico O'Reilly,307123,N. O&apos;Reilly,2024,46.0,EFL Trophy,England,7197.0,Manchester City U21,2.0,180.0,6.600000,0.0,0.0,4.0,84.0
+743413,15,Nico O'Reilly,307123,N. O&apos;Reilly,2024,2.0,UEFA Champions League,World,50.0,Manchester City,1.0,9.0,6.200000,0.0,0.0,,2.0
+743413,15,Nico O'Reilly,307123,N. O&apos;Reilly,2024,14.0,UEFA Youth League,World,7914.0,Manchester City U19,2.0,180.0,,0.0,,,
+743413,15,Nico O'Reilly,307123,N. O&apos;Reilly,2024,32.0,World Cup - Qualification Europe,World,10.0,England,2.0,180.0,7.5,0.0,0.0,1.0,127.0
+973085,18,Carlos Baleba,356041,C. Baleba,2024,39.0,Premier League,England,51.0,Brighton,36.0,2670.0,6.982352,3.0,1.0,26.0,1300.0
+973085,18,Carlos Baleba,356041,C. Baleba,2024,45.0,FA Cup,England,51.0,Brighton,4.0,354.0,6.575000,,0.0,3.0,157.0
+973085,18,Carlos Baleba,356041,C. Baleba,2024,48.0,League Cup,England,51.0,Brighton,3.0,153.0,7.800000,1.0,1.0,1.0,69.0
+892160,19,Luka Vuskovic,387521,L. Vušković,2024,106.0,Ekstraklasa,Poland,4248.0,Radomiak Radom,,,,,,,
+892160,19,Luka Vuskovic,387521,L. Vušković,2024,210.0,HNL,Croatia,608.0,HNK Hajduk Split,,,,,,,
+892160,19,Luka Vuskovic,387521,L. Vušković,2024,144.0,Jupiler Pro League,Belgium,261.0,KVC Westerlo,35.0,2701.0,7.212121,6.0,2.0,33.0,1527.0
+892160,19,Luka Vuskovic,387521,L. Vušković,2024,147.0,Cup,Belgium,261.0,KVC Westerlo,0.0,0.0,,0.0,,,
+892160,19,Luka Vuskovic,387521,L. Vušković,2024,893.0,UEFA U19 Championship - Qualification,World,10329.0,Croatia U19,5.0,383.0,,0.0,,,
+892160,19,Luka Vuskovic,387521,L. Vušković,2024,32.0,World Cup - Qualification Europe,World,3.0,Croatia,2.0,92.0,7.5,0.0,0.0,,84.0
+927353,20,Johan Manzambi,406244,J. Manzambi,2024,488.0,U19 Bundesliga,Germany,10255.0,Freiburg U19,,,,,,,
+927353,20,Johan Manzambi,406244,J. Manzambi,2024,78.0,Bundesliga,Germany,160.0,SC Freiburg,20.0,339.0,6.870000,2.0,1.0,8.0,137.0
+927353,20,Johan Manzambi,406244,J. Manzambi,2024,1003.0,Regionalliga - Relegation Round,Germany,9363.0,Freiburg II,10.0,861.0,,1.0,,,
+927353,20,Johan Manzambi,406244,J. Manzambi,2024,81.0,DFB Pokal,Germany,160.0,SC Freiburg,0.0,0.0,,0.0,,,
+927353,20,Johan Manzambi,406244,J. Manzambi,2024,893.0,UEFA U19 Championship - Qualification,World,10350.0,Switzerland U19,6.0,235.0,,0.0,,,
+927353,20,Johan Manzambi,406244,J. Manzambi,2024,32.0,World Cup - Qualification Europe,World,15.0,Switzerland,6.0,198.0,7.05,2.0,0.0,6.0,92.0
+890721,21,Myles Lewis-Skelly,313245,M. Lewis-Skelly,2024,702.0,Premier League 2 Division One,England,7189.0,Arsenal U21,5.0,68.0,6.900000,,0.0,,39.0
+890721,21,Myles Lewis-Skelly,313245,M. Lewis-Skelly,2024,39.0,Premier League,England,42.0,Arsenal,23.0,1370.0,6.778260,1.0,0.0,1.0,667.0
+890721,21,Myles Lewis-Skelly,313245,M. Lewis-Skelly,2024,48.0,League Cup,England,42.0,Arsenal,5.0,279.0,6.580000,0.0,0.0,1.0,151.0
+890721,21,Myles Lewis-Skelly,313245,M. Lewis-Skelly,2024,45.0,FA Cup,England,42.0,Arsenal,1.0,90.0,6.700000,0.0,0.0,,34.0
+890721,21,Myles Lewis-Skelly,313245,M. Lewis-Skelly,2024,46.0,EFL Trophy,England,7189.0,Arsenal U21,1.0,90.0,6.700000,0.0,0.0,,66.0
+890721,21,Myles Lewis-Skelly,313245,M. Lewis-Skelly,2024,2.0,UEFA Champions League,World,42.0,Arsenal,13.0,566.0,6.900000,,1.0,1.0,226.0
+890721,21,Myles Lewis-Skelly,313245,M. Lewis-Skelly,2024,937.0,Emirates Cup,World,42.0,Arsenal,13.0,566.0,6.900000,,1.0,1.0,226.0
+890721,21,Myles Lewis-Skelly,313245,M. Lewis-Skelly,2024,32.0,World Cup - Qualification Europe,World,10.0,England,4.0,348.0,7.2,1.0,0.0,1.0,269.0
+1004301,22,Jérémy Jacquet,367636,J. Jacquet,2024,62.0,Ligue 2,France,99.0,Clermont Foot,17.0,1460.0,7.100000,2.0,1.0,7.0,1076.0
+1004301,22,Jérémy Jacquet,367636,J. Jacquet,2024,66.0,Coupe de France,France,99.0,Clermont Foot,1.0,90.0,,0.0,,,
+1004301,22,Jérémy Jacquet,367636,J. Jacquet,2024,893.0,UEFA U19 Championship - Qualification,World,10334.0,France U19,5.0,450.0,,1.0,,,
+1004301,22,Jérémy Jacquet,367636,J. Jacquet,2024,493.0,UEFA U19 Championship,World,10334.0,France U19,5.0,406.0,,1.0,,,
+1004301,22,Jérémy Jacquet,367636,J. Jacquet,2024,61.0,Ligue 1,France,94.0,Rennes,0.0,0.0,7.154545,0.0,1.0,8.0,490.0
+890290,23,Dean Huijsen,361497,D. Huijsen,2024,39.0,Premier League,England,35.0,Bournemouth,38.0,2422.0,7.229032,3.0,2.0,12.0,1601.0
+890290,23,Dean Huijsen,361497,D. Huijsen,2024,135.0,Serie A,Italy,496.0,Juventus,0.0,0.0,,0.0,,,
+890290,23,Dean Huijsen,361497,D. Huijsen,2024,45.0,FA Cup,England,35.0,Bournemouth,2.0,180.0,7.000000,,0.0,,126.0
+890290,23,Dean Huijsen,361497,D. Huijsen,2024,48.0,League Cup,England,35.0,Bournemouth,1.0,90.0,6.900000,,0.0,,56.0
+890290,23,Dean Huijsen,361497,D. Huijsen,2024,667.0,Friendlies Clubs,World,497.0,AS Roma,0.0,0.0,,0.0,,,
+890290,23,Dean Huijsen,361497,D. Huijsen,2024,893.0,UEFA U19 Championship - Qualification,World,10340.0,Netherlands U19,0.0,0.0,,0.0,,,
+890290,23,Dean Huijsen,361497,D. Huijsen,2024,5.0,UEFA Nations League,World,9.0,Spain,2.0,385.0,6.98,0.0,1.0,1.0,341.0
+890290,23,Dean Huijsen,361497,D. Huijsen,2024,32.0,World Cup - Qualification Europe,World,9.0,Spain,2.0,180.0,8.1,0.0,0.0,2.0,177.0
+670858,27,Lewis Hall,284492,L. Hall,2024,39.0,Premier League,England,49.0,Chelsea,,,,,,,
+670858,27,Lewis Hall,284492,L. Hall,2024,39.0,Premier League,England,34.0,Newcastle,27.0,2192.0,7.274074,0.0,4.0,7.0,1313.0
+670858,27,Lewis Hall,284492,L. Hall,2024,48.0,League Cup,England,34.0,Newcastle,6.0,447.0,7.183333,0.0,0.0,5.0,214.0
+670858,27,Lewis Hall,284492,L. Hall,2024,45.0,FA Cup,England,34.0,Newcastle,1.0,21.0,7.300000,0.0,0.0,,29.0
+670858,27,Lewis Hall,284492,L. Hall,2024,667.0,Friendlies Clubs,World,34.0,Newcastle,0.0,0.0,,0.0,,,
+670858,27,Lewis Hall,284492,L. Hall,2024,5.0,UEFA Nations League,World,10.0,England,2.0,135.0,7.1,0.0,0.0,,107.0
+724129,28,Matias Fernandez-Pardo,340077,M. Fernandez-Pardo,2024,61.0,Ligue 1,France,79.0,Lille,,,,,,,
+724129,28,Matias Fernandez-Pardo,340077,M. Fernandez-Pardo,2024,144.0,Jupiler Pro League,Belgium,631.0,Gent,,,,,,,
+724129,28,Matias Fernandez-Pardo,340077,M. Fernandez-Pardo,2024,469.0,National 3 - Group J,France,9234.0,Lille II,1.0,81.0,,0.0,,,
+724129,28,Matias Fernandez-Pardo,340077,M. Fernandez-Pardo,2024,66.0,Coupe de France,France,79.0,Lille,,,,,,,
+724129,28,Matias Fernandez-Pardo,340077,M. Fernandez-Pardo,2024,147.0,Cup,Belgium,631.0,Gent,0.0,0.0,,0.0,,,
+724129,28,Matias Fernandez-Pardo,340077,M. Fernandez-Pardo,2024,2.0,UEFA Champions League,World,79.0,Lille,,,,,,,
+724129,28,Matias Fernandez-Pardo,340077,M. Fernandez-Pardo,2024,848.0,UEFA Europa Conference League,World,631.0,Gent,4.0,222.0,,1.0,,,
+724129,28,Matias Fernandez-Pardo,340077,M. Fernandez-Pardo,2024,893.0,UEFA U19 Championship - Qualification,World,10327.0,Belgium U19,6.0,450.0,,3.0,,,
+1012534,29,Yankuba Minteh,383685,Y. Minteh,2024,88.0,Eredivisie,Netherlands,209.0,Feyenoord,,,,,,,
+1012534,29,Yankuba Minteh,383685,Y. Minteh,2024,39.0,Premier League,England,34.0,Newcastle,,,,,,,
+1012534,29,Yankuba Minteh,383685,Y. Minteh,2024,667.0,Friendlies Clubs,World,34.0,Newcastle,0.0,0.0,,0.0,,,
+1012534,29,Yankuba Minteh,383685,Y. Minteh,2024,39.0,Premier League,England,51.0,Brighton,33.0,1855.0,6.953125,6.0,4.0,27.0,444.0
+1012534,29,Yankuba Minteh,383685,Y. Minteh,2024,45.0,FA Cup,England,51.0,Brighton,4.0,350.0,7.275000,1.0,1.0,2.0,96.0
+1012534,29,Yankuba Minteh,383685,Y. Minteh,2024,48.0,League Cup,England,51.0,Brighton,1.0,82.0,6.300000,,0.0,1.0,16.0
+1012534,29,Yankuba Minteh,383685,Y. Minteh,2024,667.0,Friendlies Clubs,World,209.0,Feyenoord,0.0,0.0,,0.0,,,
+1185888,30,Ibrahim Mbaye,446249,I. Mbaye,2024,61.0,Ligue 1,France,85.0,Paris Saint Germain,17.0,336.0,6.444444,1.0,1.0,11.0,142.0
+1185888,30,Ibrahim Mbaye,446249,I. Mbaye,2024,66.0,Coupe de France,France,85.0,Paris Saint Germain,2.0,13.0,6.700000,,0.0,,5.0
+1185888,30,Ibrahim Mbaye,446249,I. Mbaye,2024,14.0,UEFA Youth League,World,7921.0,PSG U19,5.0,,,,,,
+1185888,30,Ibrahim Mbaye,446249,I. Mbaye,2024,2.0,UEFA Champions League,World,85.0,Paris Saint Germain,0.0,0.0,,0.0,,,
+1187629,31,Max Dowman,442044,M. Dowman,2024,702.0,Premier League 2 Division One,England,7189.0,Arsenal U21,3.0,37.0,6.650000,,0.0,2.0,4.0
+1187629,31,Max Dowman,442044,M. Dowman,2024,987.0,U18 Premier League - Championship,England,15388.0,Arsenal U18,3.0,37.0,6.650000,,0.0,2.0,4.0
+1187629,31,Max Dowman,442044,M. Dowman,2024,1068.0,FA Youth Cup,England,15388.0,Arsenal U18,3.0,330.0,,3.0,,,
+1187629,31,Max Dowman,442044,M. Dowman,2024,14.0,UEFA Youth League,World,22371.0,Arsenal U19,4.0,317.0,,1.0,,,
+926993,32,Victor Froholdt,388872,Victor Mow Froholdt,2024,893.0,UEFA U19 Championship - Qualification,World,10331.0,Denmark U19,5.0,364.0,,1.0,,,
+926993,32,Victor Froholdt,388872,Victor Mow Froholdt,2024,493.0,UEFA U19 Championship,World,10331.0,Denmark U19,0.0,0.0,,0.0,,,
+926993,32,Victor Froholdt,388872,Victor Mow Froholdt,2024,32.0,World Cup - Qualification Europe,World,21.0,Denmark,8.0,505.0,7.08,1.0,2.0,5.0,179.0
+926993,32,Victor Froholdt,388872,Victor Mow Froholdt,2024,119.0,Superliga,Denmark,400.0,FC Copenhagen,29.0,2002.0,7.089655,3.0,2.0,9.0,863.0
+926993,32,Victor Froholdt,388872,Victor Mow Froholdt,2024,121.0,DBU Pokalen,Denmark,400.0,FC Copenhagen,7.0,,,0.0,0.0,,
+926993,32,Victor Froholdt,388872,Victor Mow Froholdt,2024,848.0,UEFA Europa Conference League,World,400.0,FC Copenhagen,16.0,920.0,6.868750,3.0,0.0,10.0,384.0
+926993,32,Victor Froholdt,388872,Victor Mow Froholdt,2024,5.0,UEFA Nations League,World,21.0,Denmark,1.0,37.0,6.300000,,0.0,,8.0
+926993,32,Victor Froholdt,388872,Victor Mow Froholdt,2024,10.0,Friendlies,World,10331.0,Denmark U19,3.0,,,0.0,0.0,,
+926993,32,Victor Froholdt,388872,Victor Mow Froholdt,2024,,Euro U19 - Qualification,,10331.0,Denmark U19,5.0,,,1.0,0.0,,
+926993,32,Victor Froholdt,388872,Victor Mow Froholdt,2024,886.0,UEFA U17 Championship - Qualification,World,17948.0,Denmark U17,3.0,,,0.0,1.0,,
+905011,34,Ibrahim Maza,380587,I. Maza,2024,79.0,2. Bundesliga,Germany,159.0,Hertha BSC,33.0,2658.0,7.087878,5.0,3.0,49.0,942.0
+905011,34,Ibrahim Maza,380587,I. Maza,2024,78.0,Bundesliga,Germany,168.0,Bayer Leverkusen,,,,,,,
+905011,34,Ibrahim Maza,380587,I. Maza,2024,81.0,DFB Pokal,Germany,159.0,Hertha BSC,3.0,255.0,7.000000,2.0,0.0,4.0,86.0
+905011,34,Ibrahim Maza,380587,I. Maza,2024,893.0,UEFA U19 Championship - Qualification,World,10336.0,Germany U19,3.0,186.0,,1.0,,,
+1067904,36,Bazoumana Touré,387643,B. Touré,2024,78.0,Bundesliga,Germany,167.0,1899 Hoffenheim,14.0,618.0,6.846153,,3.0,14.0,158.0
+1067904,36,Bazoumana Touré,387643,B. Touré,2024,113.0,Allsvenskan,Sweden,363.0,Hammarby FF,23.0,1705.0,7.338095,8.0,3.0,24.0,474.0
+1067904,36,Bazoumana Touré,387643,B. Touré,2024,115.0,Svenska Cupen,Sweden,363.0,Hammarby FF,0.0,0.0,,0.0,,,
+1067904,36,Bazoumana Touré,387643,B. Touré,2024,914.0,Tournoi Maurice Revello,World,11026.0,Côte d'Ivoire U20,3.0,231.0,,0.0,,,
+1108466,37,Rio Ngumoha,452685,R. Ngumoha,2024,987.0,U18 Premier League - Championship,England,15391.0,Chelsea U18,,,,,,,
+1108466,37,Rio Ngumoha,452685,R. Ngumoha,2024,702.0,Premier League 2 Division One,England,7196.0,Liverpool U21,5.0,18.0,7.200000,1.0,0.0,1.0,6.0
+1108466,37,Rio Ngumoha,452685,R. Ngumoha,2024,39.0,Premier League,England,40.0,Liverpool,0.0,0.0,,0.0,,,
+1108466,37,Rio Ngumoha,452685,R. Ngumoha,2024,987.0,U18 Premier League - Championship,England,15380.0,Liverpool U18,9.0,561.0,,0.0,,,
+1108466,37,Rio Ngumoha,452685,R. Ngumoha,2024,48.0,League Cup,England,40.0,Liverpool,0.0,0.0,,0.0,,,
+1108466,37,Rio Ngumoha,452685,R. Ngumoha,2024,45.0,FA Cup,England,40.0,Liverpool,1.0,72.0,6.700000,0.0,0.0,1.0,18.0
+1108466,37,Rio Ngumoha,452685,R. Ngumoha,2024,1068.0,FA Youth Cup,England,15380.0,Liverpool U18,1.0,90.0,,0.0,,,
+1108466,37,Rio Ngumoha,452685,R. Ngumoha,2024,14.0,UEFA Youth League,World,7909.0,Liverpool U19,1.0,16.0,6.300000,,0.0,,12.0
+1168219,38,Said El Mala,432310,S. El Mala,2024,80.0,3. Liga,Germany,1620.0,FC Viktoria Köln,32.0,2197.0,7.245000,13.0,1.0,47.0,267.0
+1168219,38,Said El Mala,432310,S. El Mala,2024,32.0,World Cup - Qualification Europe,World,25.0,Germany,0.0,,,0.0,0.0,,
+763079,39,Abdukodir Khusanov,360114,A. Khusanov,2024,61.0,Ligue 1,France,116.0,Lens,13.0,975.0,7.158333,,0.0,6.0,534.0
+763079,39,Abdukodir Khusanov,360114,A. Khusanov,2024,39.0,Premier League,England,50.0,Manchester City,11.0,504.0,6.733333,,0.0,,391.0
+763079,39,Abdukodir Khusanov,360114,A. Khusanov,2024,469.0,National 3 - Group J,France,9233.0,Lens II,0.0,0.0,,0.0,,,
+763079,39,Abdukodir Khusanov,360114,A. Khusanov,2024,45.0,FA Cup,England,50.0,Manchester City,4.0,90.0,7.050000,1.0,0.0,1.0,89.0
+763079,39,Abdukodir Khusanov,360114,A. Khusanov,2024,66.0,Coupe de France,France,116.0,Lens,4.0,90.0,7.050000,1.0,0.0,1.0,89.0
+763079,39,Abdukodir Khusanov,360114,A. Khusanov,2024,2.0,UEFA Champions League,World,50.0,Manchester City,2.0,90.0,6.900000,,0.0,1.0,57.0
+763079,39,Abdukodir Khusanov,360114,A. Khusanov,2024,848.0,UEFA Europa Conference League,World,116.0,Lens,2.0,154.0,7.000000,,0.0,1.0,57.0
+763079,39,Abdukodir Khusanov,360114,A. Khusanov,2024,532.0,AFC U23 Asian Cup,World,10963.0,Uzbekistan U23,2.0,154.0,7.000000,,0.0,1.0,57.0
+763079,39,Abdukodir Khusanov,360114,A. Khusanov,2024,480.0,Olympics Men,World,10963.0,Uzbekistan U23,3.0,270.0,,0.0,,,
+655006,42,Diego Moreira,335056,Diego Moreira,2024,702.0,Premier League 2 Division One,England,7192.0,Chelsea U21,0.0,0.0,,0.0,,,
+655006,42,Diego Moreira,335056,Diego Moreira,2024,39.0,Premier League,England,49.0,Chelsea,0.0,0.0,,0.0,,,
+655006,42,Diego Moreira,335056,Diego Moreira,2024,48.0,League Cup,England,49.0,Chelsea,0.0,0.0,,0.0,,,
+655006,42,Diego Moreira,335056,Diego Moreira,2024,45.0,FA Cup,England,49.0,Chelsea,0.0,0.0,,0.0,,,
+655006,42,Diego Moreira,335056,Diego Moreira,2024,848.0,UEFA Europa Conference League,World,49.0,Chelsea,0.0,0.0,,0.0,,,
+655006,42,Diego Moreira,335056,Diego Moreira,2024,32.0,World Cup - Qualification Europe,World,1.0,Belgium,2.0,26.0,6.6,0.0,0.0,,24.0
+655006,42,Diego Moreira,335056,Diego Moreira,2024,61.0,Ligue 1,France,95.0,Strasbourg,32.0,2574.0,7.056250,2.0,7.0,19.0,1113.0
+655006,42,Diego Moreira,335056,Diego Moreira,2024,66.0,Coupe de France,France,95.0,Strasbourg,2.0,,,0.0,0.0,,
+655006,42,Diego Moreira,335056,Diego Moreira,2024,10.0,Friendlies,World,8216.0,Portugal U21,1.0,,,0.0,0.0,,
+816585,43,Can Uzun,339887,C. Uzun,2024,78.0,Bundesliga,Germany,169.0,Eintracht Frankfurt,33.0,674.0,6.785000,4.0,1.0,23.0,279.0
+816585,43,Can Uzun,339887,C. Uzun,2024,81.0,DFB Pokal,Germany,169.0,Eintracht Frankfurt,3.0,8.0,6.300000,,0.0,,2.0
+816585,43,Can Uzun,339887,C. Uzun,2024,3.0,UEFA Europa League,World,169.0,Eintracht Frankfurt,12.0,330.0,6.850000,1.0,1.0,7.0,158.0
+816585,43,Can Uzun,339887,C. Uzun,2024,10.0,Friendlies,World,777.0,Türkiye,1.0,14.0,,0.0,,,
+816585,43,Can Uzun,339887,C. Uzun,2024,5.0,UEFA Nations League,World,777.0,Türkiye,1.0,9.0,6.6,0.0,0.0,,8.0
+816585,43,Can Uzun,339887,C. Uzun,2024,32.0,World Cup - Qualification Europe,World,777.0,Türkiye,1.0,21.0,7,0.0,0.0,2.0,18.0
+904802,44,Jorrel Hato,341642,J. Hato,2024,88.0,Eredivisie,Netherlands,194.0,Ajax,31.0,2593.0,7.138709,2.0,6.0,13.0,1556.0
+904802,44,Jorrel Hato,341642,J. Hato,2024,90.0,KNVB Beker,Netherlands,194.0,Ajax,2.0,180.0,7.000000,0.0,0.0,,44.0
+904802,44,Jorrel Hato,341642,J. Hato,2024,3.0,UEFA Europa League,World,194.0,Ajax,11.0,881.0,6.800000,,0.0,4.0,432.0
+904802,44,Jorrel Hato,341642,J. Hato,2024,667.0,Friendlies Clubs,World,194.0,Ajax,0.0,0.0,,0.0,,,
+904802,44,Jorrel Hato,341642,J. Hato,2024,10.0,Friendlies,World,1118.0,Netherlands,0.0,0.0,,0.0,,,
+904802,44,Jorrel Hato,341642,J. Hato,2024,5.0,UEFA Nations League,World,1118.0,Netherlands,5.0,289.0,6.7,0.0,0.0,2.0,165.0
+904802,44,Jorrel Hato,341642,J. Hato,2024,32.0,World Cup - Qualification Europe,World,1118.0,Netherlands,0.0,,,0.0,0.0,,
+923831,46,Leny Yoro,342970,L. Yoro,2024,39.0,Premier League,England,33.0,Manchester United,21.0,1169.0,6.657142,,0.0,3.0,757.0
+923831,46,Leny Yoro,342970,L. Yoro,2024,61.0,Ligue 1,France,79.0,Lille,0.0,0.0,,0.0,,,
+923831,46,Leny Yoro,342970,L. Yoro,2024,45.0,FA Cup,England,33.0,Manchester United,3.0,159.0,6.666666,,0.0,,117.0
+923831,46,Leny Yoro,342970,L. Yoro,2024,48.0,League Cup,England,33.0,Manchester United,1.0,90.0,6.200000,,0.0,,74.0
+923831,46,Leny Yoro,342970,L. Yoro,2024,3.0,UEFA Europa League,World,33.0,Manchester United,9.0,642.0,7.125000,1.0,1.0,4.0,401.0
+895937,48,Marco Palestra,383018,M. Palestra,2024,135.0,Serie A,Italy,499.0,Atalanta,31.0,218.0,6.737500,,0.0,,84.0
+895937,48,Marco Palestra,383018,M. Palestra,2024,547.0,Super Cup,Italy,499.0,Atalanta,1.0,22.0,6.700000,,0.0,,10.0
+895937,48,Marco Palestra,383018,M. Palestra,2024,2.0,UEFA Champions League,World,499.0,Atalanta,10.0,71.0,6.400000,,0.0,,37.0
+895937,48,Marco Palestra,383018,M. Palestra,2024,531.0,UEFA Super Cup,World,499.0,Atalanta,1.0,0.0,,0.0,,,
+895937,48,Marco Palestra,383018,M. Palestra,2024,893.0,UEFA U19 Championship - Qualification,World,10338.0,Italy U19,6.0,523.0,,1.0,,,
+895937,48,Marco Palestra,383018,M. Palestra,2024,137.0,Coppa Italia,Italy,499.0,Atalanta,1.0,90.0,6.900000,0.0,0.0,,36.0
+895937,48,Marco Palestra,383018,M. Palestra,2024,32.0,World Cup - Qualification Europe,World,768.0,Italy,2.0,85.0,6.4,0.0,0.0,,10.0
+822959,49,Tom Bischof,325975,T. Bischof,2024,78.0,Bundesliga,Germany,157.0,Bayern München,,,7.287096,,2.0,33.0,1370.0
+822959,49,Tom Bischof,325975,T. Bischof,2024,81.0,DFB Pokal,Germany,167.0,1899 Hoffenheim,2.0,91.0,6.900000,0.0,0.0,1.0,45.0
+822959,49,Tom Bischof,325975,T. Bischof,2024,78.0,Bundesliga,Germany,167.0,1899 Hoffenheim,31.0,2567.0,7.287096,5.0,2.0,33.0,1370.0
+822959,49,Tom Bischof,325975,T. Bischof,2024,81.0,DFB Pokal,Germany,157.0,Bayern München,2.0,91.0,6.900000,,0.0,1.0,45.0
+822959,49,Tom Bischof,325975,T. Bischof,2024,3.0,UEFA Europa League,World,167.0,1899 Hoffenheim,8.0,631.0,7.387500,1.0,1.0,10.0,379.0
+822959,49,Tom Bischof,325975,T. Bischof,2024,893.0,UEFA U19 Championship - Qualification,World,10336.0,Germany U19,6.0,539.0,,2.0,,,
+822959,49,Tom Bischof,325975,T. Bischof,2024,5.0,UEFA Nations League,World,25.0,Germany,1.0,25.0,6.9,0.0,0.0,,23.0
+974982,51,Ousmane Diomande,354753,O. Diomande,2024,94.0,Primeira Liga,Portugal,228.0,Sporting CP,31.0,2526.0,7.067741,2.0,0.0,29.0,2124.0
+974982,51,Ousmane Diomande,354753,O. Diomande,2024,97.0,Taça da Liga,Portugal,228.0,Sporting CP,2.0,,,0.0,0.0,,
+974982,51,Ousmane Diomande,354753,O. Diomande,2024,96.0,Taça de Portugal,Portugal,228.0,Sporting CP,3.0,,,0.0,0.0,,
+974982,51,Ousmane Diomande,354753,O. Diomande,2024,550.0,Super Cup,Portugal,228.0,Sporting CP,1.0,,,0.0,0.0,,
+974982,51,Ousmane Diomande,354753,O. Diomande,2024,2.0,UEFA Champions League,World,228.0,Sporting CP,9.0,752.0,6.655555,,0.0,1.0,498.0
+974982,51,Ousmane Diomande,354753,O. Diomande,2024,10.0,Friendlies,World,1501.0,Ivory Coast,2.0,,,1.0,0.0,,
+727089,52,Noah Sadiki,365331,N. Sadiki,2024,144.0,Jupiler Pro League,Belgium,1393.0,Union St. Gilloise,39.0,3306.0,7.010810,1.0,3.0,13.0,1276.0
+727089,52,Noah Sadiki,365331,N. Sadiki,2024,147.0,Cup,Belgium,1393.0,Union St. Gilloise,3.0,270.0,,1.0,,,
+727089,52,Noah Sadiki,365331,N. Sadiki,2024,3.0,UEFA Europa League,World,1393.0,Union St. Gilloise,10.0,885.0,7.110000,,0.0,5.0,415.0
+727089,52,Noah Sadiki,365331,N. Sadiki,2024,2.0,UEFA Champions League,World,1393.0,Union St. Gilloise,10.0,885.0,7.110000,,0.0,5.0,415.0
+727089,52,Noah Sadiki,365331,N. Sadiki,2024,893.0,UEFA U19 Championship - Qualification,World,10327.0,Belgium U19,0.0,0.0,,0.0,,,
+849410,53,Valentín Barco,319572,V. Barco,2024,128.0,Liga Profesional Argentina,Argentina,451.0,Boca Juniors,,,,,,,
+849410,53,Valentín Barco,319572,V. Barco,2024,1098.0,Paulista Série B,Brazil,10187.0,Argentina U23,5.0,390.0,,0.0,,,
+849410,53,Valentín Barco,319572,V. Barco,2024,61.0,Ligue 1,France,95.0,Strasbourg,14.0,1166.0,7.057142,0.0,2.0,5.0,697.0
+849410,53,Valentín Barco,319572,V. Barco,2024,140.0,La Liga,Spain,536.0,Sevilla,7.0,286.0,6.685714,0.0,0.0,5.0,134.0
+849410,53,Valentín Barco,319572,V. Barco,2024,39.0,Premier League,England,51.0,Brighton,0.0,0.0,,0.0,,,
+849410,53,Valentín Barco,319572,V. Barco,2024,66.0,Coupe de France,France,95.0,Strasbourg,1.0,33.0,,0.0,,,
+849410,53,Valentín Barco,319572,V. Barco,2024,143.0,Copa del Rey,Spain,536.0,Sevilla,2.0,180.0,,0.0,,,
+849410,53,Valentín Barco,319572,V. Barco,2024,45.0,FA Cup,England,51.0,Brighton,0.0,0.0,,0.0,,,
+849410,53,Valentín Barco,319572,V. Barco,2024,48.0,League Cup,England,51.0,Brighton,0.0,0.0,,0.0,,,
+849410,53,Valentín Barco,319572,V. Barco,2024,667.0,Friendlies Clubs,World,451.0,Boca Juniors,0.0,0.0,,0.0,,,
+849410,53,Valentín Barco,319572,V. Barco,2024,1060.0,CONMEBOL - Pre-Olympic Tournament,World,10187.0,Argentina U23,,,,,,,
+849410,53,Valentín Barco,319572,V. Barco,2024,10.0,Friendlies,World,26.0,Argentina,1.0,34.0,6.900000,0.0,,,32.0
+646750,54,Cristhian Mosquera,333682,Cristhian Mosquera,2024,140.0,La Liga,Spain,532.0,Valencia,37.0,3320.0,6.848648,1.0,0.0,4.0,1998.0
+646750,54,Cristhian Mosquera,333682,Cristhian Mosquera,2024,143.0,Copa del Rey,Spain,532.0,Valencia,4.0,296.0,6.400000,0.0,0.0,,85.0
+646750,54,Cristhian Mosquera,333682,Cristhian Mosquera,2024,480.0,Olympics Men,World,10182.0,Spain U23,4.0,270.0,6.966666,,1.0,3.0,285.0
+823486,55,Michael Kayode,342022,M. Kayode,2024,39.0,Premier League,England,55.0,Brentford,12.0,527.0,6.890909,0.0,1.0,2.0,173.0
+823486,55,Michael Kayode,342022,M. Kayode,2024,137.0,Coppa Italia,Italy,502.0,Fiorentina,0.0,0.0,,0.0,,,
+823486,55,Michael Kayode,342022,M. Kayode,2024,848.0,UEFA Europa Conference League,World,502.0,Fiorentina,8.0,438.0,6.600000,,1.0,4.0,205.0
+823486,55,Michael Kayode,342022,M. Kayode,2024,135.0,Serie A,Italy,502.0,Fiorentina,5.0,123.0,6.800000,0.0,0.0,1.0,47.0
+1077175,56,Honest Ahanor,453906,H. Ahanor,2024,135.0,Serie A,Italy,495.0,Genoa,17.0,270.0,6.733333,,0.0,3.0,62.0
+1077175,56,Honest Ahanor,453906,H. Ahanor,2024,705.0,Campionato Primavera - 1,Italy,24732.0,Genoa U20,3.0,240.0,,1.0,,,
+1077175,56,Honest Ahanor,453906,H. Ahanor,2024,137.0,Coppa Italia,Italy,495.0,Genoa,0.0,0.0,,0.0,,,
+1060087,57,Charalampos Kostoulas,392482,C. Kostoulas,2024,197.0,Super League 1,Greece,553.0,Olympiakos Piraeus,12.0,497.0,7.245454,4.0,0.0,19.0,166.0
+1060087,57,Charalampos Kostoulas,392482,C. Kostoulas,2024,199.0,Cup,Greece,553.0,Olympiakos Piraeus,5.0,274.0,,0.0,,,
+1060087,57,Charalampos Kostoulas,392482,C. Kostoulas,2024,3.0,UEFA Europa League,World,553.0,Olympiakos Piraeus,9.0,422.0,6.887500,,1.0,7.0,114.0
+1060087,57,Charalampos Kostoulas,392482,C. Kostoulas,2024,893.0,UEFA U19 Championship - Qualification,World,10364.0,Greece U19,6.0,264.0,,0.0,,,
+1060087,57,Charalampos Kostoulas,392482,C. Kostoulas,2024,886.0,UEFA U17 Championship - Qualification,World,17956.0,Greece U17,2.0,134.0,,1.0,,,
+1060087,57,Charalampos Kostoulas,392482,C. Kostoulas,2024,32.0,World Cup - Qualification Europe,World,1117.0,Greece,2.0,27.0,6.3,0.0,0.0,,7.0
+866246,61,Lucas Bergvall,347316,L. Bergvall,2024,39.0,Premier League,England,47.0,Tottenham,27.0,1202.0,6.726923,0.0,1.0,7.0,688.0
+866246,61,Lucas Bergvall,347316,L. Bergvall,2024,113.0,Allsvenskan,Sweden,364.0,Djurgardens IF,12.0,927.0,7.325000,3.0,1.0,22.0,452.0
+866246,61,Lucas Bergvall,347316,L. Bergvall,2024,48.0,League Cup,England,47.0,Tottenham,4.0,196.0,7.000000,1.0,0.0,2.0,74.0
+866246,61,Lucas Bergvall,347316,L. Bergvall,2024,45.0,FA Cup,England,47.0,Tottenham,2.0,142.0,6.950000,0.0,0.0,1.0,67.0
+866246,61,Lucas Bergvall,347316,L. Bergvall,2024,3.0,UEFA Europa League,World,47.0,Tottenham,12.0,792.0,7.066666,,2.0,6.0,373.0
+866246,61,Lucas Bergvall,347316,L. Bergvall,2024,667.0,Friendlies Clubs,World,47.0,Tottenham,0.0,0.0,,0.0,,,
+866246,61,Lucas Bergvall,347316,L. Bergvall,2024,893.0,UEFA U19 Championship - Qualification,World,10380.0,Sweden U19,1.0,90.0,,0.0,,,
+866246,61,Lucas Bergvall,347316,L. Bergvall,2024,10.0,Friendlies,World,5.0,Sweden,1.0,31.0,6.900000,0.0,,,16.0
+866246,61,Lucas Bergvall,347316,L. Bergvall,2024,5.0,UEFA Nations League,World,5.0,Sweden,3.0,52.0,6.77,0.0,0.0,,48.0
+866246,61,Lucas Bergvall,347316,L. Bergvall,2024,32.0,World Cup - Qualification Europe,World,5.0,Sweden,4.0,170.0,6.83,0.0,0.0,4.0,53.0
+748804,65,Mika Godts,340153,M. Godts,2024,88.0,Eredivisie,Netherlands,194.0,Ajax,29.0,1653.0,7.034482,4.0,2.0,35.0,623.0
+748804,65,Mika Godts,340153,M. Godts,2024,89.0,Eerste Divisie,Netherlands,425.0,Jong Ajax,0.0,0.0,,0.0,,,
+748804,65,Mika Godts,340153,M. Godts,2024,90.0,KNVB Beker,Netherlands,194.0,Ajax,1.0,84.0,6.200000,,0.0,,29.0
+748804,65,Mika Godts,340153,M. Godts,2024,3.0,UEFA Europa League,World,194.0,Ajax,11.0,595.0,6.936363,3.0,2.0,10.0,163.0
+748804,65,Mika Godts,340153,M. Godts,2024,667.0,Friendlies Clubs,World,194.0,Ajax,0.0,0.0,,0.0,,,
+748804,65,Mika Godts,340153,M. Godts,2024,893.0,UEFA U19 Championship - Qualification,World,10327.0,Belgium U19,3.0,162.0,,0.0,,,
+1364454,67,Christian Kofane,505295,Christian Kofane,2024,141.0,Segunda División,Spain,722.0,Albacete,20.0,1247.0,6.890000,8.0,1.0,28.0,123.0
+971570,69,Endrick,377122,Endrick,2024,1098.0,Paulista Série B,Brazil,10171.0,Brazil  U23,7.0,511.0,,2.0,,,
+971570,69,Endrick,377122,Endrick,2024,140.0,La Liga,Spain,541.0,Real Madrid,37.0,402.0,6.600000,1.0,0.0,19.0,72.0
+971570,69,Endrick,377122,Endrick,2024,71.0,Serie A,Brazil,121.0,Palmeiras,6.0,456.0,6.716666,,0.0,11.0,96.0
+971570,69,Endrick,377122,Endrick,2024,475.0,Paulista - A1,Brazil,121.0,Palmeiras,6.0,473.0,7.483333,2.0,,11.0,131.0
+971570,69,Endrick,377122,Endrick,2024,143.0,Copa del Rey,Spain,541.0,Real Madrid,4.0,206.0,7.500000,3.0,0.0,12.0,63.0
+971570,69,Endrick,377122,Endrick,2024,73.0,Copa Do Brasil,Brazil,121.0,Palmeiras,2.0,153.0,7.200000,,0.0,3.0,35.0
+971570,69,Endrick,377122,Endrick,2024,2.0,UEFA Champions League,World,541.0,Real Madrid,14.0,134.0,6.780000,1.0,0.0,7.0,33.0
+971570,69,Endrick,377122,Endrick,2024,531.0,UEFA Super Cup,World,541.0,Real Madrid,0.0,0.0,,0.0,,,
+971570,69,Endrick,377122,Endrick,2024,1168.0,FIFA Intercontinental Cup,World,541.0,Real Madrid,0.0,0.0,,0.0,,,
+971570,69,Endrick,377122,Endrick,2024,13.0,CONMEBOL Libertadores,World,121.0,Palmeiras,5.0,297.0,7.100000,2.0,1.0,3.0,41.0
+971570,69,Endrick,377122,Endrick,2024,9.0,Copa America,World,6.0,Brazil,4.0,130.0,6.325000,,0.0,1.0,9.0
+971570,69,Endrick,377122,Endrick,2024,1060.0,CONMEBOL - Pre-Olympic Tournament,World,10171.0,Brazil  U23,4.0,130.0,6.325000,,0.0,1.0,9.0
+971570,69,Endrick,377122,Endrick,2024,10.0,Friendlies,World,6.0,Brazil,4.0,117.0,7.166666,3.0,0.0,7.0,13.0
+943837,71,Vitor Roque,340279,Vitor Roque,2024,606.0,Paranaense - 1,Brazil,134.0,Atletico Paranaense,,,,,,,
+943837,71,Vitor Roque,340279,Vitor Roque,2024,140.0,La Liga,Spain,529.0,Barcelona,0.0,0.0,6.672727,0.0,0.0,31.0,188.0
+943837,71,Vitor Roque,340279,Vitor Roque,2024,140.0,La Liga,Spain,543.0,Real Betis,22.0,1237.0,6.672727,4.0,0.0,31.0,188.0
+943837,71,Vitor Roque,340279,Vitor Roque,2024,848.0,UEFA Europa Conference League,World,543.0,Real Betis,8.0,290.0,6.557142,,0.0,8.0,47.0
+943837,71,Vitor Roque,340279,Vitor Roque,2024,143.0,Copa del Rey,Spain,543.0,Real Betis,4.0,213.0,6.85,3.0,0.0,18.0,29.0
+571604,72,Giorgio Scalvini,289761,G. Scalvini,2024,135.0,Serie A,Italy,499.0,Atalanta,8.0,273.0,6.740000,,0.0,3.0,194.0
+571604,72,Giorgio Scalvini,289761,G. Scalvini,2024,547.0,Super Cup,Italy,499.0,Atalanta,1.0,62.0,6.700000,,0.0,1.0,25.0
+571604,72,Giorgio Scalvini,289761,G. Scalvini,2024,137.0,Coppa Italia,Italy,499.0,Atalanta,0.0,0.0,,0.0,,,
+571604,72,Giorgio Scalvini,289761,G. Scalvini,2024,2.0,UEFA Champions League,World,499.0,Atalanta,2.0,34.0,6.700000,,0.0,,13.0
+571604,72,Giorgio Scalvini,289761,G. Scalvini,2024,531.0,UEFA Super Cup,World,499.0,Atalanta,0.0,0.0,,0.0,,,
+571604,72,Giorgio Scalvini,289761,G. Scalvini,2024,10.0,Friendlies,World,768.0,Italy,1.0,90.0,,0.0,,,
+571604,72,Giorgio Scalvini,289761,G. Scalvini,2024,32.0,World Cup - Qualification Europe,World,768.0,Italy,0.0,,,0.0,0.0,,
+654982,74,Bilal El Khannouss,340573,B. El Khannouss,2024,39.0,Premier League,England,46.0,Leicester,32.0,2194.0,6.887500,2.0,3.0,19.0,956.0
+654982,74,Bilal El Khannouss,340573,B. El Khannouss,2024,144.0,Jupiler Pro League,Belgium,742.0,Genk,1.0,69.0,7.300000,0.0,1.0,,41.0
+654982,74,Bilal El Khannouss,340573,B. El Khannouss,2024,48.0,League Cup,England,46.0,Leicester,2.0,83.0,7.000000,1.0,0.0,2.0,45.0
+654982,74,Bilal El Khannouss,340573,B. El Khannouss,2024,45.0,FA Cup,England,46.0,Leicester,2.0,150.0,7.400000,0.0,2.0,1.0,74.0
+654982,74,Bilal El Khannouss,340573,B. El Khannouss,2024,667.0,Friendlies Clubs,World,742.0,Genk,0.0,0.0,,0.0,,,
+654982,74,Bilal El Khannouss,340573,B. El Khannouss,2024,480.0,Olympics Men,World,10179.0,Morocco U23,5.0,438.0,,1.0,,,
+654982,74,Bilal El Khannouss,340573,B. El Khannouss,2024,10.0,Friendlies,World,31.0,Morocco,1.0,3.0,,0.0,,,
+876631,75,Habib Diarra,327631,H. Diarra,2024,61.0,Ligue 1,France,95.0,Strasbourg,30.0,2356.0,6.936666,4.0,5.0,20.0,912.0
+876631,75,Habib Diarra,327631,H. Diarra,2024,66.0,Coupe de France,France,95.0,Strasbourg,1.0,16.0,7.200000,,0.0,1.0,14.0
+876631,75,Habib Diarra,327631,H. Diarra,2024,10.0,Friendlies,World,13.0,Senegal,2.0,107.0,,0.0,,,
+990148,76,Konstantinos Karetsas,404891,K. Karetsas,2024,144.0,Jupiler Pro League,Belgium,742.0,Genk,39.0,1656.0,6.941935,3.0,2.0,33.0,711.0
+990148,76,Konstantinos Karetsas,404891,K. Karetsas,2024,667.0,Friendlies Clubs,World,742.0,Genk,0.0,0.0,,0.0,,,
+990148,76,Konstantinos Karetsas,404891,K. Karetsas,2024,886.0,UEFA U17 Championship - Qualification,World,17942.0,Belgium U17,2.0,179.0,,0.0,,,
+990148,76,Konstantinos Karetsas,404891,K. Karetsas,2024,147.0,Cup,Belgium,742.0,Genk,15.0,1095.0,7.073333,5.0,4.0,28.0,383.0
+990148,76,Konstantinos Karetsas,404891,K. Karetsas,2024,5.0,UEFA Nations League,World,1117.0,Greece,2.0,118.0,7.35,1.0,0.0,5.0,35.0
+990148,76,Konstantinos Karetsas,404891,K. Karetsas,2024,32.0,World Cup - Qualification Europe,World,1117.0,Greece,6.0,314.0,7.17,2.0,1.0,5.0,121.0
+890719,77,Ethan Nwaneri,313236,E. Nwaneri,2024,921.0,UEFA U17 Championship,World,17949.0,England U17,4.0,331.0,,3.0,,,
+890719,77,Ethan Nwaneri,313236,E. Nwaneri,2024,886.0,UEFA U17 Championship - Qualification,World,17949.0,England U17,3.0,251.0,,3.0,,,
+890719,77,Ethan Nwaneri,313236,E. Nwaneri,2024,39.0,Premier League,England,42.0,Arsenal,36.0,946.0,6.915384,4.0,2.0,12.0,364.0
+890719,77,Ethan Nwaneri,313236,E. Nwaneri,2024,702.0,Premier League 2 Division One,England,7189.0,Arsenal U21,0.0,0.0,,0.0,,,
+890719,77,Ethan Nwaneri,313236,E. Nwaneri,2024,48.0,League Cup,England,42.0,Arsenal,4.0,268.0,7.225000,3.0,0.0,8.0,120.0
+890719,77,Ethan Nwaneri,313236,E. Nwaneri,2024,45.0,FA Cup,England,42.0,Arsenal,0.0,0.0,,0.0,,,
+890719,77,Ethan Nwaneri,313236,E. Nwaneri,2024,46.0,EFL Trophy,England,7189.0,Arsenal U21,0.0,0.0,,0.0,,,
+890719,77,Ethan Nwaneri,313236,E. Nwaneri,2024,2.0,UEFA Champions League,World,42.0,Arsenal,14.0,222.0,7.016666,2.0,0.0,9.0,59.0
+890719,77,Ethan Nwaneri,313236,E. Nwaneri,2024,937.0,Emirates Cup,World,42.0,Arsenal,14.0,222.0,7.016666,2.0,0.0,9.0,59.0
+890719,77,Ethan Nwaneri,313236,E. Nwaneri,2024,886.0,UEFA U17 Championship - Qualification,World,,,3.0,251.0,,3.0,,,
+890719,77,Ethan Nwaneri,313236,E. Nwaneri,2024,921.0,UEFA U17 Championship,World,,,4.0,331.0,,3.0,,,
+924117,79,Finn Jeltsch,394734,Finn Jeltsch,2024,81.0,DFB Pokal,Germany,171.0,1. FC Nürnberg,2.0,210.0,6.800000,0.0,0.0,1.0,96.0
+924117,79,Finn Jeltsch,394734,Finn Jeltsch,2024,78.0,Bundesliga,Germany,172.0,VfB Stuttgart,13.0,794.0,6.733333,,0.0,2.0,613.0
+924117,79,Finn Jeltsch,394734,Finn Jeltsch,2024,79.0,2. Bundesliga,Germany,171.0,1. FC Nürnberg,18.0,1586.0,6.872222,1.0,0.0,13.0,871.0
+924117,79,Finn Jeltsch,394734,Finn Jeltsch,2024,81.0,DFB Pokal,Germany,172.0,VfB Stuttgart,2.0,210.0,6.800000,,0.0,1.0,96.0
+924117,79,Finn Jeltsch,394734,Finn Jeltsch,2024,886.0,UEFA U17 Championship - Qualification,World,17954.0,Germany U17,0.0,0.0,,0.0,,,
+1111589,80,El Hadji Malick Diouf,409303,E. Diouf,2024,103.0,Eliteserien,Norway,325.0,Tromso,,,,,,,
+1111589,80,El Hadji Malick Diouf,409303,E. Diouf,2024,345.0,Czech Liga,Czech-Republic,560.0,Slavia Praha,15.0,946.0,7.300000,4.0,2.0,9.0,460.0
+1111589,80,El Hadji Malick Diouf,409303,E. Diouf,2024,347.0,Cup,Czech-Republic,560.0,Slavia Praha,2.0,73.0,,0.0,,,
+1111589,80,El Hadji Malick Diouf,409303,E. Diouf,2024,3.0,UEFA Europa League,World,560.0,Slavia Praha,8.0,598.0,7.150000,,1.0,11.0,269.0
+1111589,80,El Hadji Malick Diouf,409303,E. Diouf,2024,2.0,UEFA Champions League,World,560.0,Slavia Praha,2.0,180.0,7.050000,,0.0,1.0,34.0
+867688,81,Jack Hinshelwood,305730,J. Hinshelwood,2024,39.0,Premier League,England,51.0,Brighton,26.0,1854.0,6.900000,5.0,2.0,14.0,943.0
+867688,81,Jack Hinshelwood,305730,J. Hinshelwood,2024,45.0,FA Cup,England,51.0,Brighton,3.0,308.0,6.966666,,0.0,3.0,174.0
+867688,81,Jack Hinshelwood,305730,J. Hinshelwood,2024,48.0,League Cup,England,51.0,Brighton,2.0,112.0,6.700000,,0.0,1.0,39.0
+867688,81,Jack Hinshelwood,305730,J. Hinshelwood,2024,893.0,UEFA U19 Championship - Qualification,World,10332.0,England U19,3.0,270.0,,0.0,,,
+1006411,83,Jaydee Canvot,412759,J. Canvot,2024,61.0,Ligue 1,France,96.0,Toulouse,24.0,1116.0,6.723529,,0.0,3.0,527.0
+1006411,83,Jaydee Canvot,412759,J. Canvot,2024,469.0,National 3 - Group J,France,9949.0,Toulouse II,2.0,136.0,,0.0,,,
+1006411,83,Jaydee Canvot,412759,J. Canvot,2024,66.0,Coupe de France,France,96.0,Toulouse,1.0,63.0,7.200000,,0.0,,53.0
+717329,84,Nicolò Tresoldi,287923,N. Tresoldi,2024,79.0,2. Bundesliga,Germany,166.0,Hannover 96,34.0,2149.0,6.920588,7.0,1.0,49.0,342.0
+717329,84,Nicolò Tresoldi,287923,N. Tresoldi,2024,81.0,DFB Pokal,Germany,166.0,Hannover 96,1.0,90.0,6.900000,,0.0,5.0,10.0
+717329,84,Nicolò Tresoldi,287923,N. Tresoldi,2024,667.0,Friendlies Clubs,World,166.0,Hannover 96,0.0,0.0,,0.0,,,
+893661,86,Joel Ordóñez,354027,J. Ordoñez,2024,144.0,Jupiler Pro League,Belgium,569.0,Club Brugge KV,36.0,2452.0,6.903333,1.0,1.0,9.0,1854.0
+893661,86,Joel Ordóñez,354027,J. Ordoñez,2024,2.0,UEFA Champions League,World,569.0,Club Brugge KV,12.0,1048.0,6.733333,,0.0,2.0,604.0
+893661,86,Joel Ordóñez,354027,J. Ordoñez,2024,667.0,Friendlies Clubs,World,569.0,Club Brugge KV,0.0,0.0,,0.0,,,
+893661,86,Joel Ordóñez,354027,J. Ordoñez,2024,9.0,Copa America,World,2382.0,Ecuador,0.0,0.0,,0.0,,,
+893661,86,Joel Ordóñez,354027,J. Ordoñez,2024,10.0,Friendlies,World,2382.0,Ecuador,2.0,176.0,7.200000,0.0,0.0,,60.0
+893661,86,Joel Ordóñez,354027,J. Ordoñez,2024,147.0,Cup,Belgium,569.0,Club Brugge KV,3.0,213.0,6.533333,1.0,,1.0,152.0
+780136,87,Aleksandar Stanković,342230,A. Stanković,2024,207.0,Super League,Switzerland,644.0,FC Luzern,37.0,2977.0,7.000000,3.0,2.0,22.0,1689.0
+780136,87,Aleksandar Stanković,342230,A. Stanković,2024,209.0,Schweizer Cup,Switzerland,644.0,FC Luzern,37.0,2977.0,7.000000,3.0,2.0,22.0,1689.0
+780136,87,Aleksandar Stanković,342230,A. Stanković,2024,893.0,UEFA U19 Championship - Qualification,World,10346.0,Serbia U19,6.0,540.0,,1.0,,,
+780136,87,Aleksandar Stanković,342230,A. Stanković,2024,32.0,World Cup - Qualification Europe,World,14.0,Serbia,4.0,269.0,7.2,1.0,0.0,3.0,153.0
+929994,88,Kerim Alajbegovic,395559,Kerim-Sam Alajbegović,2024,78.0,Bundesliga,Germany,168.0,Bayer Leverkusen,0.0,0.0,,0.0,,,
+929994,88,Kerim Alajbegovic,395559,Kerim-Sam Alajbegović,2024,488.0,U19 Bundesliga,Germany,7886.0,Bayer Leverkusen U19,24.0,1938.0,,13.0,,,
+929994,88,Kerim Alajbegovic,395559,Kerim-Sam Alajbegović,2024,81.0,DFB Pokal,Germany,168.0,Bayer Leverkusen,0.0,0.0,,0.0,,,
+929994,88,Kerim Alajbegovic,395559,Kerim-Sam Alajbegović,2024,715.0,DFB Junioren Pokal,Germany,7886.0,Bayer Leverkusen U19,2.0,184.0,,0.0,,,
+929994,88,Kerim Alajbegovic,395559,Kerim-Sam Alajbegović,2024,14.0,UEFA Youth League,World,7886.0,Bayer Leverkusen U19,4.0,52.0,6.525000,,0.0,1.0,26.0
+929994,88,Kerim Alajbegovic,395559,Kerim-Sam Alajbegović,2024,2.0,UEFA Champions League,World,168.0,Bayer Leverkusen,0.0,0.0,,0.0,,,
+929994,88,Kerim Alajbegovic,395559,Kerim-Sam Alajbegović,2024,886.0,UEFA U17 Championship - Qualification,World,17943.0,Bosnia-Herzegovina U17,6.0,502.0,,3.0,,,
+929994,88,Kerim Alajbegovic,395559,Kerim-Sam Alajbegović,2024,32.0,World Cup - Qualification Europe,World,1113.0,Bosnia & Herzegovina,7.0,362.0,7.33,1.0,2.0,9.0,117.0
+717411,89,Yegor Yarmolyuk,263538,Y. Yarmolyuk,2024,39.0,Premier League,England,55.0,Brentford,31.0,1441.0,6.793333,0.0,0.0,5.0,739.0
+717411,89,Yegor Yarmolyuk,263538,Y. Yarmolyuk,2024,48.0,League Cup,England,55.0,Brentford,3.0,270.0,6.933333,0.0,0.0,,166.0
+717411,89,Yegor Yarmolyuk,263538,Y. Yarmolyuk,2024,45.0,FA Cup,England,55.0,Brentford,1.0,63.0,6.700000,0.0,0.0,,21.0
+717411,89,Yegor Yarmolyuk,263538,Y. Yarmolyuk,2024,914.0,Tournoi Maurice Revello,World,23313.0,Ukraine U23,4.0,125.0,,1.0,,,
+717411,89,Yegor Yarmolyuk,263538,Y. Yarmolyuk,2024,5.0,UEFA Nations League,World,772.0,Ukraine,2.0,118.0,6.85,0.0,0.0,1.0,48.0
+717411,89,Yegor Yarmolyuk,263538,Y. Yarmolyuk,2024,32.0,World Cup - Qualification Europe,World,772.0,Ukraine,6.0,435.0,6.83,0.0,0.0,1.0,277.0
+922769,91,Lewis Miley,328105,L. Miley,2024,702.0,Premier League 2 Division One,England,7199.0,Newcastle United U21,5.0,167.0,6.550000,,0.0,,98.0
+922769,91,Lewis Miley,328105,L. Miley,2024,39.0,Premier League,England,34.0,Newcastle,26.0,324.0,6.616666,1.0,0.0,2.0,190.0
+922769,91,Lewis Miley,328105,L. Miley,2024,45.0,FA Cup,England,34.0,Newcastle,3.0,236.0,7.533333,1.0,0.0,1.0,179.0
+922769,91,Lewis Miley,328105,L. Miley,2024,48.0,League Cup,England,34.0,Newcastle,5.0,2.0,,,0.0,,1.0
+922769,91,Lewis Miley,328105,L. Miley,2024,1156.0,National League Cup,England,7199.0,Newcastle United U21,1.0,90.0,,0.0,,,
+922769,91,Lewis Miley,328105,L. Miley,2024,667.0,Friendlies Clubs,World,34.0,Newcastle,0.0,0.0,,0.0,,,
+1107733,92,Harrison Armstrong,405360,H. Armstrong,2024,40.0,Championship,England,69.0,Derby,15.0,1106.0,6.813333,1.0,0.0,3.0,327.0
+1107733,92,Harrison Armstrong,405360,H. Armstrong,2024,39.0,Premier League,England,45.0,Everton,3.0,45.0,6.300000,0.0,0.0,1.0,13.0
+1107733,92,Harrison Armstrong,405360,H. Armstrong,2024,702.0,Premier League 2 Division One,England,7193.0,Everton U21,3.0,269.0,,1.0,,,
+1107733,92,Harrison Armstrong,405360,H. Armstrong,2024,987.0,U18 Premier League - Championship,England,15378.0,Everton U18,0.0,0.0,,0.0,,,
+1107733,92,Harrison Armstrong,405360,H. Armstrong,2024,48.0,League Cup,England,45.0,Everton,2.0,67.0,6.700000,0.0,0.0,,20.0
+1107733,92,Harrison Armstrong,405360,H. Armstrong,2024,45.0,FA Cup,England,45.0,Everton,1.0,68.0,7.700000,0.0,1.0,,36.0
+1107733,92,Harrison Armstrong,405360,H. Armstrong,2024,46.0,EFL Trophy,England,7193.0,Everton U21,2.0,152.0,7.000000,1.0,0.0,1.0,62.0
+1107733,92,Harrison Armstrong,405360,H. Armstrong,2024,871.0,Premier League Cup,England,7193.0,Everton U21,1.0,90.0,,0.0,,,
+1107733,92,Harrison Armstrong,405360,H. Armstrong,2024,1068.0,FA Youth Cup,England,15378.0,Everton U18,2.0,180.0,,3.0,,,
+1020191,93,Ismaëlo Ganiou,369500,I. Ganiou,2024,62.0,Ligue 2,France,3012.0,Annecy,12.0,973.0,7.175000,1.0,2.0,6.0,295.0
+1020191,93,Ismaëlo Ganiou,369500,I. Ganiou,2024,61.0,Ligue 1,France,116.0,Lens,0.0,0.0,,0.0,,,
+1020191,93,Ismaëlo Ganiou,369500,I. Ganiou,2024,469.0,National 3 - Group J,France,9233.0,Lens II,5.0,436.0,,0.0,,,
+1020191,93,Ismaëlo Ganiou,369500,I. Ganiou,2024,848.0,UEFA Europa Conference League,World,116.0,Lens,0.0,0.0,,0.0,,,
+1078163,94,Ayden Heaven,402329,A. Heaven,2024,39.0,Premier League,England,33.0,Manchester United,4.0,170.0,,0.0,,,
+1078163,94,Ayden Heaven,402329,A. Heaven,2024,702.0,Premier League 2 Division One,England,7189.0,Arsenal U21,8.0,638.0,,0.0,,,
+1078163,94,Ayden Heaven,402329,A. Heaven,2024,45.0,FA Cup,England,42.0,Arsenal,0.0,0.0,6.700000,0.0,0.0,1.0,6.0
+1078163,94,Ayden Heaven,402329,A. Heaven,2024,702.0,Premier League 2 Division One,England,7198.0,Manchester United U21,5.0,9.0,6.700000,,0.0,,
+1078163,94,Ayden Heaven,402329,A. Heaven,2024,39.0,Premier League,England,42.0,Arsenal,3.0,,,,,,
+1078163,94,Ayden Heaven,402329,A. Heaven,2024,987.0,U18 Premier League - Championship,England,15388.0,Arsenal U18,0.0,0.0,,0.0,,,
+1078163,94,Ayden Heaven,402329,A. Heaven,2024,45.0,FA Cup,England,33.0,Manchester United,2.0,30.0,6.700000,,0.0,1.0,6.0
+1078163,94,Ayden Heaven,402329,A. Heaven,2024,48.0,League Cup,England,42.0,Arsenal,2.0,10.0,6.700000,,0.0,,16.0
+1078163,94,Ayden Heaven,402329,A. Heaven,2024,46.0,EFL Trophy,England,7189.0,Arsenal U21,1.0,90.0,6.700000,0.0,0.0,1.0,80.0
+1078163,94,Ayden Heaven,402329,A. Heaven,2024,3.0,UEFA Europa League,World,33.0,Manchester United,3.0,90.0,6.900000,,0.0,,49.0
+1078163,94,Ayden Heaven,402329,A. Heaven,2024,14.0,UEFA Youth League,World,22371.0,Arsenal U19,3.0,90.0,6.900000,,0.0,,49.0
+1078163,94,Ayden Heaven,402329,A. Heaven,2024,2.0,UEFA Champions League,World,42.0,Arsenal,0.0,0.0,,0.0,,,
+1078163,94,Ayden Heaven,402329,A. Heaven,2024,937.0,Emirates Cup,World,42.0,Arsenal,0.0,0.0,,0.0,,,
+1004708,95,Josh Acheampong,366735,Joshua Kofi Acheampong,2024,702.0,Premier League 2 Division One,England,7192.0,Chelsea U21,4.0,90.0,7.200000,,0.0,,93.0
+1004708,95,Josh Acheampong,366735,Joshua Kofi Acheampong,2024,39.0,Premier League,England,49.0,Chelsea,23.0,181.0,6.325000,,0.0,2.0,123.0
+1004708,95,Josh Acheampong,366735,Joshua Kofi Acheampong,2024,48.0,League Cup,England,49.0,Chelsea,1.0,27.0,6.700000,,0.0,,21.0
+1004708,95,Josh Acheampong,366735,Joshua Kofi Acheampong,2024,45.0,FA Cup,England,49.0,Chelsea,0.0,0.0,,0.0,,,
+1004708,95,Josh Acheampong,366735,Joshua Kofi Acheampong,2024,46.0,EFL Trophy,England,7192.0,Chelsea U21,0.0,0.0,,0.0,,,
+1004708,95,Josh Acheampong,366735,Joshua Kofi Acheampong,2024,848.0,UEFA Europa Conference League,World,49.0,Chelsea,10.0,585.0,7.028571,,0.0,3.0,567.0
+1004708,95,Josh Acheampong,366735,Joshua Kofi Acheampong,2024,1039.0,Premier League International Cup,World,7192.0,Chelsea U21,0.0,0.0,,0.0,,,
+1004708,95,Josh Acheampong,366735,Joshua Kofi Acheampong,2024,871.0,Premier League Cup,England,7192.0,Chelsea U21,1.0,90.0,,0.0,,,
+743515,96,Robin Risser,347211,R. Risser,2024,62.0,Ligue 2,France,104.0,RED Star FC 93,20.0,1710.0,7.142105,,0.0,,782.0
+743515,96,Robin Risser,347211,R. Risser,2024,469.0,National 3 - Group J,France,9944.0,Strasbourg II,1.0,90.0,,0.0,,,
+743515,96,Robin Risser,347211,R. Risser,2024,61.0,Ligue 1,France,95.0,Strasbourg,0.0,0.0,,0.0,,,
+743515,96,Robin Risser,347211,R. Risser,2024,66.0,Coupe de France,France,95.0,Strasbourg,0.0,0.0,,0.0,,,
+660867,98,Julio Enciso,70747,J. Enciso,2024,39.0,Premier League,England,57.0,Ipswich,13.0,878.0,6.827272,2.0,0.0,17.0,130.0
+660867,98,Julio Enciso,70747,J. Enciso,2024,702.0,Premier League 2 Division One,England,7191.0,Brighton U21,0.0,0.0,,0.0,,,
+660867,98,Julio Enciso,70747,J. Enciso,2024,39.0,Premier League,England,51.0,Brighton,12.0,286.0,6.827272,0.0,0.0,17.0,130.0
+660867,98,Julio Enciso,70747,J. Enciso,2024,871.0,Premier League Cup,England,7191.0,Brighton U21,0.0,0.0,,0.0,,,
+660867,98,Julio Enciso,70747,J. Enciso,2024,48.0,League Cup,England,51.0,Brighton,3.0,230.0,7.033333,0.0,1.0,8.0,62.0
+660867,98,Julio Enciso,70747,J. Enciso,2024,45.0,FA Cup,England,51.0,Brighton,1.0,63.0,7.700000,1.0,0.0,4.0,12.0
+660867,98,Julio Enciso,70747,J. Enciso,2024,1039.0,Premier League International Cup,World,7191.0,Brighton U21,1.0,46.0,,0.0,,,
+660867,98,Julio Enciso,70747,J. Enciso,2024,480.0,Olympics Men,World,22925.0,Paraguay U23,,,,,,,
+660867,98,Julio Enciso,70747,J. Enciso,2024,9.0,Copa America,World,2380.0,Paraguay,3.0,253.0,7.533333,1.0,0.0,11.0,96.0
+660867,98,Julio Enciso,70747,J. Enciso,2024,10.0,Friendlies,World,2380.0,Paraguay,3.0,180.0,7.200000,0.0,0.0,3.0,51.0
+667457,99,Leon Avdullahu,390586,L. Avdullahu,2024,207.0,Super League,Switzerland,551.0,FC Basel 1893,32.0,2746.0,7.091428,1.0,0.0,6.0,1845.0
+667457,99,Leon Avdullahu,390586,L. Avdullahu,2024,209.0,Schweizer Cup,Switzerland,551.0,FC Basel 1893,4.0,417.0,,0.0,,,
+667457,99,Leon Avdullahu,390586,L. Avdullahu,2024,667.0,Friendlies Clubs,World,551.0,FC Basel 1893,0.0,0.0,,0.0,,,
+667457,99,Leon Avdullahu,390586,L. Avdullahu,2024,32.0,World Cup - Qualification Europe,World,1111.0,Kosovo,5.0,443.0,6.76,0.0,0.0,2.0,191.0
+813137,103,Niccolò Pisilli,356888,N. Pisilli,2024,135.0,Serie A,Italy,497.0,AS Roma,37.0,1225.0,6.744444,2.0,1.0,20.0,549.0
+813137,103,Niccolò Pisilli,356888,N. Pisilli,2024,3.0,UEFA Europa League,World,497.0,AS Roma,12.0,564.0,6.781818,1.0,0.0,6.0,293.0
+813137,103,Niccolò Pisilli,356888,N. Pisilli,2024,667.0,Friendlies Clubs,World,497.0,AS Roma,0.0,0.0,,0.0,,,
+813137,103,Niccolò Pisilli,356888,N. Pisilli,2024,914.0,Tournoi Maurice Revello,World,8201.0,Italy U21,5.0,200.0,,0.0,,,
+813137,103,Niccolò Pisilli,356888,N. Pisilli,2024,137.0,Coppa Italia,Italy,497.0,AS Roma,2.0,152.0,6.900000,0.0,0.0,,53.0
+813137,103,Niccolò Pisilli,356888,N. Pisilli,2024,5.0,UEFA Nations League,World,768.0,Italy,1.0,10.0,6.5,0.0,0.0,,2.0
+813137,103,Niccolò Pisilli,356888,N. Pisilli,2024,32.0,World Cup - Qualification Europe,World,768.0,Italy,1.0,10.0,6.3,0.0,0.0,,3.0
+1005575,104,Vitor Reis,406814,Vitor Reis,2024,629.0,Mineiro - 1,Brazil,1062.0,Atletico-MG,,,,,,,
+1005575,104,Vitor Reis,406814,Vitor Reis,2024,71.0,Serie A,Brazil,1062.0,Atletico-MG,0.0,0.0,,0.0,,,
+1005575,104,Vitor Reis,406814,Vitor Reis,2024,73.0,Copa Do Brasil,Brazil,1062.0,Atletico-MG,0.0,0.0,,0.0,,,
+1005575,104,Vitor Reis,406814,Vitor Reis,2024,13.0,CONMEBOL Libertadores,World,1062.0,Atletico-MG,0.0,0.0,,0.0,,,
+997903,105,Givairo Read,359390,G. Read,2024,88.0,Eredivisie,Netherlands,209.0,Feyenoord,33.0,1983.0,7.146153,2.0,6.0,7.0,1053.0
+997903,105,Givairo Read,359390,G. Read,2024,90.0,KNVB Beker,Netherlands,209.0,Feyenoord,1.0,90.0,9.300000,1.0,1.0,2.0,54.0
+997903,105,Givairo Read,359390,G. Read,2024,2.0,UEFA Champions League,World,209.0,Feyenoord,3.0,244.0,6.966666,,0.0,,105.0
+997903,105,Givairo Read,359390,G. Read,2024,14.0,UEFA Youth League,World,7981.0,Feyenoord U19,3.0,244.0,6.966666,,0.0,,105.0
+997903,105,Givairo Read,359390,G. Read,2024,667.0,Friendlies Clubs,World,209.0,Feyenoord,0.0,0.0,,0.0,,,
+997903,105,Givairo Read,359390,G. Read,2024,893.0,UEFA U19 Championship - Qualification,World,10340.0,Netherlands U19,4.0,360.0,,0.0,,,
+720286,109,Aleksey Batrakov,401073,A. Batrakov,2024,235.0,Premier League,Russia,597.0,Lokomotiv,27.0,2361.0,7.618518,13.0,7.0,36.0,1072.0
+720286,109,Aleksey Batrakov,401073,A. Batrakov,2024,237.0,Cup,Russia,597.0,Lokomotiv,8.0,555.0,,1.0,,,
+720286,109,Aleksey Batrakov,401073,A. Batrakov,2024,10.0,Friendlies,World,4.0,Russia,2.0,103.0,7.600000,1.0,0.0,2.0,72.0
+700106,110,Brajan Gruda,328225,B. Gruda,2024,39.0,Premier League,England,51.0,Brighton,28.0,698.0,6.845000,1.0,4.0,10.0,212.0
+700106,110,Brajan Gruda,328225,B. Gruda,2024,78.0,Bundesliga,Germany,164.0,FSV Mainz 05,0.0,0.0,,0.0,,,
+700106,110,Brajan Gruda,328225,B. Gruda,2024,45.0,FA Cup,England,51.0,Brighton,4.0,123.0,7.500000,,1.0,2.0,61.0
+700106,110,Brajan Gruda,328225,B. Gruda,2024,48.0,League Cup,England,51.0,Brighton,1.0,75.0,7.200000,,0.0,1.0,20.0
+700106,110,Brajan Gruda,328225,B. Gruda,2024,81.0,DFB Pokal,Germany,164.0,FSV Mainz 05,0.0,0.0,,0.0,,,
+700106,110,Brajan Gruda,328225,B. Gruda,2024,10.0,Friendlies,World,25.0,Germany,0.0,0.0,,0.0,,,
+981196,112,Joaquin Seys,375974,J. Seys,2024,144.0,Jupiler Pro League,Belgium,569.0,Club Brugge KV,26.0,1732.0,6.934615,2.0,0.0,4.0,1096.0
+981196,112,Joaquin Seys,375974,J. Seys,2024,147.0,Cup,Belgium,569.0,Club Brugge KV,20.0,1680.0,6.985000,1.0,3.0,2.0,1059.0
+981196,112,Joaquin Seys,375974,J. Seys,2024,2.0,UEFA Champions League,World,569.0,Club Brugge KV,10.0,767.0,6.820000,,0.0,,380.0
+981196,112,Joaquin Seys,375974,J. Seys,2024,667.0,Friendlies Clubs,World,569.0,Club Brugge KV,0.0,0.0,,0.0,,,
+981196,112,Joaquin Seys,375974,J. Seys,2024,5.0,UEFA Nations League,World,1.0,Belgium,0.0,0.0,,0.0,,,
+981196,112,Joaquin Seys,375974,J. Seys,2024,893.0,UEFA U19 Championship - Qualification,World,10327.0,Belgium U19,6.0,168.0,,0.0,,,
+981196,112,Joaquin Seys,375974,J. Seys,2024,32.0,World Cup - Qualification Europe,World,1.0,Belgium,2.0,89.0,7.3,0.0,0.0,1.0,64.0
+947411,114,Chris Rigg,339201,C. Rigg,2024,886.0,UEFA U17 Championship - Qualification,World,17949.0,England U17,3.0,205.0,,1.0,,,
+947411,114,Chris Rigg,339201,C. Rigg,2024,921.0,UEFA U17 Championship,World,17949.0,England U17,3.0,179.0,,0.0,,,
+947411,114,Chris Rigg,339201,C. Rigg,2024,40.0,Championship,England,746.0,Sunderland,45.0,3180.0,6.862222,4.0,1.0,33.0,1033.0
+947411,114,Chris Rigg,339201,C. Rigg,2024,48.0,League Cup,England,746.0,Sunderland,1.0,70.0,7.000000,0.0,0.0,,32.0
+947411,114,Chris Rigg,339201,C. Rigg,2024,45.0,FA Cup,England,746.0,Sunderland,1.0,60.0,6.000000,0.0,0.0,,12.0
+947411,114,Chris Rigg,339201,C. Rigg,2024,886.0,UEFA U17 Championship - Qualification,World,,,3.0,205.0,,1.0,,,
+947411,114,Chris Rigg,339201,C. Rigg,2024,921.0,UEFA U17 Championship,World,,,3.0,179.0,,0.0,,,
+655217,115,Samson Baidoo,322984,S. Baidoo,2024,218.0,Bundesliga,Austria,571.0,Red Bull Salzburg,30.0,2610.0,7.217241,,0.0,11.0,2195.0
+655217,115,Samson Baidoo,322984,S. Baidoo,2024,220.0,Cup,Austria,571.0,Red Bull Salzburg,2.0,210.0,,0.0,,,
+655217,115,Samson Baidoo,322984,S. Baidoo,2024,2.0,UEFA Champions League,World,571.0,Red Bull Salzburg,11.0,977.0,6.745454,0.0,0.0,3.0,599.0
+655217,115,Samson Baidoo,322984,S. Baidoo,2024,5.0,UEFA Nations League,World,775.0,Austria,0.0,,,0.0,0.0,,
+1162012,117,Oskar Pietuszewski,442540,O. Pietuszewski,2024,886.0,UEFA U17 Championship - Qualification,World,,,6.0,373.0,,2.0,,,
+1162012,117,Oskar Pietuszewski,442540,O. Pietuszewski,2024,921.0,UEFA U17 Championship,World,,,4.0,287.0,,1.0,,,
+1162012,117,Oskar Pietuszewski,442540,O. Pietuszewski,2024,2.0,UEFA Champions League,World,336.0,Jagiellonia,0.0,0.0,,0.0,,,
+1162012,117,Oskar Pietuszewski,442540,O. Pietuszewski,2024,32.0,World Cup - Qualification Europe,World,24.0,Poland,2.0,72.0,7,0.0,0.0,1.0,23.0
+1162012,117,Oskar Pietuszewski,442540,O. Pietuszewski,2024,106.0,Ekstraklasa,Poland,336.0,Jagiellonia,9.0,225.0,6.566666,,0.0,3.0,61.0
+1162012,117,Oskar Pietuszewski,442540,O. Pietuszewski,2024,676.0,Central Youth League,Poland,20590.0,Jagiellonia U19,1.0,,,2.0,0.0,,
+1162012,117,Oskar Pietuszewski,442540,O. Pietuszewski,2024,108.0,Cup,Poland,336.0,Jagiellonia,2.0,,,0.0,0.0,,
+1162012,117,Oskar Pietuszewski,442540,O. Pietuszewski,2024,727.0,Super Cup,Poland,336.0,Jagiellonia,1.0,,,0.0,0.0,,
+1162012,117,Oskar Pietuszewski,442540,O. Pietuszewski,2024,848.0,UEFA Europa Conference League,World,336.0,Jagiellonia,4.0,53.0,6.275000,,0.0,1.0,3.0
+1162012,117,Oskar Pietuszewski,442540,O. Pietuszewski,2024,3.0,UEFA Europa League,World,336.0,Jagiellonia,1.0,,,0.0,0.0,,
+1162012,117,Oskar Pietuszewski,442540,O. Pietuszewski,2024,921.0,UEFA U17 Championship,World,17970.0,Poland U17,4.0,,,1.0,1.0,,
+1162012,117,Oskar Pietuszewski,442540,O. Pietuszewski,2024,10.0,Friendlies,World,17970.0,Poland U17,1.0,,,1.0,0.0,,
+1162012,117,Oskar Pietuszewski,442540,O. Pietuszewski,2024,886.0,UEFA U17 Championship - Qualification,World,17970.0,Poland U17,6.0,,,2.0,0.0,,
+651580,118,Matvey Kislyak,408728,M. Kislyak,2024,663.0,Super Cup,Russia,555.0,CSKA Moscow,8.0,706.0,7.425000,2.0,3.0,7.0,431.0
+651580,118,Matvey Kislyak,408728,M. Kislyak,2024,235.0,Premier League,Russia,555.0,CSKA Moscow,29.0,1596.0,7.280000,1.0,1.0,18.0,898.0
+651580,118,Matvey Kislyak,408728,M. Kislyak,2024,237.0,Cup,Russia,555.0,CSKA Moscow,11.0,888.0,,3.0,,,
+743599,119,Emersonn,321648,Emersonn,2024,606.0,Paranaense - 1,Brazil,134.0,Atletico Paranaense,,,,,,,
+743599,119,Emersonn,321648,Emersonn,2024,73.0,Copa Do Brasil,Brazil,134.0,Atletico Paranaense,0.0,0.0,,0.0,,,
+743599,119,Emersonn,321648,Emersonn,2024,11.0,CONMEBOL Sudamericana,World,134.0,Atletico Paranaense,0.0,0.0,,0.0,,,
+743599,119,Emersonn,321648,Emersonn,2024,203.0,Süper Lig,Turkey,994.0,Göztepe,14.0,461.0,6.842857,1.0,0.0,19.0,102.0
+743599,119,Emersonn,321648,Emersonn,2024,71.0,Serie A,Brazil,134.0,Atletico Paranaense,13.0,382.0,6.630769,,0.0,6.0,79.0
+743599,119,Emersonn,321648,Emersonn,2024,740.0,Brasileiro U20 A,Brazil,12984.0,Athletico PR U20,6.0,,,9.0,0.0,,
+743599,119,Emersonn,321648,Emersonn,2024,206.0,Türkiye Kupası,Turkey,994.0,Göztepe,1.0,73.0,7.300000,,0.0,1.0,11.0
+939964,122,Jean-Mattéo Bahoya,369674,J. Bahoya,2024,78.0,Bundesliga,Germany,169.0,Eintracht Frankfurt,28.0,925.0,6.895454,2.0,3.0,4.0,312.0
+939964,122,Jean-Mattéo Bahoya,369674,J. Bahoya,2024,81.0,DFB Pokal,Germany,169.0,Eintracht Frankfurt,0.0,0.0,,0.0,,,
+939964,122,Jean-Mattéo Bahoya,369674,J. Bahoya,2024,3.0,UEFA Europa League,World,169.0,Eintracht Frankfurt,12.0,400.0,6.755555,1.0,1.0,5.0,124.0
+939964,122,Jean-Mattéo Bahoya,369674,J. Bahoya,2024,893.0,UEFA U19 Championship - Qualification,World,10334.0,France U19,2.0,78.0,,0.0,,,
+939964,122,Jean-Mattéo Bahoya,369674,J. Bahoya,2024,493.0,UEFA U19 Championship,World,10334.0,France U19,5.0,207.0,,1.0,,,
+628451,123,Roméo Lavia,282125,R. Lavia,2024,39.0,Premier League,England,49.0,Chelsea,16.0,803.0,6.612500,0.0,1.0,,422.0
+628451,123,Roméo Lavia,282125,R. Lavia,2024,45.0,FA Cup,England,49.0,Chelsea,1.0,46.0,7.200000,0.0,0.0,,30.0
+628451,123,Roméo Lavia,282125,R. Lavia,2024,48.0,League Cup,England,49.0,Chelsea,0.0,0.0,,0.0,,,
+628451,123,Roméo Lavia,282125,R. Lavia,2024,848.0,UEFA Europa Conference League,World,49.0,Chelsea,1.0,6.0,6.200000,0.0,0.0,,6.0
+628451,123,Roméo Lavia,282125,R. Lavia,2024,5.0,UEFA Nations League,World,1.0,Belgium,0.0,0.0,,0.0,,,
+646740,124,Gavi,296667,Gavi,2024,140.0,La Liga,Spain,529.0,Barcelona,28.0,1014.0,6.913043,1.0,1.0,4.0,724.0
+646740,124,Gavi,296667,Gavi,2024,143.0,Copa del Rey,Spain,529.0,Barcelona,3.0,152.0,7.133333,1.0,0.0,1.0,84.0
+646740,124,Gavi,296667,Gavi,2024,556.0,Super Cup,Spain,529.0,Barcelona,2.0,132.0,7.800000,1.0,1.0,1.0,49.0
+646740,124,Gavi,296667,Gavi,2024,2.0,UEFA Champions League,World,529.0,Barcelona,11.0,303.0,6.700000,,0.0,2.0,164.0
+646740,124,Gavi,296667,Gavi,2024,10.0,Friendlies,World,9.0,Spain,0.0,0.0,,0.0,,,
+646740,124,Gavi,296667,Gavi,2024,5.0,UEFA Nations League,World,9.0,Spain,0.0,5.0,,0.0,0.0,,
+1073632,127,Vasilije Kostov,462208,V. Kostov,2024,286.0,Super Liga,Serbia,598.0,FK Crvena Zvezda,5.0,30.0,6.566666,,0.0,1.0,24.0
+1073632,127,Vasilije Kostov,462208,V. Kostov,2024,732.0,Cup,Serbia,598.0,FK Crvena Zvezda,0.0,0.0,,0.0,,,
+1073632,127,Vasilije Kostov,462208,V. Kostov,2024,14.0,UEFA Youth League,World,7894.0,Crvena Zvezda U19,2.0,,,,,,
+1073632,127,Vasilije Kostov,462208,V. Kostov,2024,921.0,UEFA U17 Championship,World,17977.0,Serbia U17,5.0,360.0,,2.0,,,
+1073632,127,Vasilije Kostov,462208,V. Kostov,2024,886.0,UEFA U17 Championship - Qualification,World,17977.0,Serbia U17,3.0,210.0,,1.0,,,
+1073632,127,Vasilije Kostov,462208,V. Kostov,2024,32.0,World Cup - Qualification Europe,World,14.0,Serbia,1.0,15.0,6.9,0.0,0.0,1.0,7.0
+670882,130,Jamie Gittens,286894,J. Bynoe-Gittens,2024,78.0,Bundesliga,Germany,165.0,Borussia Dortmund,34.0,1797.0,7.026666,8.0,3.0,34.0,503.0
+670882,130,Jamie Gittens,286894,J. Bynoe-Gittens,2024,81.0,DFB Pokal,Germany,165.0,Borussia Dortmund,2.0,158.0,6.600000,,0.0,,52.0
+670882,130,Jamie Gittens,286894,J. Bynoe-Gittens,2024,2.0,UEFA Champions League,World,165.0,Borussia Dortmund,14.0,850.0,7.035714,4.0,0.0,16.0,237.0
+670882,130,Jamie Gittens,286894,J. Bynoe-Gittens,2024,667.0,Friendlies Clubs,World,165.0,Borussia Dortmund,0.0,0.0,,0.0,,,
+1191444,132,Dayann Méthalie,452697,D. Methalie,2024,61.0,Ligue 1,France,96.0,Toulouse,0.0,0.0,,0.0,,,
+1191444,132,Dayann Méthalie,452697,D. Methalie,2024,469.0,National 3 - Group J,France,9949.0,Toulouse II,12.0,975.0,,1.0,,,
+1191444,132,Dayann Méthalie,452697,D. Methalie,2024,66.0,Coupe de France,France,96.0,Toulouse,0.0,0.0,,0.0,,,
+701057,134,Rico Lewis,280656,R. Lewis,2024,986.0,Non League Div One - Play-offs,England,8811.0,Hanworth Villa,,,,,,,
+1086619,136,Giovanni Leoni,409047,G. Leoni,2024,135.0,Serie A,Italy,523.0,Parma,17.0,1203.0,6.635294,1.0,0.0,2.0,619.0
+1086619,136,Giovanni Leoni,409047,G. Leoni,2024,136.0,Serie B,Italy,498.0,Sampdoria,0.0,0.0,,0.0,,,
+1086619,136,Giovanni Leoni,409047,G. Leoni,2024,137.0,Coppa Italia,Italy,498.0,Sampdoria,0.0,0.0,,0.0,,,
+834397,137,Mike Penders,340151,M. Penders,2024,147.0,Cup,Belgium,742.0,Genk,5.0,480.0,,0.0,,,
+834397,137,Mike Penders,340151,M. Penders,2024,667.0,Friendlies Clubs,World,742.0,Genk,0.0,0.0,,0.0,,,
+834397,137,Mike Penders,340151,M. Penders,2024,893.0,UEFA U19 Championship - Qualification,World,10327.0,Belgium U19,6.0,540.0,,0.0,,,
+834397,137,Mike Penders,340151,M. Penders,2024,145.0,Challenger Pro League,Belgium,19045.0,KRC Genk II,1.0,90.0,6.822222,0.0,0.0,,357.0
+834397,137,Mike Penders,340151,M. Penders,2024,144.0,Jupiler Pro League,Belgium,742.0,Genk,2.0,180.0,7.185000,0.0,0.0,,759.0
+834397,137,Mike Penders,340151,M. Penders,2024,32.0,World Cup - Qualification Europe,World,1.0,Belgium,0.0,,,0.0,0.0,,
+923945,138,Noahkai Banks,413065,Noahkai Kai Daniel Banks,2024,78.0,Bundesliga,Germany,170.0,FC Augsburg,20.0,281.0,6.662500,,0.0,,160.0
+923945,138,Noahkai Banks,413065,Noahkai Kai Daniel Banks,2024,1003.0,Regionalliga - Relegation Round,Germany,9324.0,Augsburg II,12.0,961.0,,0.0,,,
+923945,138,Noahkai Banks,413065,Noahkai Kai Daniel Banks,2024,81.0,DFB Pokal,Germany,170.0,FC Augsburg,0.0,0.0,,0.0,,,
+819636,139,Dzenan Pejcinovic,342188,D. Pejčinović,2024,1003.0,Regionalliga - Relegation Round,Germany,9369.0,Fortuna Düsseldorf II,1.0,64.0,,0.0,,,
+819636,139,Dzenan Pejcinovic,342188,D. Pejčinović,2024,79.0,2. Bundesliga,Germany,158.0,Fortuna Düsseldorf,19.0,723.0,6.783333,5.0,0.0,20.0,137.0
+819636,139,Dzenan Pejcinovic,342188,D. Pejčinović,2024,78.0,Bundesliga,Germany,161.0,VfL Wolfsburg,0.0,0.0,,0.0,,,
+819636,139,Dzenan Pejcinovic,342188,D. Pejčinović,2024,81.0,DFB Pokal,Germany,158.0,Fortuna Düsseldorf,1.0,26.0,6.200000,0.0,0.0,,4.0
+819636,139,Dzenan Pejcinovic,342188,D. Pejčinović,2024,893.0,UEFA U19 Championship - Qualification,World,10336.0,Germany U19,6.0,539.0,,8.0,,,
+945021,141,Anan Khalaili,338735,A. Khalaili,2024,144.0,Jupiler Pro League,Belgium,1393.0,Union St. Gilloise,36.0,2140.0,7.196875,2.0,4.0,24.0,813.0
+945021,141,Anan Khalaili,338735,A. Khalaili,2024,3.0,UEFA Europa League,World,1393.0,Union St. Gilloise,9.0,661.0,6.822222,,0.0,7.0,293.0
+945021,141,Anan Khalaili,338735,A. Khalaili,2024,2.0,UEFA Champions League,World,1393.0,Union St. Gilloise,0.0,0.0,,0.0,,,
+945021,141,Anan Khalaili,338735,A. Khalaili,2024,893.0,UEFA U19 Championship - Qualification,World,10366.0,Israel U19,0.0,0.0,,0.0,,,
+945021,141,Anan Khalaili,338735,A. Khalaili,2024,10.0,Friendlies,World,1116.0,Israel,0.0,0.0,,0.0,,,
+945021,141,Anan Khalaili,338735,A. Khalaili,2024,147.0,Cup,Belgium,1393.0,Union St. Gilloise,36.0,2140.0,7.196875,2.0,4.0,24.0,813.0
+945021,141,Anan Khalaili,338735,A. Khalaili,2024,5.0,UEFA Nations League,World,1116.0,Israel,5.0,203.0,6.74,0.0,0.0,2.0,52.0
+945021,141,Anan Khalaili,338735,A. Khalaili,2024,32.0,World Cup - Qualification Europe,World,1116.0,Israel,6.0,281.0,6.53,0.0,0.0,4.0,74.0
+1111063,146,Sean Steur,469321,Sean Steur,2024,88.0,Eredivisie,Netherlands,194.0,Ajax,3.0,10.0,6.700000,,0.0,,3.0
+1111063,146,Sean Steur,469321,Sean Steur,2024,89.0,Eerste Divisie,Netherlands,425.0,Jong Ajax,28.0,2028.0,6.771428,,3.0,11.0,878.0
+1111063,146,Sean Steur,469321,Sean Steur,2024,3.0,UEFA Europa League,World,194.0,Ajax,0.0,0.0,,0.0,,,
+1111063,146,Sean Steur,469321,Sean Steur,2024,1039.0,Premier League International Cup,World,24748.0,Ajax U21,3.0,170.0,,0.0,,,
+1240763,147,Caleb Yirenkyi,475575,Caleb Marfo Yirenkyi,2024,119.0,Superliga,Denmark,398.0,FC Nordsjaelland,25.0,1209.0,7.037500,2.0,2.0,9.0,909.0
+1240763,147,Caleb Yirenkyi,475575,Caleb Marfo Yirenkyi,2024,121.0,DBU Pokalen,Denmark,398.0,FC Nordsjaelland,25.0,1209.0,7.037500,2.0,2.0,9.0,909.0
+1240763,147,Caleb Yirenkyi,475575,Caleb Marfo Yirenkyi,2024,1039.0,Premier League International Cup,World,24750.0,Nordsjælland U21,3.0,226.0,,0.0,,,
+910905,148,Mamadou Sarr,276184,M. Sarr,2024,145.0,Challenger Pro League,Belgium,6224.0,RWDM,,,,,,,
+910905,148,Mamadou Sarr,276184,M. Sarr,2024,61.0,Ligue 1,France,80.0,Lyon,0.0,0.0,7.000000,0.0,0.0,,62.0
+910905,148,Mamadou Sarr,276184,M. Sarr,2024,469.0,National 3 - Group J,France,9944.0,Strasbourg II,1.0,69.0,,0.0,,,
+910905,148,Mamadou Sarr,276184,M. Sarr,2024,61.0,Ligue 1,France,95.0,Strasbourg,27.0,2368.0,6.877777,0.0,1.0,4.0,1694.0
+910905,148,Mamadou Sarr,276184,M. Sarr,2024,66.0,Coupe de France,France,95.0,Strasbourg,1.0,90.0,,0.0,,,
+910905,148,Mamadou Sarr,276184,M. Sarr,2024,937.0,Emirates Cup,World,80.0,Lyon,0.0,0.0,,0.0,,,
+910905,148,Mamadou Sarr,276184,M. Sarr,2024,493.0,UEFA U19 Championship,World,10334.0,France U19,2.0,88.0,,0.0,,,
+887638,149,Davide Bartesaghi,374359,D. Bartesaghi,2024,705.0,Campionato Primavera - 1,Italy,24737.0,Milan U20,,,,,,,
+887638,149,Davide Bartesaghi,374359,D. Bartesaghi,2024,135.0,Serie A,Italy,489.0,AC Milan,23.0,123.0,6.450000,,0.0,1.0,61.0
+887638,149,Davide Bartesaghi,374359,D. Bartesaghi,2024,974.0,Serie C - Supercoppa Lega Finals,Italy,24205.0,Milan II,27.0,2240.0,,1.0,,,
+887638,149,Davide Bartesaghi,374359,D. Bartesaghi,2024,2.0,UEFA Champions League,World,489.0,AC Milan,5.0,27.0,7.000000,,0.0,,12.0
+887638,149,Davide Bartesaghi,374359,D. Bartesaghi,2024,667.0,Friendlies Clubs,World,489.0,AC Milan,0.0,0.0,,0.0,,,
+887638,149,Davide Bartesaghi,374359,D. Bartesaghi,2024,893.0,UEFA U19 Championship - Qualification,World,10338.0,Italy U19,5.0,450.0,,0.0,,,
+887638,149,Davide Bartesaghi,374359,D. Bartesaghi,2024,493.0,UEFA U19 Championship,World,10338.0,Italy U19,4.0,309.0,,0.0,,,
+887638,149,Davide Bartesaghi,374359,D. Bartesaghi,2024,137.0,Coppa Italia,Italy,489.0,AC Milan,2.0,28.0,6.900000,0.0,0.0,,20.0
+718303,153,Ernest Poku,312840,E. Poku,2024,88.0,Eredivisie,Netherlands,201.0,AZ Alkmaar,25.0,1679.0,6.760000,2.0,3.0,28.0,412.0
+718303,153,Ernest Poku,312840,E. Poku,2024,89.0,Eerste Divisie,Netherlands,418.0,Jong AZ,2.0,129.0,6.750000,0.0,0.0,2.0,49.0
+718303,153,Ernest Poku,312840,E. Poku,2024,90.0,KNVB Beker,Netherlands,201.0,AZ Alkmaar,5.0,342.0,6.800000,1.0,0.0,3.0,29.0
+718303,153,Ernest Poku,312840,E. Poku,2024,3.0,UEFA Europa League,World,201.0,AZ Alkmaar,10.0,698.0,6.860000,0.0,1.0,15.0,166.0
+718303,153,Ernest Poku,312840,E. Poku,2024,667.0,Friendlies Clubs,World,201.0,AZ Alkmaar,0.0,0.0,,0.0,,,
+1178758,154,Malick Yalcouyé,410125,M. Yalcouyé,2024,218.0,Bundesliga,Austria,637.0,Sturm Graz,26.0,1989.0,6.973076,4.0,1.0,18.0,796.0
+1178758,154,Malick Yalcouyé,410125,M. Yalcouyé,2024,702.0,Premier League 2 Division One,England,7191.0,Brighton U21,0.0,0.0,,0.0,,,
+1178758,154,Malick Yalcouyé,410125,M. Yalcouyé,2024,39.0,Premier League,England,51.0,Brighton,0.0,0.0,,0.0,,,
+1178758,154,Malick Yalcouyé,410125,M. Yalcouyé,2024,113.0,Allsvenskan,Sweden,366.0,IFK Goteborg,11.0,958.0,7.054545,1.0,0.0,8.0,488.0
+1178758,154,Malick Yalcouyé,410125,M. Yalcouyé,2024,220.0,Cup,Austria,637.0,Sturm Graz,2.0,151.0,,0.0,,,
+1178758,154,Malick Yalcouyé,410125,M. Yalcouyé,2024,46.0,EFL Trophy,England,7191.0,Brighton U21,1.0,90.0,7.200000,0.0,0.0,,51.0
+1178758,154,Malick Yalcouyé,410125,M. Yalcouyé,2024,871.0,Premier League Cup,England,7191.0,Brighton U21,0.0,0.0,,0.0,,,
+1178758,154,Malick Yalcouyé,410125,M. Yalcouyé,2024,48.0,League Cup,England,51.0,Brighton,0.0,0.0,,0.0,,,
+1178758,154,Malick Yalcouyé,410125,M. Yalcouyé,2024,45.0,FA Cup,England,51.0,Brighton,0.0,0.0,,0.0,,,
+1178758,154,Malick Yalcouyé,410125,M. Yalcouyé,2024,2.0,UEFA Champions League,World,637.0,Sturm Graz,8.0,621.0,6.800000,,0.0,4.0,239.0
+1178758,154,Malick Yalcouyé,410125,M. Yalcouyé,2024,1039.0,Premier League International Cup,World,7191.0,Brighton U21,0.0,0.0,,0.0,,,
+1130514,155,Samir El Mourabet,415431,S. El Mourabet,2024,61.0,Ligue 1,France,95.0,Strasbourg,0.0,0.0,,0.0,,,
+1130514,155,Samir El Mourabet,415431,S. El Mourabet,2024,469.0,National 3 - Group J,France,9944.0,Strasbourg II,9.0,764.0,,1.0,,,
+1130514,155,Samir El Mourabet,415431,S. El Mourabet,2024,66.0,Coupe de France,France,95.0,Strasbourg,1.0,90.0,7.700000,,1.0,1.0,44.0
+865682,156,Ezechiel Banzuzi,343286,E. Banzuzi,2024,144.0,Jupiler Pro League,Belgium,260.0,OH Leuven,34.0,2244.0,7.045161,1.0,5.0,28.0,923.0
+865682,156,Ezechiel Banzuzi,343286,E. Banzuzi,2024,78.0,Bundesliga,Germany,173.0,RB Leipzig,,,,,,,
+865682,156,Ezechiel Banzuzi,343286,E. Banzuzi,2024,147.0,Cup,Belgium,260.0,OH Leuven,33.0,1631.0,6.816000,4.0,3.0,27.0,520.0
+865682,156,Ezechiel Banzuzi,343286,E. Banzuzi,2024,893.0,UEFA U19 Championship - Qualification,World,10340.0,Netherlands U19,6.0,403.0,,2.0,,,
+900909,157,Paul Wanner,327895,P. Wanner,2024,667.0,Friendlies Clubs,World,157.0,Bayern München,0.0,0.0,,0.0,,,
+900909,157,Paul Wanner,327895,P. Wanner,2024,78.0,Bundesliga,Germany,180.0,1. FC Heidenheim,29.0,1780.0,6.654838,3.0,3.0,16.0,665.0
+900909,157,Paul Wanner,327895,P. Wanner,2024,81.0,DFB Pokal,Germany,180.0,1. FC Heidenheim,2.0,79.0,6.950000,1.0,0.0,4.0,45.0
+900909,157,Paul Wanner,327895,P. Wanner,2024,848.0,UEFA Europa Conference League,World,180.0,1. FC Heidenheim,8.0,490.0,7.062500,2.0,1.0,12.0,195.0
+811779,158,Alejandro Garnacho,284324,A. Garnacho,2024,39.0,Premier League,England,33.0,Manchester United,36.0,2196.0,6.797222,6.0,2.0,55.0,750.0
+811779,158,Alejandro Garnacho,284324,A. Garnacho,2024,39.0,Premier League,England,49.0,Chelsea,36.0,2195.0,6.797222,6.0,2.0,55.0,750.0
+811779,158,Alejandro Garnacho,284324,A. Garnacho,2024,45.0,FA Cup,England,33.0,Manchester United,3.0,192.0,6.733333,,1.0,9.0,43.0
+811779,158,Alejandro Garnacho,284324,A. Garnacho,2024,48.0,League Cup,England,33.0,Manchester United,3.0,177.0,8.300000,3.0,3.0,6.0,69.0
+811779,158,Alejandro Garnacho,284324,A. Garnacho,2024,3.0,UEFA Europa League,World,33.0,Manchester United,15.0,974.0,7.053333,1.0,4.0,28.0,322.0
+811779,158,Alejandro Garnacho,284324,A. Garnacho,2024,9.0,Copa America,World,26.0,Argentina,1.0,66.0,6.900000,0.0,0.0,1.0,21.0
+811779,158,Alejandro Garnacho,284324,A. Garnacho,2024,10.0,Friendlies,World,26.0,Argentina,2.0,115.0,7.300000,0.0,,2.0,29.0
+915418,159,Jannik Schuster,441271,Jannik Schuster,2024,218.0,Bundesliga,Austria,571.0,Red Bull Salzburg,1.0,13.0,7.300000,,0.0,,3.0
+915418,159,Jannik Schuster,441271,Jannik Schuster,2024,219.0,2. Liga,Austria,1400.0,FC Liefering,25.0,1788.0,,1.0,,,
+915418,159,Jannik Schuster,441271,Jannik Schuster,2024,14.0,UEFA Youth League,World,7928.0,Salzburg U19,4.0,1.0,,,0.0,,2.0
+929090,160,Franculino,340625,Franculino Djú,2024,119.0,Superliga,Denmark,397.0,FC Midtjylland,28.0,1698.0,6.964285,11.0,3.0,53.0,375.0
+929090,160,Franculino,340625,Franculino Djú,2024,121.0,DBU Pokalen,Denmark,397.0,FC Midtjylland,28.0,1698.0,6.964285,11.0,3.0,53.0,375.0
+929090,160,Franculino,340625,Franculino Djú,2024,3.0,UEFA Europa League,World,397.0,FC Midtjylland,6.0,224.0,6.650000,1.0,0.0,5.0,40.0
+929090,160,Franculino,340625,Franculino Djú,2024,2.0,UEFA Champions League,World,397.0,FC Midtjylland,6.0,414.0,7.283333,3.0,3.0,9.0,79.0
+929090,160,Franculino,340625,Franculino Djú,2024,10.0,Friendlies,World,1513.0,Guinea-Bissau,0.0,0.0,,0.0,,,
+711999,163,Lesley Ugochukwu,270508,L. Ugochukwu,2024,39.0,Premier League,England,41.0,Southampton,26.0,1663.0,6.688000,1.0,1.0,6.0,698.0
+711999,163,Lesley Ugochukwu,270508,L. Ugochukwu,2024,39.0,Premier League,England,49.0,Chelsea,0.0,0.0,6.688000,0.0,1.0,6.0,698.0
+711999,163,Lesley Ugochukwu,270508,L. Ugochukwu,2024,48.0,League Cup,England,41.0,Southampton,3.0,216.0,7.133333,0.0,0.0,3.0,156.0
+711999,163,Lesley Ugochukwu,270508,L. Ugochukwu,2024,45.0,FA Cup,England,41.0,Southampton,2.0,150.0,7.000000,0.0,1.0,,74.0
+711999,163,Lesley Ugochukwu,270508,L. Ugochukwu,2024,48.0,League Cup,England,49.0,Chelsea,0.0,0.0,7.133333,0.0,0.0,3.0,156.0
+711999,163,Lesley Ugochukwu,270508,L. Ugochukwu,2024,45.0,FA Cup,England,49.0,Chelsea,0.0,0.0,7.000000,0.0,1.0,,74.0
+711999,163,Lesley Ugochukwu,270508,L. Ugochukwu,2024,848.0,UEFA Europa Conference League,World,49.0,Chelsea,0.0,0.0,,0.0,,,
+711999,163,Lesley Ugochukwu,270508,L. Ugochukwu,2024,914.0,Tournoi Maurice Revello,World,10287.0,France U20,1.0,62.0,,0.0,,,
+986288,164,Sidiki Chérif,421875,S. Cherif,2024,469.0,National 3 - Group J,France,9236.0,Angers SCO II,0.0,0.0,,0.0,,,
+986288,164,Sidiki Chérif,421875,S. Cherif,2024,66.0,Coupe de France,France,77.0,Angers,0.0,0.0,,0.0,,,
+986288,164,Sidiki Chérif,421875,S. Cherif,2024,61.0,Ligue 1,France,77.0,Angers,7.0,322.0,6.400000,,0.0,4.0,57.0
+660860,166,Diego Coppola,342063,D. Coppola,2024,135.0,Serie A,Italy,504.0,Hellas Verona,35.0,2926.0,6.912121,2.0,0.0,10.0,1129.0
+660860,166,Diego Coppola,342063,D. Coppola,2024,137.0,Coppa Italia,Italy,504.0,Hellas Verona,1.0,90.0,7.200000,0.0,0.0,,73.0
+660860,166,Diego Coppola,342063,D. Coppola,2024,32.0,World Cup - Qualification Europe,World,768.0,Italy,2.0,104.0,7.15,0.0,0.0,,92.0
+669380,167,Konstantinos Koulierakis,162409,K. Koulierakis,2024,78.0,Bundesliga,Germany,161.0,VfL Wolfsburg,31.0,2476.0,6.890000,,2.0,20.0,1518.0
+669380,167,Konstantinos Koulierakis,162409,K. Koulierakis,2024,197.0,Super League 1,Greece,619.0,PAOK,0.0,0.0,,0.0,,,
+669380,167,Konstantinos Koulierakis,162409,K. Koulierakis,2024,81.0,DFB Pokal,Germany,161.0,VfL Wolfsburg,3.0,300.0,7.500000,,0.0,3.0,175.0
+669380,167,Konstantinos Koulierakis,162409,K. Koulierakis,2024,2.0,UEFA Champions League,World,619.0,PAOK,3.0,300.0,7.500000,,0.0,3.0,175.0
+669380,167,Konstantinos Koulierakis,162409,K. Koulierakis,2024,3.0,UEFA Europa League,World,619.0,PAOK,1.0,90.0,,0.0,,,
+669380,167,Konstantinos Koulierakis,162409,K. Koulierakis,2024,10.0,Friendlies,World,1117.0,Greece,1.0,90.0,,0.0,,,
+669380,167,Konstantinos Koulierakis,162409,K. Koulierakis,2024,5.0,UEFA Nations League,World,1117.0,Greece,7.0,637.0,7.24,0.0,2.0,2.0,431.0
+669380,167,Konstantinos Koulierakis,162409,K. Koulierakis,2024,32.0,World Cup - Qualification Europe,World,1117.0,Greece,5.0,450.0,6.74,0.0,0.0,3.0,353.0
+946883,168,Iván Fresneda,341700,Iván Fresneda,2024,893.0,UEFA U19 Championship - Qualification,World,10349.0,Spain U19,0.0,0.0,,0.0,,,
+946883,168,Iván Fresneda,341700,Iván Fresneda,2024,94.0,Primeira Liga,Portugal,228.0,Sporting CP,18.0,970.0,6.794117,3.0,0.0,8.0,410.0
+946883,168,Iván Fresneda,341700,Iván Fresneda,2024,97.0,Taça da Liga,Portugal,228.0,Sporting CP,3.0,,,0.0,0.0,,
+946883,168,Iván Fresneda,341700,Iván Fresneda,2024,96.0,Taça de Portugal,Portugal,228.0,Sporting CP,7.0,,,0.0,0.0,,
+946883,168,Iván Fresneda,341700,Iván Fresneda,2024,550.0,Super Cup,Portugal,228.0,Sporting CP,1.0,,,0.0,0.0,,
+946883,168,Iván Fresneda,341700,Iván Fresneda,2024,2.0,UEFA Champions League,World,228.0,Sporting CP,3.0,239.0,6.700000,,0.0,1.0,75.0
+684315,169,Nnamdi Collins,269531,N. Collins,2024,78.0,Bundesliga,Germany,169.0,Eintracht Frankfurt,31.0,1489.0,6.826086,1.0,1.0,5.0,810.0
+684315,169,Nnamdi Collins,269531,N. Collins,2024,81.0,DFB Pokal,Germany,169.0,Eintracht Frankfurt,3.0,120.0,6.750000,,0.0,,58.0
+684315,169,Nnamdi Collins,269531,N. Collins,2024,3.0,UEFA Europa League,World,169.0,Eintracht Frankfurt,11.0,359.0,6.716666,,0.0,,175.0
+684315,169,Nnamdi Collins,269531,N. Collins,2024,32.0,World Cup - Qualification Europe,World,25.0,Germany,1.0,45.0,6.2,0.0,0.0,,10.0
+1034853,170,Nobel Mendy,358431,N. Mendy,2024,140.0,La Liga,Spain,543.0,Real Betis,13.0,107.0,6.200000,,0.0,,53.0
+1034853,170,Nobel Mendy,358431,N. Mendy,2024,1006.0,Primera División RFEF - Play Offs,Spain,9765.0,Real Betis II,13.0,878.0,,0.0,,,
+1034853,170,Nobel Mendy,358431,N. Mendy,2024,143.0,Copa del Rey,Spain,543.0,Real Betis,2.0,1.0,,,,,1.0
+1034853,170,Nobel Mendy,358431,N. Mendy,2024,848.0,UEFA Europa Conference League,World,543.0,Real Betis,7.0,152.0,7.300000,,0.0,,92.0
+810895,171,Eliesse Ben Seghir,343320,E. Ben Seghir,2024,480.0,Olympics Men,World,10179.0,Morocco U23,6.0,310.0,,0.0,,,
+810895,171,Eliesse Ben Seghir,343320,E. Ben Seghir,2024,893.0,UEFA U19 Championship - Qualification,World,10334.0,France U19,0.0,0.0,,0.0,,,
+810895,171,Eliesse Ben Seghir,343320,E. Ben Seghir,2024,61.0,Ligue 1,France,91.0,Monaco,33.0,1756.0,7.087878,6.0,3.0,42.0,889.0
+810895,171,Eliesse Ben Seghir,343320,E. Ben Seghir,2024,66.0,Coupe de France,France,91.0,Monaco,1.0,45.0,6.300000,,0.0,1.0,17.0
+810895,171,Eliesse Ben Seghir,343320,E. Ben Seghir,2024,526.0,Trophée des Champions,France,91.0,Monaco,1.0,,,0.0,0.0,,
+810895,171,Eliesse Ben Seghir,343320,E. Ben Seghir,2024,2.0,UEFA Champions League,World,91.0,Monaco,10.0,547.0,6.630000,2.0,0.0,10.0,250.0
+810895,171,Eliesse Ben Seghir,343320,E. Ben Seghir,2024,10.0,Friendlies,World,31.0,Morocco,2.0,,,0.0,0.0,,
+651005,173,Cher Ndour,311083,C. Ndour,2024,61.0,Ligue 1,France,85.0,Paris Saint Germain,0.0,0.0,,0.0,,,
+651005,173,Cher Ndour,311083,C. Ndour,2024,137.0,Coppa Italia,Italy,502.0,Fiorentina,0.0,0.0,,0.0,,,
+651005,173,Cher Ndour,311083,C. Ndour,2024,135.0,Serie A,Italy,502.0,Fiorentina,9.0,407.0,6.650000,,0.0,4.0,216.0
+651005,173,Cher Ndour,311083,C. Ndour,2024,203.0,Süper Lig,Turkey,549.0,Beşiktaş,12.0,674.0,6.958333,1.0,2.0,2.0,440.0
+651005,173,Cher Ndour,311083,C. Ndour,2024,206.0,Türkiye Kupası,Turkey,549.0,Beşiktaş,1.0,,,0.0,0.0,,
+651005,173,Cher Ndour,311083,C. Ndour,2024,3.0,UEFA Europa League,World,549.0,Beşiktaş,7.0,382.0,6.914285,,0.0,6.0,205.0
+651005,173,Cher Ndour,311083,C. Ndour,2024,10.0,Friendlies,World,8201.0,Italy U21,2.0,,,0.0,0.0,,
+651005,173,Cher Ndour,311083,C. Ndour,2024,914.0,Tournoi Maurice Revello,World,8201.0,Italy U21,3.0,,,2.0,0.0,,
+1074628,174,Arthur Avom,402265,A. Avom,2024,62.0,Ligue 2,France,97.0,Lorient,31.0,2331.0,7.261290,2.0,4.0,21.0,1102.0
+1074628,174,Arthur Avom,402265,A. Avom,2024,469.0,National 3 - Group J,France,9240.0,Lorient II,0.0,0.0,,0.0,,,
+1074628,174,Arthur Avom,402265,A. Avom,2024,66.0,Coupe de France,France,97.0,Lorient,1.0,28.0,6.900000,,0.0,,26.0
+571149,175,Gjivai Zechiël,425819,G. Zechiël,2024,88.0,Eredivisie,Netherlands,209.0,Feyenoord,9.0,253.0,6.733333,0.0,2.0,1.0,147.0
+571149,175,Gjivai Zechiël,425819,G. Zechiël,2024,88.0,Eredivisie,Netherlands,426.0,Sparta Rotterdam,17.0,252.0,6.733333,,2.0,1.0,147.0
+571149,175,Gjivai Zechiël,425819,G. Zechiël,2024,90.0,KNVB Beker,Netherlands,209.0,Feyenoord,1.0,89.0,7.200000,,0.0,1.0,50.0
+571149,175,Gjivai Zechiël,425819,G. Zechiël,2024,2.0,UEFA Champions League,World,209.0,Feyenoord,6.0,53.0,6.500000,,0.0,1.0,26.0
+571149,175,Gjivai Zechiël,425819,G. Zechiël,2024,667.0,Friendlies Clubs,World,209.0,Feyenoord,0.0,0.0,,0.0,,,
+743496,176,Kévin Danois,323625,K. Danois,2024,61.0,Ligue 1,France,108.0,Auxerre,23.0,1466.0,6.950000,,0.0,10.0,697.0
+743496,176,Kévin Danois,323625,K. Danois,2024,469.0,National 3 - Group J,France,9935.0,Auxerre II,0.0,0.0,,0.0,,,
+743496,176,Kévin Danois,323625,K. Danois,2024,66.0,Coupe de France,France,108.0,Auxerre,13.0,1.0,,,,,1.0
+745173,177,Mamadou Coulibaly,349562,M. Coulibaly,2024,301.0,Pro League,United-Arab-Emirates,2871.0,Al-Jazira,24.0,1969.0,7.142857,2.0,1.0,13.0,640.0
+745173,177,Mamadou Coulibaly,349562,M. Coulibaly,2024,,League Cup,,2871.0,Al-Jazira,7.0,630.0,,1.0,,,
+747720,178,Jayden Addai,354533,J. Addai,2024,88.0,Eredivisie,Netherlands,201.0,AZ Alkmaar,17.0,314.0,6.737500,1.0,0.0,11.0,110.0
+747720,178,Jayden Addai,354533,J. Addai,2024,89.0,Eerste Divisie,Netherlands,418.0,Jong AZ,12.0,971.0,7.600000,7.0,3.0,29.0,288.0
+747720,178,Jayden Addai,354533,J. Addai,2024,90.0,KNVB Beker,Netherlands,201.0,AZ Alkmaar,3.0,150.0,7.500000,2.0,0.0,2.0,31.0
+747720,178,Jayden Addai,354533,J. Addai,2024,3.0,UEFA Europa League,World,201.0,AZ Alkmaar,3.0,187.0,6.766666,0.0,0.0,3.0,58.0
+747720,178,Jayden Addai,354533,J. Addai,2024,14.0,UEFA Youth League,World,16384.0,AZ U19,1.0,61.0,,0.0,,,
+747720,178,Jayden Addai,354533,J. Addai,2024,667.0,Friendlies Clubs,World,201.0,AZ Alkmaar,0.0,0.0,,0.0,,,
+747720,178,Jayden Addai,354533,J. Addai,2024,893.0,UEFA U19 Championship - Qualification,World,10340.0,Netherlands U19,3.0,112.0,,0.0,,,
+989112,179,Veljko Milosavljević,412719,Veljko Milosavljević,2024,286.0,Super Liga,Serbia,598.0,FK Crvena Zvezda,7.0,434.0,6.833333,,0.0,4.0,251.0
+989112,179,Veljko Milosavljević,412719,Veljko Milosavljević,2024,287.0,Prva Liga,Serbia,4252.0,Grafičar,9.0,810.0,,0.0,,,
+989112,179,Veljko Milosavljević,412719,Veljko Milosavljević,2024,732.0,Cup,Serbia,4252.0,Grafičar,0.0,0.0,,0.0,,,
+989112,179,Veljko Milosavljević,412719,Veljko Milosavljević,2024,732.0,Cup,Serbia,598.0,FK Crvena Zvezda,2.0,180.0,,0.0,,,
+989112,179,Veljko Milosavljević,412719,Veljko Milosavljević,2024,14.0,UEFA Youth League,World,7894.0,Crvena Zvezda U19,2.0,180.0,7.050000,,0.0,2.0,90.0
+989112,179,Veljko Milosavljević,412719,Veljko Milosavljević,2024,2.0,UEFA Champions League,World,598.0,FK Crvena Zvezda,0.0,0.0,,0.0,,,
+989112,179,Veljko Milosavljević,412719,Veljko Milosavljević,2024,921.0,UEFA U17 Championship,World,17977.0,Serbia U17,4.0,360.0,,0.0,,,
+989112,179,Veljko Milosavljević,412719,Veljko Milosavljević,2024,886.0,UEFA U17 Championship - Qualification,World,17977.0,Serbia U17,3.0,270.0,,1.0,,,
+989112,179,Veljko Milosavljević,412719,Veljko Milosavljević,2024,32.0,World Cup - Qualification Europe,World,14.0,Serbia,2.0,135.0,7.2,0.0,0.0,,78.0
+1134251,181,Abdelhamid Ait Boudlal,417830,A. Ait Boudlal,2024,62.0,Ligue 2,France,87.0,Amiens,9.0,736.0,6.955555,0.0,1.0,3.0,227.0
+1134251,181,Abdelhamid Ait Boudlal,417830,A. Ait Boudlal,2024,469.0,National 3 - Group J,France,9249.0,Rennes II,6.0,444.0,,0.0,,,
+1134251,181,Abdelhamid Ait Boudlal,417830,A. Ait Boudlal,2024,61.0,Ligue 1,France,94.0,Rennes,0.0,0.0,,0.0,,,
+1134251,181,Abdelhamid Ait Boudlal,417830,A. Ait Boudlal,2024,66.0,Coupe de France,France,94.0,Rennes,0.0,0.0,,0.0,,,
+961297,182,Rodrigo Mendoza,341371,Rodrigo Mendoza,2024,141.0,Segunda División,Spain,797.0,Elche,40.0,846.0,6.715000,1.0,2.0,8.0,345.0
+961297,182,Rodrigo Mendoza,341371,Rodrigo Mendoza,2024,143.0,Copa del Rey,Spain,797.0,Elche,2.0,154.0,7.550000,1.0,0.0,2.0,52.0
+923832,186,Nathan Zézé,343359,N. Zézé,2024,61.0,Ligue 1,France,83.0,Nantes,22.0,1513.0,7.016666,,0.0,5.0,852.0
+923832,186,Nathan Zézé,343359,N. Zézé,2024,469.0,National 3 - Group J,France,9244.0,Nantes II,2.0,136.0,,0.0,,,
+923832,186,Nathan Zézé,343359,N. Zézé,2024,66.0,Coupe de France,France,83.0,Nantes,3.0,60.0,6.900000,,,,26.0
+964087,187,Alphadjo Cisse,359100,A. Cissè,2024,135.0,Serie A,Italy,504.0,Hellas Verona,35.0,12.0,6.900000,,0.0,2.0,8.0
+964087,187,Alphadjo Cisse,359100,A. Cissè,2024,705.0,Campionato Primavera - 1,Italy,24733.0,Hellas Verona U20,8.0,658.0,,1.0,,,
+964087,187,Alphadjo Cisse,359100,A. Cissè,2024,137.0,Coppa Italia,Italy,504.0,Hellas Verona,0.0,0.0,,0.0,,,
+964087,187,Alphadjo Cisse,359100,A. Cissè,2024,893.0,UEFA U19 Championship - Qualification,World,10338.0,Italy U19,2.0,46.0,,0.0,,,
+1375227,189,Thiago Pitarch,509470,Thiago Pitarch,2024,14.0,UEFA Youth League,World,7926.0,Real Madrid U19,,,,,,,
+1058359,190,Samuele Inácio,478991,S. Inacio,2024,488.0,U19 Bundesliga,Germany,7890.0,Borussia Dortmund U19,24.0,1567.0,,2.0,,,
+1058359,190,Samuele Inácio,478991,S. Inacio,2024,715.0,DFB Junioren Pokal,Germany,7890.0,Borussia Dortmund U19,1.0,29.0,,0.0,,,
+1058359,190,Samuele Inácio,478991,S. Inacio,2024,14.0,UEFA Youth League,World,7890.0,Borussia Dortmund U19,6.0,393.0,,0.0,,,
+660438,192,Orri Óskarsson,61774,O. Óskarsson,2024,140.0,La Liga,Spain,548.0,Real Sociedad,25.0,949.0,6.556521,3.0,0.0,17.0,185.0
+660438,192,Orri Óskarsson,61774,O. Óskarsson,2024,119.0,Superliga,Denmark,400.0,FC Copenhagen,6.0,478.0,6.680000,5.0,0.0,12.0,76.0
+660438,192,Orri Óskarsson,61774,O. Óskarsson,2024,3.0,UEFA Europa League,World,548.0,Real Sociedad,11.0,407.0,6.955555,4.0,0.0,13.0,98.0
+660438,192,Orri Óskarsson,61774,O. Óskarsson,2024,848.0,UEFA Europa Conference League,World,400.0,FC Copenhagen,6.0,435.0,7.200000,2.0,2.0,9.0,79.0
+660438,192,Orri Óskarsson,61774,O. Óskarsson,2024,10.0,Friendlies,World,18.0,Iceland,0.0,0.0,,0.0,,,
+660438,192,Orri Óskarsson,61774,O. Óskarsson,2024,143.0,Copa del Rey,Spain,548.0,Real Sociedad,4.0,103.0,6.500000,,0.0,,24.0
+660438,192,Orri Óskarsson,61774,O. Óskarsson,2024,5.0,UEFA Nations League,World,18.0,Iceland,8.0,572.0,7.08,5.0,0.0,18.0,127.0
+1171981,193,Mathys Detourbet,462278,M. Detourbet,2024,886.0,UEFA U17 Championship - Qualification,World,26053.0,France U17	W,2.0,85.0,,0.0,,,
+1171981,193,Mathys Detourbet,462278,M. Detourbet,2024,62.0,Ligue 2,France,110.0,Estac Troyes,13.0,178.0,6.666666,,0.0,5.0,71.0
+1171981,193,Mathys Detourbet,462278,M. Detourbet,2024,469.0,National 3 - Group J,France,9945.0,Troyes II,11.0,615.0,,6.0,,,
+1171981,193,Mathys Detourbet,462278,M. Detourbet,2024,66.0,Coupe de France,France,110.0,Estac Troyes,2.0,1.0,,,0.0,,1.0
+1171981,193,Mathys Detourbet,462278,M. Detourbet,2024,886.0,UEFA U17 Championship - Qualification,World,12507.0,France U17,2.0,85.0,,0.0,,,
+764859,195,Williot Swedberg,269163,W. Swedberg,2024,140.0,La Liga,Spain,538.0,Celta Vigo,33.0,1347.0,6.706250,4.0,5.0,24.0,343.0
+764859,195,Williot Swedberg,269163,W. Swedberg,2024,143.0,Copa del Rey,Spain,538.0,Celta Vigo,2.0,89.0,6.550000,,0.0,2.0,19.0
+764859,195,Williot Swedberg,269163,W. Swedberg,2024,893.0,UEFA U19 Championship - Qualification,World,10380.0,Sweden U19,0.0,0.0,,0.0,,,
+764859,195,Williot Swedberg,269163,W. Swedberg,2024,10.0,Friendlies,World,5.0,Sweden,1.0,28.0,,0.0,,,
+764859,195,Williot Swedberg,269163,W. Swedberg,2024,32.0,World Cup - Qualification Europe,World,5.0,Sweden,0.0,,,0.0,0.0,,
+1214123,197,Kennet Eichhorn,503467,K. Eichhorn,2024,488.0,U19 Bundesliga,Germany,7954.0,Hertha BSC U19,2.0,180.0,,1.0,,,
+1214123,197,Kennet Eichhorn,503467,K. Eichhorn,2024,1039.0,Premier League International Cup,World,22417.0,Hertha BSC U21,1.0,44.0,,0.0,,,
+964426,198,Christos Mouzakitis,392514,C. Mouzakitis,2024,197.0,Super League 1,Greece,553.0,Olympiakos Piraeus,15.0,801.0,6.907692,1.0,2.0,10.0,427.0
+964426,198,Christos Mouzakitis,392514,C. Mouzakitis,2024,199.0,Cup,Greece,553.0,Olympiakos Piraeus,4.0,204.0,,1.0,,,
+964426,198,Christos Mouzakitis,392514,C. Mouzakitis,2024,3.0,UEFA Europa League,World,553.0,Olympiakos Piraeus,10.0,642.0,7.100000,,3.0,6.0,317.0
+964426,198,Christos Mouzakitis,392514,C. Mouzakitis,2024,893.0,UEFA U19 Championship - Qualification,World,10364.0,Greece U19,3.0,123.0,,0.0,,,
+964426,198,Christos Mouzakitis,392514,C. Mouzakitis,2024,886.0,UEFA U17 Championship - Qualification,World,17956.0,Greece U17,0.0,0.0,,0.0,,,
+964426,198,Christos Mouzakitis,392514,C. Mouzakitis,2024,5.0,UEFA Nations League,World,1117.0,Greece,2.0,84.0,6.7,0.0,0.0,2.0,36.0
+964426,198,Christos Mouzakitis,392514,C. Mouzakitis,2024,32.0,World Cup - Qualification Europe,World,1117.0,Greece,3.0,132.0,6.63,0.0,0.0,3.0,56.0
+1241211,200,Rudy Matondo,496896,R. Matondo,2024,61.0,Ligue 1,France,108.0,Auxerre,6.0,62.0,6.150000,,0.0,,23.0
+1241211,200,Rudy Matondo,496896,R. Matondo,2024,469.0,National 3 - Group J,France,9935.0,Auxerre II,5.0,450.0,,0.0,,,
+1241211,200,Rudy Matondo,496896,R. Matondo,2024,14.0,UEFA Youth League,World,25194.0,Auxerre AJ U19,6.0,62.0,6.150000,,0.0,,23.0
+934878,201,Jeff Ekhator,451504,J. Ekhator,2024,135.0,Serie A,Italy,495.0,Genoa,33.0,787.0,6.637500,1.0,1.0,6.0,151.0
+934878,201,Jeff Ekhator,451504,J. Ekhator,2024,705.0,Campionato Primavera - 1,Italy,24732.0,Genoa U20,1.0,90.0,,0.0,,,
+934878,201,Jeff Ekhator,451504,J. Ekhator,2024,137.0,Coppa Italia,Italy,495.0,Genoa,1.0,5.0,6.300000,0.0,0.0,1.0,2.0
+923759,205,Valentin Atangana,343351,V. Atangana Edoa,2024,61.0,Ligue 1,France,93.0,Reims,36.0,2965.0,6.852777,1.0,0.0,23.0,1085.0
+923759,205,Valentin Atangana,343351,V. Atangana Edoa,2024,469.0,National 3 - Group J,France,9235.0,Reims II,0.0,0.0,,0.0,,,
+923759,205,Valentin Atangana,343351,V. Atangana Edoa,2024,66.0,Coupe de France,France,93.0,Reims,5.0,412.0,7.120000,,0.0,3.0,175.0
+923759,205,Valentin Atangana,343351,V. Atangana Edoa,2024,893.0,UEFA U19 Championship - Qualification,World,10334.0,France U19,2.0,162.0,,0.0,,,
+923759,205,Valentin Atangana,343351,V. Atangana Edoa,2024,493.0,UEFA U19 Championship,World,10334.0,France U19,5.0,337.0,,1.0,,,
+787912,207,El Chadaille Bitshiabu,268571,E. Bitshiabu,2024,78.0,Bundesliga,Germany,173.0,RB Leipzig,28.0,1130.0,6.936842,,0.0,5.0,853.0
+787912,207,El Chadaille Bitshiabu,268571,E. Bitshiabu,2024,81.0,DFB Pokal,Germany,173.0,RB Leipzig,3.0,233.0,7.000000,,0.0,,191.0
+787912,207,El Chadaille Bitshiabu,268571,E. Bitshiabu,2024,2.0,UEFA Champions League,World,173.0,RB Leipzig,6.0,268.0,6.775000,,0.0,,218.0
+746712,208,Pietro Comuzzo,396637,P. Comuzzo,2024,135.0,Serie A,Italy,502.0,Fiorentina,37.0,2202.0,6.851515,1.0,0.0,4.0,1243.0
+746712,208,Pietro Comuzzo,396637,P. Comuzzo,2024,848.0,UEFA Europa Conference League,World,502.0,Fiorentina,13.0,766.0,6.780000,,0.0,4.0,474.0
+746712,208,Pietro Comuzzo,396637,P. Comuzzo,2024,893.0,UEFA U19 Championship - Qualification,World,10338.0,Italy U19,0.0,0.0,,0.0,,,
+746712,208,Pietro Comuzzo,396637,P. Comuzzo,2024,137.0,Coppa Italia,Italy,502.0,Fiorentina,1.0,90.0,7.000000,0.0,0.0,1.0,65.0
+746712,208,Pietro Comuzzo,396637,P. Comuzzo,2024,5.0,UEFA Nations League,World,768.0,Italy,0.0,,,0.0,0.0,,
+1045123,209,Trey Nyoni,397997,T. Nyoni,2024,886.0,UEFA U17 Championship - Qualification,World,17949.0,England U17,0.0,0.0,,0.0,,,
+1045123,209,Trey Nyoni,397997,T. Nyoni,2024,528.0,Community Shield,England,40.0,Liverpool,2.0,,,,,,
+1045123,209,Trey Nyoni,397997,T. Nyoni,2024,702.0,Premier League 2 Division One,England,7196.0,Liverpool U21,2.0,,,,,,
+1045123,209,Trey Nyoni,397997,T. Nyoni,2024,39.0,Premier League,England,40.0,Liverpool,0.0,0.0,,0.0,,,
+1045123,209,Trey Nyoni,397997,T. Nyoni,2024,987.0,U18 Premier League - Championship,England,15380.0,Liverpool U18,1.0,90.0,,0.0,,,
+1045123,209,Trey Nyoni,397997,T. Nyoni,2024,45.0,FA Cup,England,40.0,Liverpool,2.0,87.0,6.900000,0.0,1.0,,48.0
+1045123,209,Trey Nyoni,397997,T. Nyoni,2024,48.0,League Cup,England,40.0,Liverpool,2.0,112.0,6.800000,0.0,0.0,2.0,76.0
+1045123,209,Trey Nyoni,397997,T. Nyoni,2024,46.0,EFL Trophy,England,7196.0,Liverpool U21,0.0,0.0,,0.0,,,
+1045123,209,Trey Nyoni,397997,T. Nyoni,2024,14.0,UEFA Youth League,World,7909.0,Liverpool U19,2.0,,,,,,
+1045123,209,Trey Nyoni,397997,T. Nyoni,2024,2.0,UEFA Champions League,World,40.0,Liverpool,4.0,26.0,6.200000,,0.0,,6.0
+1045123,209,Trey Nyoni,397997,T. Nyoni,2024,1039.0,Premier League International Cup,World,7196.0,Liverpool U21,1.0,90.0,,0.0,,,
+1045123,209,Trey Nyoni,397997,T. Nyoni,2024,886.0,UEFA U17 Championship - Qualification,World,,,0.0,0.0,,0.0,,,
+991487,210,Abdoul Ouattara,358166,A. Ouattara,2024,61.0,Ligue 1,France,95.0,Strasbourg,23.0,480.0,6.650000,1.0,1.0,3.0,183.0
+991487,210,Abdoul Ouattara,358166,A. Ouattara,2024,469.0,National 3 - Group J,France,9944.0,Strasbourg II,4.0,360.0,,1.0,,,
+991487,210,Abdoul Ouattara,358166,A. Ouattara,2024,66.0,Coupe de France,France,95.0,Strasbourg,23.0,480.0,6.650000,1.0,1.0,3.0,183.0
+743498,212,Wilson Odobert,336564,W. Odobert,2024,48.0,League Cup,England,44.0,Burnley,0.0,0.0,6.200000,0.0,0.0,,8.0
+743498,212,Wilson Odobert,336564,W. Odobert,2024,39.0,Premier League,England,47.0,Tottenham,16.0,849.0,6.546666,1.0,0.0,8.0,245.0
+743498,212,Wilson Odobert,336564,W. Odobert,2024,40.0,Championship,England,44.0,Burnley,1.0,89.0,7.000000,1.0,0.0,2.0,20.0
+743498,212,Wilson Odobert,336564,W. Odobert,2024,48.0,League Cup,England,47.0,Tottenham,1.0,18.0,6.200000,,0.0,,8.0
+743498,212,Wilson Odobert,336564,W. Odobert,2024,45.0,FA Cup,England,47.0,Tottenham,0.0,0.0,,0.0,,,
+743498,212,Wilson Odobert,336564,W. Odobert,2024,3.0,UEFA Europa League,World,47.0,Tottenham,8.0,140.0,7.333333,2.0,0.0,5.0,61.0
+743498,212,Wilson Odobert,336564,W. Odobert,2024,914.0,Tournoi Maurice Revello,World,10287.0,France U20,2.0,56.0,,0.0,,,
+923757,213,Ewen Jaouen,329640,E. Jaouen,2024,62.0,Ligue 2,France,1301.0,Rodez,,,,,,,
+923757,213,Ewen Jaouen,329640,E. Jaouen,2024,62.0,Ligue 2,France,1304.0,Dunkerque,16.0,1440.0,6.881250,0.0,0.0,,700.0
+923757,213,Ewen Jaouen,329640,E. Jaouen,2024,66.0,Coupe de France,France,1304.0,Dunkerque,6.0,540.0,7.300000,0.0,0.0,,185.0
+923757,213,Ewen Jaouen,329640,E. Jaouen,2024,893.0,UEFA U19 Championship - Qualification,World,10334.0,France U19,1.0,90.0,,0.0,,,
+912902,214,Guillaume Restes,325346,G. Restes,2024,61.0,Ligue 1,France,96.0,Toulouse,29.0,2545.0,6.693103,,1.0,,727.0
+912902,214,Guillaume Restes,325346,G. Restes,2024,66.0,Coupe de France,France,96.0,Toulouse,1.0,90.0,6.200000,,0.0,,25.0
+912902,214,Guillaume Restes,325346,G. Restes,2024,480.0,Olympics Men,World,16621.0,France U23,4.0,270.0,6.566666,,0.0,,93.0
+645686,216,Lamare Bogarde,284457,L. Bogarde,2024,39.0,Premier League,England,66.0,Aston Villa,8.0,476.0,6.550000,0.0,0.0,1.0,253.0
+645686,216,Lamare Bogarde,284457,L. Bogarde,2024,702.0,Premier League 2 Division One,England,7190.0,Aston Villa U21,1.0,90.0,,0.0,,,
+645686,216,Lamare Bogarde,284457,L. Bogarde,2024,48.0,League Cup,England,66.0,Aston Villa,2.0,101.0,6.450000,0.0,0.0,,105.0
+645686,216,Lamare Bogarde,284457,L. Bogarde,2024,45.0,FA Cup,England,66.0,Aston Villa,2.0,153.0,6.700000,0.0,0.0,,114.0
+645686,216,Lamare Bogarde,284457,L. Bogarde,2024,46.0,EFL Trophy,England,7190.0,Aston Villa U21,1.0,77.0,6.300000,0.0,0.0,,63.0
+645686,216,Lamare Bogarde,284457,L. Bogarde,2024,2.0,UEFA Champions League,World,66.0,Aston Villa,4.0,140.0,6.633333,0.0,0.0,,58.0
+1189172,217,Ruud Nijstad,494106,R. Nijstad,2024,88.0,Eredivisie,Netherlands,415.0,Twente,0.0,0.0,,0.0,,,
+1189172,217,Ruud Nijstad,494106,R. Nijstad,2024,3.0,UEFA Europa League,World,415.0,Twente,0.0,0.0,,0.0,,,
+879768,218,Will Lankshear,393195,W. Lankshear,2024,40.0,Championship,England,60.0,West Brom,11.0,347.0,6.363636,0.0,0.0,5.0,50.0
+879768,218,Will Lankshear,393195,W. Lankshear,2024,702.0,Premier League 2 Division One,England,7202.0,Tottenham Hotspur U21,1.0,46.0,,0.0,,,
+879768,218,Will Lankshear,393195,W. Lankshear,2024,48.0,League Cup,England,47.0,Tottenham,0.0,0.0,,0.0,,,
+879768,218,Will Lankshear,393195,W. Lankshear,2024,45.0,FA Cup,England,47.0,Tottenham,0.0,0.0,,0.0,,,
+879768,218,Will Lankshear,393195,W. Lankshear,2024,46.0,EFL Trophy,England,7202.0,Tottenham Hotspur U21,1.0,88.0,7.200000,1.0,0.0,2.0,15.0
+879768,218,Will Lankshear,393195,W. Lankshear,2024,1156.0,National League Cup,England,7202.0,Tottenham Hotspur U21,0.0,0.0,,0.0,,,
+879768,218,Will Lankshear,393195,W. Lankshear,2024,3.0,UEFA Europa League,World,47.0,Tottenham,7.0,137.0,6.633333,1.0,0.0,4.0,20.0
+879768,218,Will Lankshear,393195,W. Lankshear,2024,1039.0,Premier League International Cup,World,7202.0,Tottenham Hotspur U21,0.0,0.0,,0.0,,,
+879768,218,Will Lankshear,393195,W. Lankshear,2024,39.0,Premier League,England,47.0,Tottenham,3.0,8.0,6.200000,0.0,0.0,,1.0
+967346,219,Eliezer Mayenda,349799,Eliezer Mayenda,2024,40.0,Championship,England,746.0,Sunderland,40.0,2451.0,6.770000,10.0,5.0,47.0,260.0
+967346,219,Eliezer Mayenda,349799,Eliezer Mayenda,2024,48.0,League Cup,England,746.0,Sunderland,0.0,0.0,,0.0,,,
+967346,219,Eliezer Mayenda,349799,Eliezer Mayenda,2024,45.0,FA Cup,England,746.0,Sunderland,1.0,111.0,6.300000,0.0,0.0,2.0,27.0
+1073748,220,Kacper Potulski,442546,K. Potulski,2024,886.0,UEFA U17 Championship - Qualification,World,,,6.0,452.0,,1.0,,,
+1073748,220,Kacper Potulski,442546,K. Potulski,2024,921.0,UEFA U17 Championship,World,,,4.0,360.0,,0.0,,,
+1073748,220,Kacper Potulski,442546,K. Potulski,2024,1003.0,Regionalliga - Relegation Round,Germany,1331.0,FSV Mainz 05 II,4.0,356.0,,0.0,,,
+1073748,220,Kacper Potulski,442546,K. Potulski,2024,488.0,U19 Bundesliga,Germany,10268.0,Mainz 05 U19,24.0,2157.0,,4.0,,,
+1073748,220,Kacper Potulski,442546,K. Potulski,2024,715.0,DFB Junioren Pokal,Germany,10268.0,Mainz 05 U19,2.0,180.0,,0.0,,,
+1073748,220,Kacper Potulski,442546,K. Potulski,2024,886.0,UEFA U17 Championship - Qualification,World,17970.0,Poland U17,6.0,452.0,,1.0,,,
+1073748,220,Kacper Potulski,442546,K. Potulski,2024,921.0,UEFA U17 Championship,World,17970.0,Poland U17,4.0,360.0,,0.0,,,
+950091,221,Stefanos Tzimas,343311,S. Tzimas,2024,81.0,DFB Pokal,Germany,171.0,1. FC Nürnberg,1.0,70.0,6.700000,0.0,0.0,2.0,14.0
+950091,221,Stefanos Tzimas,343311,S. Tzimas,2024,893.0,UEFA U19 Championship - Qualification,World,10364.0,Greece U19,2.0,152.0,,1.0,,,
+950091,221,Stefanos Tzimas,343311,S. Tzimas,2024,886.0,UEFA U17 Championship - Qualification,World,17956.0,Greece U17,0.0,0.0,,0.0,,,
+950091,221,Stefanos Tzimas,343311,S. Tzimas,2024,79.0,2. Bundesliga,Germany,171.0,1. FC Nürnberg,17.0,1192.0,6.995652,10.0,2.0,54.0,257.0
+807386,223,Conrad Harder,419916,C. Harder,2024,893.0,UEFA U19 Championship - Qualification,World,10331.0,Denmark U19,6.0,277.0,,0.0,,,
+807386,223,Conrad Harder,419916,C. Harder,2024,493.0,UEFA U19 Championship,World,10331.0,Denmark U19,0.0,0.0,,0.0,,,
+807386,223,Conrad Harder,419916,C. Harder,2024,94.0,Primeira Liga,Portugal,228.0,Sporting CP,28.0,790.0,6.960869,5.0,5.0,33.0,154.0
+807386,223,Conrad Harder,419916,C. Harder,2024,119.0,Superliga,Denmark,398.0,FC Nordsjaelland,7.0,587.0,7.300000,2.0,3.0,24.0,92.0
+807386,223,Conrad Harder,419916,C. Harder,2024,97.0,Taça da Liga,Portugal,228.0,Sporting CP,3.0,,,0.0,0.0,,
+807386,223,Conrad Harder,419916,C. Harder,2024,96.0,Taça de Portugal,Portugal,228.0,Sporting CP,7.0,,,5.0,0.0,,
+807386,223,Conrad Harder,419916,C. Harder,2024,2.0,UEFA Champions League,World,228.0,Sporting CP,9.0,331.0,6.700000,1.0,0.0,12.0,65.0
+807386,223,Conrad Harder,419916,C. Harder,2024,5.0,UEFA Nations League,World,21.0,Denmark,1.0,23.0,6.700000,,0.0,,4.0
+807386,223,Conrad Harder,419916,C. Harder,2024,10.0,Friendlies,World,8189.0,Denmark U21,2.0,,,0.0,0.0,,
+807386,223,Conrad Harder,419916,C. Harder,2024,,Euro U19 - Qualification,,10331.0,Denmark U19,6.0,,,0.0,1.0,,
+597432,224,Leopold Querfeld,288206,L. Querfeld,2024,78.0,Bundesliga,Germany,182.0,Union Berlin,33.0,1750.0,6.915384,2.0,2.0,11.0,797.0
+597432,224,Leopold Querfeld,288206,L. Querfeld,2024,81.0,DFB Pokal,Germany,182.0,Union Berlin,2.0,90.0,7.200000,,0.0,,47.0
+597432,224,Leopold Querfeld,288206,L. Querfeld,2024,10.0,Friendlies,World,775.0,Austria,2.0,63.0,6.900000,0.0,,,42.0
+597432,224,Leopold Querfeld,288206,L. Querfeld,2024,4.0,Euro Championship,World,775.0,Austria,1.0,26.0,6.7,0.0,0.0,,9.0
+597432,224,Leopold Querfeld,288206,L. Querfeld,2024,5.0,UEFA Nations League,World,775.0,Austria,1.0,33.0,6.5,0.0,0.0,,28.0
+597432,224,Leopold Querfeld,288206,L. Querfeld,2024,32.0,World Cup - Qualification Europe,World,775.0,Austria,1.0,45.0,6.9,0.0,0.0,1.0,31.0
+1070979,225,Wael Mohya,501906,W. Mohya,2024,488.0,U19 Bundesliga,Germany,10249.0,Borussia M'bach U19,2.0,29.0,,0.0,,,
+983677,226,Mats Rots,408853,M. Rots,2024,88.0,Eredivisie,Netherlands,206.0,Heracles,15.0,1318.0,,1.0,,,
+983677,226,Mats Rots,408853,M. Rots,2024,88.0,Eredivisie,Netherlands,415.0,Twente,0.0,0.0,,0.0,,,
+983677,226,Mats Rots,408853,M. Rots,2024,90.0,KNVB Beker,Netherlands,206.0,Heracles,2.0,210.0,,1.0,,,
+983677,226,Mats Rots,408853,M. Rots,2024,90.0,KNVB Beker,Netherlands,415.0,Twente,1.0,9.0,,0.0,,,
+983677,226,Mats Rots,408853,M. Rots,2024,2.0,UEFA Champions League,World,415.0,Twente,2.0,29.0,7.300000,,1.0,,15.0
+983677,226,Mats Rots,408853,M. Rots,2024,3.0,UEFA Europa League,World,415.0,Twente,0.0,0.0,,0.0,,,
+983677,226,Mats Rots,408853,M. Rots,2024,886.0,UEFA U17 Championship - Qualification,World,12514.0,Netherlands U17,0.0,0.0,,0.0,,,
+745851,227,Sydie Peck,312256,Sydie Peck,2024,40.0,Championship,England,62.0,Sheffield Utd,49.0,3191.0,6.911627,,2.0,25.0,1729.0
+745851,227,Sydie Peck,312256,Sydie Peck,2024,48.0,League Cup,England,62.0,Sheffield Utd,2.0,180.0,8.100000,,1.0,7.0,137.0
+745851,227,Sydie Peck,312256,Sydie Peck,2024,45.0,FA Cup,England,62.0,Sheffield Utd,0.0,0.0,,0.0,,,
+670717,230,Dário Essugo,308678,Dário Essugo,2024,143.0,Copa del Rey,Spain,534.0,Las Palmas,0.0,0.0,,0.0,,,
+670717,230,Dário Essugo,308678,Dário Essugo,2024,893.0,UEFA U19 Championship - Qualification,World,10343.0,Portugal U19,3.0,258.0,,0.0,,,
+670717,230,Dário Essugo,308678,Dário Essugo,2024,140.0,La Liga,Spain,534.0,Las Palmas,27.0,1952.0,6.870370,1.0,0.0,16.0,947.0
+670717,230,Dário Essugo,308678,Dário Essugo,2024,94.0,Primeira Liga,Portugal,228.0,Sporting CP,2.0,20.0,6.450000,,0.0,,14.0
+670717,230,Dário Essugo,308678,Dário Essugo,2024,10.0,Friendlies,World,8216.0,Portugal U21,2.0,,,0.0,0.0,,
+670717,230,Dário Essugo,308678,Dário Essugo,2024,,Euro U19 - Qualification,,10343.0,Portugal U19,3.0,,,0.0,0.0,,
+926694,231,Arthur Vermeeren,340154,A. Vermeeren,2024,2.0,UEFA Champions League,World,530.0,Atletico Madrid,0.0,0.0,6.642857,0.0,0.0,,234.0
+926694,231,Arthur Vermeeren,340154,A. Vermeeren,2024,78.0,Bundesliga,Germany,173.0,RB Leipzig,32.0,1585.0,6.610714,,2.0,3.0,948.0
+926694,231,Arthur Vermeeren,340154,A. Vermeeren,2024,140.0,La Liga,Spain,530.0,Atletico Madrid,0.0,0.0,,0.0,,,
+926694,231,Arthur Vermeeren,340154,A. Vermeeren,2024,81.0,DFB Pokal,Germany,173.0,RB Leipzig,4.0,339.0,6.950000,,0.0,,236.0
+926694,231,Arthur Vermeeren,340154,A. Vermeeren,2024,2.0,UEFA Champions League,World,173.0,RB Leipzig,8.0,351.0,6.642857,,0.0,,234.0
+926694,231,Arthur Vermeeren,340154,A. Vermeeren,2024,667.0,Friendlies Clubs,World,530.0,Atletico Madrid,0.0,0.0,,0.0,,,
+926694,231,Arthur Vermeeren,340154,A. Vermeeren,2024,893.0,UEFA U19 Championship - Qualification,World,10327.0,Belgium U19,0.0,0.0,,0.0,,,
+926694,231,Arthur Vermeeren,340154,A. Vermeeren,2024,10.0,Friendlies,World,1.0,Belgium,2.0,180.0,6.300000,0.0,,,45.0
+926694,231,Arthur Vermeeren,340154,A. Vermeeren,2024,4.0,Euro Championship,World,1.0,Belgium,0.0,,,0.0,0.0,,
+926694,231,Arthur Vermeeren,340154,A. Vermeeren,2024,5.0,UEFA Nations League,World,1.0,Belgium,2.0,86.0,6.8,0.0,0.0,,54.0
+655012,233,Lucas Stassin,322560,L. Stassin,2024,61.0,Ligue 1,France,1063.0,Saint Etienne,28.0,1875.0,7.125000,12.0,4.0,31.0,469.0
+655012,233,Lucas Stassin,322560,L. Stassin,2024,144.0,Jupiler Pro League,Belgium,261.0,KVC Westerlo,5.0,406.0,7.780000,2.0,3.0,11.0,105.0
+655012,233,Lucas Stassin,322560,L. Stassin,2024,66.0,Coupe de France,France,1063.0,Saint Etienne,5.0,406.0,7.780000,2.0,3.0,11.0,105.0
+655012,233,Lucas Stassin,322560,L. Stassin,2024,893.0,UEFA U19 Championship - Qualification,World,10327.0,Belgium U19,0.0,0.0,,0.0,,,
+742770,234,Mohamed Touré,198352,M. Touré,2024,62.0,Ligue 2,France,114.0,Paris FC,,,,,,,
+742770,234,Mohamed Touré,198352,M. Touré,2024,119.0,Superliga,Denmark,401.0,Randers FC,27.0,1378.0,6.834615,6.0,3.0,30.0,229.0
+742770,234,Mohamed Touré,198352,M. Touré,2024,61.0,Ligue 1,France,93.0,Reims,0.0,0.0,,0.0,,,
+742770,234,Mohamed Touré,198352,M. Touré,2024,121.0,DBU Pokalen,Denmark,401.0,Randers FC,4.0,31.0,6.400000,,,,6.0
+742770,234,Mohamed Touré,198352,M. Touré,2024,532.0,AFC U23 Asian Cup,World,10927.0,Australia U23,3.0,164.0,,0.0,,,
+742770,234,Mohamed Touré,198352,M. Touré,2024,10.0,Friendlies,World,20.0,Australia,0.0,0.0,,0.0,,,
+670688,235,Youssef Chermiti,330412,Youssef Chermiti,2024,871.0,Premier League Cup,England,7193.0,Everton U21,1.0,71.0,,0.0,,,
+670688,235,Youssef Chermiti,330412,Youssef Chermiti,2024,48.0,League Cup,England,45.0,Everton,0.0,0.0,,0.0,,,
+670688,235,Youssef Chermiti,330412,Youssef Chermiti,2024,45.0,FA Cup,England,45.0,Everton,0.0,0.0,,0.0,,,
+670688,235,Youssef Chermiti,330412,Youssef Chermiti,2024,39.0,Premier League,England,45.0,Everton,4.0,49.0,6.466666,,0.0,1.0,10.0
+670688,235,Youssef Chermiti,330412,Youssef Chermiti,2024,702.0,Premier League 2 Division One,England,7193.0,Everton U21,1.0,,,0.0,0.0,,
+846310,238,Oscar Højlund,339874,O. HÃ¸jlund,2024,119.0,Superliga,Denmark,400.0,FC Copenhagen,,,,,,,
+846310,238,Oscar Højlund,339874,O. HÃ¸jlund,2024,78.0,Bundesliga,Germany,169.0,Eintracht Frankfurt,23.0,714.0,6.680000,1.0,0.0,3.0,406.0
+846310,238,Oscar Højlund,339874,O. HÃ¸jlund,2024,81.0,DFB Pokal,Germany,169.0,Eintracht Frankfurt,2.0,32.0,6.800000,,0.0,,29.0
+846310,238,Oscar Højlund,339874,O. HÃ¸jlund,2024,3.0,UEFA Europa League,World,169.0,Eintracht Frankfurt,0.0,0.0,,0.0,,,
+846310,238,Oscar Højlund,339874,O. HÃ¸jlund,2024,493.0,UEFA U19 Championship,World,10331.0,Denmark U19,0.0,0.0,,0.0,,,
+846310,238,Oscar Højlund,339874,O. HÃ¸jlund,2024,893.0,UEFA U19 Championship - Qualification,World,10331.0,Denmark U19,6.0,495.0,,1.0,,,
+834899,239,Felipe Augusto,306854,Felipe Augusto,2024,475.0,Paulista - A1,Brazil,131.0,Corinthians,,,,,,,
+834899,239,Felipe Augusto,306854,Felipe Augusto,2024,848.0,UEFA Europa Conference League,World,998.0,Trabzonspor,8.0,469.0,6.650000,2.0,0.0,12.0,63.0
+834899,239,Felipe Augusto,306854,Felipe Augusto,2024,3.0,UEFA Europa League,World,998.0,Trabzonspor,8.0,469.0,6.650000,2.0,0.0,12.0,63.0
+834899,239,Felipe Augusto,306854,Felipe Augusto,2024,667.0,Friendlies Clubs,World,741.0,Cercle Brugge,0.0,0.0,,0.0,,,
+834899,239,Felipe Augusto,306854,Felipe Augusto,2024,144.0,Jupiler Pro League,Belgium,741.0,Cercle Brugge,32.0,1685.0,6.771875,4.0,5.0,43.0,269.0
+834899,239,Felipe Augusto,306854,Felipe Augusto,2024,147.0,Cup,Belgium,741.0,Cercle Brugge,1.0,,,0.0,0.0,,
+834899,239,Felipe Augusto,306854,Felipe Augusto,2024,848.0,UEFA Europa Conference League,World,741.0,Cercle Brugge,8.0,469.0,6.650000,2.0,0.0,12.0,63.0
+834899,239,Felipe Augusto,306854,Felipe Augusto,2024,3.0,UEFA Europa League,World,741.0,Cercle Brugge,4.0,,,0.0,0.0,,
+648046,240,Evan Ferguson,129643,E. Ferguson,2024,39.0,Premier League,England,48.0,West Ham,8.0,150.0,6.584615,0.0,0.0,5.0,57.0
+648046,240,Evan Ferguson,129643,E. Ferguson,2024,39.0,Premier League,England,51.0,Brighton,15.0,261.0,6.584615,1.0,0.0,5.0,57.0
+648046,240,Evan Ferguson,129643,E. Ferguson,2024,48.0,League Cup,England,51.0,Brighton,3.0,153.0,6.600000,,0.0,5.0,29.0
+648046,240,Evan Ferguson,129643,E. Ferguson,2024,45.0,FA Cup,England,51.0,Brighton,0.0,0.0,,0.0,,,
+648046,240,Evan Ferguson,129643,E. Ferguson,2024,10.0,Friendlies,World,776.0,Rep. Of Ireland,2.0,160.0,5.900000,0.0,,3.0,9.0
+648046,240,Evan Ferguson,129643,E. Ferguson,2024,5.0,UEFA Nations League,World,776.0,Rep. Of Ireland,8.0,394.0,6.65,2.0,0.0,9.0,60.0
+648046,240,Evan Ferguson,129643,E. Ferguson,2024,32.0,World Cup - Qualification Europe,World,776.0,Rep. Of Ireland,4.0,339.0,6.75,3.0,0.0,7.0,47.0
+649317,241,Jhon Durán,13489,J. Durán,2024,45.0,FA Cup,England,66.0,Aston Villa,0.0,0.0,,0.0,,,
+649317,241,Jhon Durán,13489,J. Durán,2024,307.0,Pro League,Saudi-Arabia,2939.0,Al-Nassr,13.0,1094.0,7.207692,8.0,0.0,44.0,231.0
+649317,241,Jhon Durán,13489,J. Durán,2024,39.0,Premier League,England,66.0,Aston Villa,20.0,626.0,6.770000,7.0,0.0,26.0,159.0
+649317,241,Jhon Durán,13489,J. Durán,2024,48.0,League Cup,England,66.0,Aston Villa,2.0,180.0,7.450000,2.0,0.0,10.0,46.0
+649317,241,Jhon Durán,13489,J. Durán,2024,17.0,AFC Champions League Elite,World,2939.0,Al-Nassr,5.0,447.0,7.180000,4.0,0.0,22.0,89.0
+649317,241,Jhon Durán,13489,J. Durán,2024,2.0,UEFA Champions League,World,66.0,Aston Villa,7.0,237.0,6.971428,3.0,0.0,8.0,53.0
+649317,241,Jhon Durán,13489,J. Durán,2024,9.0,Copa America,World,8.0,Colombia,1.0,13.0,6.300000,,0.0,,6.0
+649317,241,Jhon Durán,13489,J. Durán,2024,10.0,Friendlies,World,8.0,Colombia,1.0,,,0.0,0.0,,
+1169411,242,Luca Weinhandl,461977,Luca Weinhandl,2024,219.0,2. Liga,Austria,8251.0,Sturm Graz II,9.0,533.0,,1.0,,,
+1169411,242,Luca Weinhandl,461977,Luca Weinhandl,2024,14.0,UEFA Youth League,World,24988.0,Sturm Graz U19,,,,,,,
+1035765,244,Ilyas Ansah,380873,Ilyas  Ansah,2024,81.0,DFB Pokal,Germany,185.0,SC Paderborn 07,2.0,29.0,6.700000,0.0,0.0,,10.0
+1035765,244,Ilyas Ansah,380873,Ilyas  Ansah,2024,79.0,2. Bundesliga,Germany,185.0,SC Paderborn 07,33.0,1654.0,6.960606,6.0,4.0,26.0,349.0
+1035765,244,Ilyas Ansah,380873,Ilyas  Ansah,2024,81.0,DFB Pokal,Germany,182.0,Union Berlin,2.0,29.0,6.700000,,0.0,,10.0
+802515,245,Noah Nartey,361352,N. Nartey,2024,119.0,Superliga,Denmark,407.0,Brondby,31.0,1758.0,7.123076,3.0,5.0,16.0,1122.0
+802515,245,Noah Nartey,361352,N. Nartey,2024,121.0,DBU Pokalen,Denmark,407.0,Brondby,31.0,1758.0,7.123076,3.0,5.0,16.0,1122.0
+802515,245,Noah Nartey,361352,N. Nartey,2024,848.0,UEFA Europa Conference League,World,407.0,Brondby,4.0,267.0,6.850000,1.0,0.0,6.0,231.0
+802515,245,Noah Nartey,361352,N. Nartey,2024,893.0,UEFA U19 Championship - Qualification,World,10331.0,Denmark U19,3.0,146.0,,0.0,,,
+802515,245,Noah Nartey,361352,N. Nartey,2024,32.0,World Cup - Qualification Europe,World,21.0,Denmark,0.0,,,0.0,0.0,,
+1105532,246,Jorthy Mokio,443829,J. Mokio,2024,144.0,Jupiler Pro League,Belgium,631.0,Gent,,,,,,,
+1105532,246,Jorthy Mokio,443829,J. Mokio,2024,88.0,Eredivisie,Netherlands,194.0,Ajax,16.0,505.0,6.827272,1.0,0.0,5.0,206.0
+1105532,246,Jorthy Mokio,443829,J. Mokio,2024,89.0,Eerste Divisie,Netherlands,425.0,Jong Ajax,17.0,1080.0,6.823529,2.0,0.0,8.0,491.0
+1105532,246,Jorthy Mokio,443829,J. Mokio,2024,90.0,KNVB Beker,Netherlands,194.0,Ajax,0.0,0.0,,0.0,,,
+1105532,246,Jorthy Mokio,443829,J. Mokio,2024,3.0,UEFA Europa League,World,194.0,Ajax,8.0,332.0,6.800000,1.0,0.0,3.0,123.0
+1105532,246,Jorthy Mokio,443829,J. Mokio,2024,1039.0,Premier League International Cup,World,24748.0,Ajax U21,3.0,183.0,,0.0,,,
+1105532,246,Jorthy Mokio,443829,J. Mokio,2024,667.0,Friendlies Clubs,World,194.0,Ajax,0.0,0.0,,0.0,,,
+1105532,246,Jorthy Mokio,443829,J. Mokio,2024,886.0,UEFA U17 Championship - Qualification,World,17942.0,Belgium U17,4.0,300.0,,0.0,,,
+1105532,246,Jorthy Mokio,443829,J. Mokio,2024,5.0,UEFA Nations League,World,1.0,Belgium,1.0,2.0,,0.0,0.0,,5.0
+1200427,248,Alexis Vossah,514464,A. Vossah,2024,469.0,National 3 - Group J,France,9949.0,Toulouse II,3.0,163.0,,0.0,,,
+994536,249,Claudio Echeverri,414385,C. Echeverri,2024,1098.0,Paulista Série B,Brazil,10187.0,Argentina U23,6.0,241.0,,0.0,,,
+994536,249,Claudio Echeverri,414385,C. Echeverri,2024,39.0,Premier League,England,50.0,Manchester City,1.0,11.0,6.200000,,0.0,,3.0
+994536,249,Claudio Echeverri,414385,C. Echeverri,2024,128.0,Liga Profesional Argentina,Argentina,435.0,River Plate,30.0,1708.0,7.236666,3.0,6.0,44.0,854.0
+994536,249,Claudio Echeverri,414385,C. Echeverri,2024,45.0,FA Cup,England,50.0,Manchester City,1.0,14.0,7.000000,,0.0,2.0,8.0
+994536,249,Claudio Echeverri,414385,C. Echeverri,2024,13.0,CONMEBOL Libertadores,World,435.0,River Plate,10.0,546.0,7.140000,1.0,0.0,14.0,247.0
+994536,249,Claudio Echeverri,414385,C. Echeverri,2024,480.0,Olympics Men,World,10187.0,Argentina U23,1.0,,,,,,
+994536,249,Claudio Echeverri,414385,C. Echeverri,2024,1060.0,CONMEBOL - Pre-Olympic Tournament,World,10187.0,Argentina U23,1.0,,,,,,
+994536,249,Claudio Echeverri,414385,C. Echeverri,2024,130.0,Copa Argentina,Argentina,435.0,River Plate,0.0,0.0,,0.0,,,
+994536,249,Claudio Echeverri,414385,C. Echeverri,2024,667.0,Friendlies Clubs,World,435.0,River Plate,0.0,0.0,,0.0,,,
+1170286,250,Darryl Bakola,455245,D. Bakola,2024,886.0,UEFA U17 Championship - Qualification,World,26053.0,France U17	W,2.0,132.0,,0.0,,,
+1170286,250,Darryl Bakola,455245,D. Bakola,2024,921.0,UEFA U17 Championship,World,26053.0,France U17	W,3.0,135.0,,0.0,,,
+1170286,250,Darryl Bakola,455245,D. Bakola,2024,61.0,Ligue 1,France,81.0,Marseille,12.0,12.0,6.200000,,0.0,,13.0
+1170286,250,Darryl Bakola,455245,D. Bakola,2024,469.0,National 3 - Group J,France,9260.0,Olympique Marseille II,5.0,280.0,,1.0,,,
+1170286,250,Darryl Bakola,455245,D. Bakola,2024,66.0,Coupe de France,France,81.0,Marseille,0.0,0.0,,0.0,,,
+1170286,250,Darryl Bakola,455245,D. Bakola,2024,886.0,UEFA U17 Championship - Qualification,World,12507.0,France U17,2.0,132.0,,0.0,,,
+1170286,250,Darryl Bakola,455245,D. Bakola,2024,921.0,UEFA U17 Championship,World,12507.0,France U17,3.0,135.0,,0.0,,,
+620295,251,Mio Backhaus,329578,M. Backhaus,2024,89.0,Eerste Divisie,Netherlands,416.0,FC Volendam,,,,,,,
+620295,251,Mio Backhaus,329578,M. Backhaus,2024,78.0,Bundesliga,Germany,162.0,Werder Bremen,0.0,0.0,,0.0,,,
+620295,251,Mio Backhaus,329578,M. Backhaus,2024,81.0,DFB Pokal,Germany,162.0,Werder Bremen,0.0,0.0,,0.0,,,
+1058368,252,Francesco Camarda,436260,F. Camarda,2024,135.0,Serie A,Italy,489.0,AC Milan,26.0,214.0,6.633333,,0.0,7.0,43.0
+1058368,252,Francesco Camarda,436260,F. Camarda,2024,974.0,Serie C - Supercoppa Lega Finals,Italy,24205.0,Milan II,18.0,1420.0,,5.0,,,
+1058368,252,Francesco Camarda,436260,F. Camarda,2024,137.0,Coppa Italia,Italy,489.0,AC Milan,0.0,0.0,,0.0,,,
+1058368,252,Francesco Camarda,436260,F. Camarda,2024,2.0,UEFA Champions League,World,489.0,AC Milan,8.0,52.0,6.550000,,0.0,2.0,10.0
+1058368,252,Francesco Camarda,436260,F. Camarda,2024,14.0,UEFA Youth League,World,15670.0,Milan U19,8.0,52.0,6.550000,,0.0,2.0,10.0
+1058368,252,Francesco Camarda,436260,F. Camarda,2024,667.0,Friendlies Clubs,World,489.0,AC Milan,0.0,0.0,,0.0,,,
+1058368,252,Francesco Camarda,436260,F. Camarda,2024,493.0,UEFA U19 Championship,World,10338.0,Italy U19,3.0,161.0,,2.0,,,
+1058368,252,Francesco Camarda,436260,F. Camarda,2024,886.0,UEFA U17 Championship - Qualification,World,12510.0,Italy U17,6.0,430.0,,4.0,,,
+1058368,252,Francesco Camarda,436260,F. Camarda,2024,921.0,UEFA U17 Championship,World,12510.0,Italy U17,5.0,445.0,,4.0,,,
+955356,253,Saïmon Bouabré,412711,Saïmon Bouabré,2024,886.0,UEFA U17 Championship - Qualification,World,26053.0,France U17	W,0.0,0.0,,0.0,,,
+955356,253,Saïmon Bouabré,412711,Saïmon Bouabré,2024,61.0,Ligue 1,France,91.0,Monaco,7.0,96.0,6.266666,,0.0,,29.0
+955356,253,Saïmon Bouabré,412711,Saïmon Bouabré,2024,66.0,Coupe de France,France,91.0,Monaco,1.0,,,,,,
+955356,253,Saïmon Bouabré,412711,Saïmon Bouabré,2024,14.0,UEFA Youth League,World,7963.0,Monaco  U19,1.0,,,,,,
+955356,253,Saïmon Bouabré,412711,Saïmon Bouabré,2024,2.0,UEFA Champions League,World,91.0,Monaco,0.0,0.0,,0.0,,,
+955356,253,Saïmon Bouabré,412711,Saïmon Bouabré,2024,1039.0,Premier League International Cup,World,22419.0,Monaco U21,2.0,166.0,,0.0,,,
+955356,253,Saïmon Bouabré,412711,Saïmon Bouabré,2024,493.0,UEFA U19 Championship,World,10334.0,France U19,5.0,247.0,,2.0,,,
+955356,253,Saïmon Bouabré,412711,Saïmon Bouabré,2024,886.0,UEFA U17 Championship - Qualification,World,12507.0,France U17,0.0,0.0,,0.0,,,
+944570,254,Vasilije Adžić,339872,Vasilije Adžić,2024,355.0,First League,Montenegro,579.0,Buducnost Podgorica,,,,,,,
+944570,254,Vasilije Adžić,339872,Vasilije Adžić,2024,135.0,Serie A,Italy,496.0,Juventus,22.0,50.0,6.525000,,0.0,1.0,20.0
+944570,254,Vasilije Adžić,339872,Vasilije Adžić,2024,2.0,UEFA Champions League,World,496.0,Juventus,6.0,22.0,6.300000,,0.0,,9.0
+944570,254,Vasilije Adžić,339872,Vasilije Adžić,2024,667.0,Friendlies Clubs,World,579.0,Buducnost Podgorica,0.0,0.0,,0.0,,,
+944570,254,Vasilije Adžić,339872,Vasilije Adžić,2024,893.0,UEFA U19 Championship - Qualification,World,10374.0,Montenegro U19,3.0,270.0,,2.0,,,
+944570,254,Vasilije Adžić,339872,Vasilije Adžić,2024,886.0,UEFA U17 Championship - Qualification,World,17966.0,Montenegro U17,0.0,0.0,,0.0,,,
+944570,254,Vasilije Adžić,339872,Vasilije Adžić,2024,137.0,Coppa Italia,Italy,496.0,Juventus,1.0,9.0,6.700000,0.0,0.0,,5.0
+944570,254,Vasilije Adžić,339872,Vasilije Adžić,2024,974.0,Serie C - Supercoppa Lega Finals,Italy,1715.0,Juventus U23,10.0,743.0,,4.0,,,
+944570,254,Vasilije Adžić,339872,Vasilije Adžić,2024,32.0,World Cup - Qualification Europe,World,1109.0,Montenegro,4.0,180.0,6.65,1.0,0.0,4.0,65.0
+911224,255,Alessandro Romano,394183,A. Romano,2024,135.0,Serie A,Italy,497.0,AS Roma,0.0,0.0,,0.0,,,
+911224,255,Alessandro Romano,394183,A. Romano,2024,705.0,Campionato Primavera - 1,Italy,24739.0,Roma U20,29.0,2283.0,,6.0,,,
+911224,255,Alessandro Romano,394183,A. Romano,2024,137.0,Coppa Italia,Italy,497.0,AS Roma,0.0,0.0,,0.0,,,
+955448,261,Tidiam Gomis,383665,T. Gomis,2024,886.0,UEFA U17 Championship - Qualification,World,26053.0,France U17	W,0.0,0.0,,0.0,,,
+955448,261,Tidiam Gomis,383665,T. Gomis,2024,78.0,Bundesliga,Germany,173.0,RB Leipzig,14.0,153.0,6.660000,,1.0,3.0,48.0
+955448,261,Tidiam Gomis,383665,T. Gomis,2024,62.0,Ligue 2,France,88.0,Caen,19.0,979.0,6.726315,2.0,2.0,19.0,307.0
+955448,261,Tidiam Gomis,383665,T. Gomis,2024,469.0,National 3 - Group J,France,9955.0,Caen II,0.0,0.0,,0.0,,,
+955448,261,Tidiam Gomis,383665,T. Gomis,2024,81.0,DFB Pokal,Germany,173.0,RB Leipzig,2.0,10.0,6.300000,,0.0,,6.0
+955448,261,Tidiam Gomis,383665,T. Gomis,2024,66.0,Coupe de France,France,88.0,Caen,2.0,10.0,6.300000,,0.0,,6.0
+955448,261,Tidiam Gomis,383665,T. Gomis,2024,493.0,UEFA U19 Championship,World,10334.0,France U19,2.0,125.0,,0.0,,,
+955448,261,Tidiam Gomis,383665,T. Gomis,2024,886.0,UEFA U17 Championship - Qualification,World,12507.0,France U17,0.0,0.0,,0.0,,,
+683620,262,Antoni Milambo,319517,A. Milambo,2024,88.0,Eredivisie,Netherlands,209.0,Feyenoord,29.0,1994.0,6.934482,3.0,5.0,25.0,676.0
+683620,262,Antoni Milambo,319517,A. Milambo,2024,90.0,KNVB Beker,Netherlands,209.0,Feyenoord,1.0,65.0,7.000000,,1.0,,21.0
+683620,262,Antoni Milambo,319517,A. Milambo,2024,2.0,UEFA Champions League,World,209.0,Feyenoord,9.0,765.0,7.144444,3.0,1.0,10.0,181.0
+683620,262,Antoni Milambo,319517,A. Milambo,2024,667.0,Friendlies Clubs,World,209.0,Feyenoord,0.0,0.0,,0.0,,,
+683620,262,Antoni Milambo,319517,A. Milambo,2024,893.0,UEFA U19 Championship - Qualification,World,10340.0,Netherlands U19,3.0,211.0,,0.0,,,
+719673,264,Ben Gannon-Doak,343576,B. Doak,2024,40.0,Championship,England,70.0,Middlesbrough,24.0,1788.0,7.045833,3.0,7.0,22.0,626.0
+719673,264,Ben Gannon-Doak,343576,B. Doak,2024,39.0,Premier League,England,40.0,Liverpool,0.0,0.0,,0.0,,,
+719673,264,Ben Gannon-Doak,343576,B. Doak,2024,45.0,FA Cup,England,70.0,Middlesbrough,0.0,0.0,,0.0,,,
+719673,264,Ben Gannon-Doak,343576,B. Doak,2024,45.0,FA Cup,England,40.0,Liverpool,0.0,0.0,,0.0,,,
+719673,264,Ben Gannon-Doak,343576,B. Doak,2024,10.0,Friendlies,World,1108.0,Scotland,0.0,0.0,,0.0,,,
+719673,264,Ben Gannon-Doak,343576,B. Doak,2024,5.0,UEFA Nations League,World,1108.0,Scotland,6.0,319.0,6.9,0.0,1.0,2.0,94.0
+719673,264,Ben Gannon-Doak,343576,B. Doak,2024,32.0,World Cup - Qualification Europe,World,1108.0,Scotland,6.0,344.0,6.98,1.0,1.0,4.0,91.0
+934527,265,Alieu Njie,383006,A. Njie,2024,135.0,Serie A,Italy,503.0,Torino,21.0,385.0,6.692857,1.0,0.0,8.0,83.0
+934527,265,Alieu Njie,383006,A. Njie,2024,705.0,Campionato Primavera - 1,Italy,24742.0,Torino U20,1.0,90.0,,0.0,,,
+934527,265,Alieu Njie,383006,A. Njie,2024,893.0,UEFA U19 Championship - Qualification,World,10380.0,Sweden U19,3.0,95.0,,0.0,,,
+934527,265,Alieu Njie,383006,A. Njie,2024,137.0,Coppa Italia,Italy,503.0,Torino,1.0,29.0,7.300000,0.0,0.0,2.0,8.0
+1279984,267,Lucas Herrington,426480,L. Herrington,2024,482.0,Queensland NPL,Australia,10212.0,Brisbane Roar II,,,,,,,
+1279984,267,Lucas Herrington,426480,L. Herrington,2024,188.0,A-League,Australia,947.0,Brisbane Roar,18.0,1375.0,6.923529,1.0,0.0,6.0,942.0
+937955,269,Héctor Fort,386859,Héctor Fort,2024,886.0,UEFA U17 Championship - Qualification,World,12520.0,Spain U17,0.0,0.0,,0.0,,,
+937955,269,Héctor Fort,386859,Héctor Fort,2024,140.0,La Liga,Spain,529.0,Barcelona,35.0,596.0,6.731250,,0.0,2.0,432.0
+937955,269,Héctor Fort,386859,Héctor Fort,2024,1006.0,Primera División RFEF - Play Offs,Spain,712.0,Barcelona B,1.0,72.0,,0.0,,,
+937955,269,Héctor Fort,386859,Héctor Fort,2024,143.0,Copa del Rey,Spain,529.0,Barcelona,3.0,11.0,6.700000,,0.0,,15.0
+937955,269,Héctor Fort,386859,Héctor Fort,2024,2.0,UEFA Champions League,World,529.0,Barcelona,14.0,48.0,6.800000,,0.0,1.0,38.0
+937955,269,Héctor Fort,386859,Héctor Fort,2024,893.0,UEFA U19 Championship - Qualification,World,10349.0,Spain U19,3.0,224.0,,0.0,,,
+937955,269,Héctor Fort,386859,Héctor Fort,2024,886.0,UEFA U17 Championship - Qualification,World,,,0.0,0.0,,0.0,,,
+956920,270,Nestory Irankunda,338014,N. Irankunda,2024,78.0,Bundesliga,Germany,157.0,Bayern München,0.0,0.0,,0.0,,,
+956920,270,Nestory Irankunda,338014,N. Irankunda,2024,81.0,DFB Pokal,Germany,157.0,Bayern München,0.0,0.0,,0.0,,,
+956920,270,Nestory Irankunda,338014,N. Irankunda,2024,2.0,UEFA Champions League,World,157.0,Bayern München,0.0,0.0,,0.0,,,
+956920,270,Nestory Irankunda,338014,N. Irankunda,2024,207.0,Super League,Switzerland,1013.0,Grasshoppers,19.0,1181.0,6.836842,1.0,3.0,23.0,300.0
+956920,270,Nestory Irankunda,338014,N. Irankunda,2024,1003.0,Regionalliga - Relegation Round,Germany,4674.0,Bayern München II,3.0,,,4.0,0.0,,
+956920,270,Nestory Irankunda,338014,N. Irankunda,2024,14.0,UEFA Youth League,World,7887.0,Bayern München U19,3.0,,,1.0,0.0,,
+1005583,272,Alysson,454958,Alysson,2024,621.0,Piauiense,Brazil,13095.0,Picos,4.0,89.0,,0.0,,,
