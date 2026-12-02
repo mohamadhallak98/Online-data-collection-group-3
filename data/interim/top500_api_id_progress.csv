@@ -394,61 +394,61 @@ rank,player_id,name,age_list,nationality_list,club_list,club_id,market_value_eur
 393,923535,Jens Hjertø-Dahl,21,Norwegen,Hull City,3008,10000000,Mittelfeld,2005,Midfielder,jens hjert dahl,dahl,j dahl,396407.0,J. Hjertø-Dahl,matched
 394,889435,Obed Vargas,21,Mexiko|Spanien,Atlético Madrid,13,10000000,Mittelfeld,2005,Midfielder,obed vargas,vargas,o vargas,313383.0,O. Vargas,matched
 395,743387,Stanis Idumbo,21,DR Kongo|Belgien,AS Monaco,162,10000000,Mittelfeld,2005,Midfielder,stanis idumbo,idumbo,s idumbo,340152.0,S. Idumbo-Muzambo,matched
-396,1236677,Milton Delgado,21,Argentinien,CA Boca Juniors,189,10000000,Mittelfeld,2005,Midfielder,milton delgado,delgado,m delgado,,,pending
-397,799993,Ayoube Amaimouni-Echghouyab,21,Marokko|Spanien,Eintracht Frankfurt,24,10000000,Sturm,2004,Attacker,ayoube amaimouni echghouyab,echghouyab,a echghouyab,,,pending
-398,780817,Chupe,22,Spanien,FC Málaga,1084,10000000,Sturm,2004,Attacker,chupe,chupe,c chupe,,,pending
-399,864112,Başar Önal,22,Türkei|Niederlande,LOSC Lille,1082,10000000,Sturm,2004,Attacker,basar onal,onal,b onal,,,pending
-400,867357,Nacho Ferri,22,Spanien,Feyenoord Rotterdam,234,10000000,Sturm,2004,Attacker,nacho ferri,ferri,n ferri,,,pending
-401,960943,Adin Licina,19,Deutschland|Montenegro,US Cremonese,2239,10000000,Sturm,2007,Attacker,adin licina,licina,a licina,,,pending
-402,1058363,Christian Comotto,18,Italien,AC Mailand,5,10000000,Mittelfeld,2008,Midfielder,christian comotto,comotto,c comotto,,,pending
-403,1220143,Luca Meirelles,19,Brasilien,Shakhtar Donetsk,660,10000000,Sturm,2007,Attacker,luca meirelles,meirelles,l meirelles,,,pending
-404,897510,Mihajlo Cvetković,19,Serbien,RSC Anderlecht,58,10000000,Sturm,2007,Attacker,mihajlo cvetkovic,cvetkovic,m cvetkovic,,,pending
-405,1019174,Matte Smets,22,Belgien,KRC Genk,1184,10000000,Abwehr,2004,Defender,matte smets,smets,m smets,,,pending
-406,1045344,Artem Stepanov,19,Ukraine,FC Utrecht,200,10000000,Sturm,2007,Attacker,artem stepanov,stepanov,a stepanov,,,pending
-407,937729,Diogo Sousa,20,Portugal,Racing Straßburg,667,10000000,Mittelfeld,2006,Midfielder,diogo sousa,sousa,d sousa,,,pending
-408,895606,Ognjen Ugresic,20,Serbien|Ungarn,PAOK Thessaloniki,1091,10000000,Mittelfeld,2006,Midfielder,ognjen ugresic,ugresic,o ugresic,,,pending
-409,911736,Sverre Nypan,19,Norwegen,Lommel SK,5026,10000000,Mittelfeld,2006,Midfielder,sverre nypan,nypan,s nypan,,,pending
-410,1132634,Martial Tia,20,Mali,Stade Reims,1421,10000000,Mittelfeld,2006,Midfielder,martial tia,tia,m tia,,,pending
-411,938156,Tommy Marqués,20,Spanien,SC Braga,1075,10000000,Mittelfeld,2006,Midfielder,tommy marques,marques,t marques,,,pending
-412,924857,Lennon Miller,20,Schottland,Udinese Calcio,410,10000000,Mittelfeld,2006,Midfielder,lennon miller,miller,l miller,,,pending
-413,1047136,Cajetan Lenz,20,Deutschland|Schweiz,TSG 1899 Hoffenheim,533,10000000,Mittelfeld,2006,Midfielder,cajetan lenz,lenz,c lenz,,,pending
-414,988964,Mattia Liberali,19,Italien,Como 1907,1047,10000000,Mittelfeld,2007,Midfielder,mattia liberali,liberali,m liberali,,,pending
-415,798043,Tom Rothe,22,Deutschland,1.FC Union Berlin,89,10000000,Abwehr,2004,Defender,tom rothe,rothe,t rothe,,,pending
-416,891998,Antoine Mendy,22,Senegal|Frankreich,OGC Nizza,417,10000000,Abwehr,2004,Defender,antoine mendy,mendy,a mendy,,,pending
-417,1118873,Bartosz Mazurek,19,Polen,FC Red Bull Salzburg,409,10000000,Mittelfeld,2007,Midfielder,bartosz mazurek,mazurek,b mazurek,,,pending
-418,960463,Jacob Peter Hödl,19,Österreich,SK Sturm Graz,122,10000000,Mittelfeld,2007,Midfielder,jacob peter hodl,hodl,j hodl,,,pending
-419,1384266,Tobías Andrada,19,Argentinien,CA River Plate,209,10000000,Mittelfeld,2007,Midfielder,tobias andrada,andrada,t andrada,,,pending
-420,1018035,Matias Siltanen,19,Finnland,Djurgårdens IF,1044,10000000,Mittelfeld,2007,Midfielder,matias siltanen,siltanen,m siltanen,,,pending
-421,974488,Pedro Morisco,22,Brasilien,Coritiba FC,776,9000000,Torwart,2004,Goalkeeper,pedro morisco,morisco,p morisco,,,pending
-422,942497,Jahmai Simpson-Pusey,21,England,1.FC Köln,3,9000000,Abwehr,2005,Defender,jahmai simpson pusey,pusey,j pusey,,,pending
-423,1010854,Mathis Amougou,20,Frankreich|Kamerun,FC Toulouse,415,9000000,Mittelfeld,2006,Midfielder,mathis amougou,amougou,m amougou,,,pending
-424,952779,Andrija Maksimovic,19,Serbien,RB Leipzig,23826,9000000,Mittelfeld,2007,Midfielder,andrija maksimovic,maksimovic,a maksimovic,,,pending
-425,1108203,Min-su Kim,20,Südkorea,Glasgow Rangers,124,9000000,Sturm,2006,Attacker,min su kim,kim,m kim,,,pending
-426,849865,Mihailo Ivanović,21,Serbien|Kroatien,FC Millwall,1028,9000000,Sturm,2004,Attacker,mihailo ivanovic,ivanovic,m ivanovic,,,pending
-427,888023,Kevin Kelsy,22,Venezuela,Glasgow Rangers,124,9000000,Sturm,2004,Attacker,kevin kelsy,kelsy,k kelsy,,,pending
-428,1176295,Pape Moussa Fall,22,Senegal,FC Metz,347,9000000,Sturm,2004,Attacker,pape moussa fall,fall,p fall,,,pending
-429,1297993,Ignacio Ovando,19,Argentinien,CA Rosario Central,1418,9000000,Abwehr,2007,Defender,ignacio ovando,ovando,i ovando,,,pending
-430,1033919,Mahamadou Doumbia,22,Mali,Al-Ittihad Club,8023,9000000,Mittelfeld,2004,Midfielder,mahamadou doumbia,doumbia,m doumbia,,,pending
-431,961046,Matheus Gonçalves,21,Brasilien,Al-Ahli SFC,18487,9000000,Sturm,2005,Attacker,matheus goncalves,goncalves,m goncalves,,,pending
-432,707242,Badredine Bouanani,21,Algerien|Frankreich,Glasgow Rangers,124,9000000,Sturm,2004,Attacker,badredine bouanani,bouanani,b bouanani,,,pending
-433,1283311,Mikel Amondarain,21,Argentinien,FC Bologna,1025,8500000,Mittelfeld,2005,Midfielder,mikel amondarain,amondarain,m amondarain,,,pending
-434,746833,Caleb Wiley,21,Vereinigte Staaten,Preston North End,466,8000000,Abwehr,2004,Defender,caleb wiley,wiley,c wiley,,,pending
-435,1099668,Ousmane Diao,22,Senegal,FC Midtjylland,865,8000000,Abwehr,2004,Defender,ousmane diao,diao,o diao,,,pending
-436,856068,Jeyland Mitchell,22,Costa Rica,Racing Straßburg,667,8000000,Abwehr,2004,Defender,jeyland mitchell,mitchell,j mitchell,,,pending
-437,1004738,João Cruz,20,Brasilien,Athletico Paranaense,679,8000000,Mittelfeld,2006,Midfielder,joao cruz,cruz,j cruz,,,pending
-438,829838,Hennes Behrens,21,Deutschland,FC Augsburg,167,8000000,Abwehr,2005,Defender,hennes behrens,behrens,h behrens,,,pending
-439,915421,Christian Zawieschitzky,19,Österreich,FC Red Bull Salzburg,409,8000000,Torwart,2007,Goalkeeper,christian zawieschitzky,zawieschitzky,c zawieschitzky,,,pending
-440,1178488,Idrissa Gueye,20,Senegal,Udinese Calcio,410,8000000,Sturm,2006,Attacker,idrissa gueye,gueye,i gueye,,,pending
-441,1017261,Amin Chiakha,20,Algerien|Dänemark,Rosenborg BK,195,8000000,Sturm,2006,Attacker,amin chiakha,chiakha,a chiakha,,,pending
-442,961087,Pablo García,20,Spanien,Racing Santander,630,8000000,Sturm,2006,Attacker,pablo garcia,garcia,p garcia,,,pending
-443,1097113,Kaïl Boudache,20,Algerien|Frankreich,Olympique Lyon,1041,8000000,Sturm,2006,Attacker,kail boudache,boudache,k boudache,,,pending
-444,1378320,Mbekezeli Mbokazi,21,Südafrika,Chicago Fire FC,432,8000000,Abwehr,2005,Defender,mbekezeli mbokazi,mbokazi,m mbokazi,,,pending
-445,1045124,Jay Robinson,19,England,AC Monza,2919,8000000,Sturm,2007,Attacker,jay robinson,robinson,j robinson,,,pending
-446,1380311,Prince Amoako Junior,19,Ghana,FC Nordsjaelland,2778,8000000,Sturm,2007,Attacker,prince amoako junior,junior,p junior,,,pending
-447,1011936,Kaye Furo,19,Belgien|Nigeria,FC Brentford,1148,8000000,Sturm,2007,Attacker,kaye furo,furo,k furo,,,pending
-448,1291699,Leonel Flores,19,Argentinien,CA Boca Juniors,189,8000000,Sturm,2007,Attacker,leonel flores,flores,l flores,,,pending
-449,1066953,Mateo Chávez,22,Mexiko,AZ Alkmaar,1090,8000000,Abwehr,2004,Defender,mateo chavez,chavez,m chavez,,,pending
-450,1069801,Olwethu Makhanya,22,Südafrika,Glasgow Rangers,124,8000000,Abwehr,2004,Defender,olwethu makhanya,makhanya,o makhanya,,,pending
+396,1236677,Milton Delgado,21,Argentinien,CA Boca Juniors,189,10000000,Mittelfeld,2005,Midfielder,milton delgado,delgado,m delgado,444116.0,Marc Delgado,matched
+397,799993,Ayoube Amaimouni-Echghouyab,21,Marokko|Spanien,Eintracht Frankfurt,24,10000000,Sturm,2004,Attacker,ayoube amaimouni echghouyab,echghouyab,a echghouyab,334309.0,Ayoube Amaimouni-Echghouyab,matched
+398,780817,Chupe,22,Spanien,FC Málaga,1084,10000000,Sturm,2004,Attacker,chupe,chupe,c chupe,376401.0,Chupe,matched
+399,864112,Başar Önal,22,Türkei|Niederlande,LOSC Lille,1082,10000000,Sturm,2004,Attacker,basar onal,onal,b onal,360032.0,B. Önal,matched
+400,867357,Nacho Ferri,22,Spanien,Feyenoord Rotterdam,234,10000000,Sturm,2004,Attacker,nacho ferri,ferri,n ferri,353943.0,Nacho Ferri,matched
+401,960943,Adin Licina,19,Deutschland|Montenegro,US Cremonese,2239,10000000,Sturm,2007,Attacker,adin licina,licina,a licina,572479.0,A. Licina,matched
+402,1058363,Christian Comotto,18,Italien,AC Mailand,5,10000000,Mittelfeld,2008,Midfielder,christian comotto,comotto,c comotto,452330.0,C. Comotto,matched
+403,1220143,Luca Meirelles,19,Brasilien,Shakhtar Donetsk,660,10000000,Sturm,2007,Attacker,luca meirelles,meirelles,l meirelles,500094.0,Luca Meirelles,matched
+404,897510,Mihajlo Cvetković,19,Serbien,RSC Anderlecht,58,10000000,Sturm,2007,Attacker,mihajlo cvetkovic,cvetkovic,m cvetkovic,,,unmatched
+405,1019174,Matte Smets,22,Belgien,KRC Genk,1184,10000000,Abwehr,2004,Defender,matte smets,smets,m smets,377009.0,M. Smets,matched
+406,1045344,Artem Stepanov,19,Ukraine,FC Utrecht,200,10000000,Sturm,2007,Attacker,artem stepanov,stepanov,a stepanov,444975.0,Artem Stepanov,matched
+407,937729,Diogo Sousa,20,Portugal,Racing Straßburg,667,10000000,Mittelfeld,2006,Midfielder,diogo sousa,sousa,d sousa,54793.0,Diostenes Rodrigues de Sousa,matched
+408,895606,Ognjen Ugresic,20,Serbien|Ungarn,PAOK Thessaloniki,1091,10000000,Mittelfeld,2006,Midfielder,ognjen ugresic,ugresic,o ugresic,443803.0,O. Ugresić,matched
+409,911736,Sverre Nypan,19,Norwegen,Lommel SK,5026,10000000,Mittelfeld,2006,Midfielder,sverre nypan,nypan,s nypan,323591.0,S. Nypan,matched
+410,1132634,Martial Tia,20,Mali,Stade Reims,1421,10000000,Mittelfeld,2006,Midfielder,martial tia,tia,m tia,,,unmatched
+411,938156,Tommy Marqués,20,Spanien,SC Braga,1075,10000000,Mittelfeld,2006,Midfielder,tommy marques,marques,t marques,,,unmatched
+412,924857,Lennon Miller,20,Schottland,Udinese Calcio,410,10000000,Mittelfeld,2006,Midfielder,lennon miller,miller,l miller,343558.0,L. Miller,matched
+413,1047136,Cajetan Lenz,20,Deutschland|Schweiz,TSG 1899 Hoffenheim,533,10000000,Mittelfeld,2006,Midfielder,cajetan lenz,lenz,c lenz,418888.0,Cajetan Benjamin Lenz,matched
+414,988964,Mattia Liberali,19,Italien,Como 1907,1047,10000000,Mittelfeld,2007,Midfielder,mattia liberali,liberali,m liberali,410396.0,M. Liberali,matched
+415,798043,Tom Rothe,22,Deutschland,1.FC Union Berlin,89,10000000,Abwehr,2004,Defender,tom rothe,rothe,t rothe,324957.0,T. Rothe,matched
+416,891998,Antoine Mendy,22,Senegal|Frankreich,OGC Nizza,417,10000000,Abwehr,2004,Defender,antoine mendy,mendy,a mendy,313937.0,A. Mendy,matched
+417,1118873,Bartosz Mazurek,19,Polen,FC Red Bull Salzburg,409,10000000,Mittelfeld,2007,Midfielder,bartosz mazurek,mazurek,b mazurek,442544.0,B. Mazurek,matched
+418,960463,Jacob Peter Hödl,19,Österreich,SK Sturm Graz,122,10000000,Mittelfeld,2007,Midfielder,jacob peter hodl,hodl,j hodl,451425.0,Jacob Peter Hödl,matched
+419,1384266,Tobías Andrada,19,Argentinien,CA River Plate,209,10000000,Mittelfeld,2007,Midfielder,tobias andrada,andrada,t andrada,516771.0,T. Andrada,matched
+420,1018035,Matias Siltanen,19,Finnland,Djurgårdens IF,1044,10000000,Mittelfeld,2007,Midfielder,matias siltanen,siltanen,m siltanen,371254.0,M. Siltanen,matched
+421,974488,Pedro Morisco,22,Brasilien,Coritiba FC,776,9000000,Torwart,2004,Goalkeeper,pedro morisco,morisco,p morisco,,,unmatched
+422,942497,Jahmai Simpson-Pusey,21,England,1.FC Köln,3,9000000,Abwehr,2005,Defender,jahmai simpson pusey,pusey,j pusey,200635.0,J. Pusey,matched
+423,1010854,Mathis Amougou,20,Frankreich|Kamerun,FC Toulouse,415,9000000,Mittelfeld,2006,Midfielder,mathis amougou,amougou,m amougou,395762.0,M. Amougou,matched
+424,952779,Andrija Maksimovic,19,Serbien,RB Leipzig,23826,9000000,Mittelfeld,2007,Midfielder,andrija maksimovic,maksimovic,a maksimovic,,,unmatched
+425,1108203,Min-su Kim,20,Südkorea,Glasgow Rangers,124,9000000,Sturm,2006,Attacker,min su kim,kim,m kim,,,unmatched
+426,849865,Mihailo Ivanović,21,Serbien|Kroatien,FC Millwall,1028,9000000,Sturm,2004,Attacker,mihailo ivanovic,ivanovic,m ivanovic,368659.0,M. Ivanović,matched
+427,888023,Kevin Kelsy,22,Venezuela,Glasgow Rangers,124,9000000,Sturm,2004,Attacker,kevin kelsy,kelsy,k kelsy,311016.0,K. Kelsy,matched
+428,1176295,Pape Moussa Fall,22,Senegal,FC Metz,347,9000000,Sturm,2004,Attacker,pape moussa fall,fall,p fall,104067.0,Papa Fall,matched
+429,1297993,Ignacio Ovando,19,Argentinien,CA Rosario Central,1418,9000000,Abwehr,2007,Defender,ignacio ovando,ovando,i ovando,510091.0,Ignacio Ovando,matched
+430,1033919,Mahamadou Doumbia,22,Mali,Al-Ittihad Club,8023,9000000,Mittelfeld,2004,Midfielder,mahamadou doumbia,doumbia,m doumbia,383886.0,M. Doumbia,matched
+431,961046,Matheus Gonçalves,21,Brasilien,Al-Ahli SFC,18487,9000000,Sturm,2005,Attacker,matheus goncalves,goncalves,m goncalves,,,unmatched
+432,707242,Badredine Bouanani,21,Algerien|Frankreich,Glasgow Rangers,124,9000000,Sturm,2004,Attacker,badredine bouanani,bouanani,b bouanani,334879.0,B. Bouanani,matched
+433,1283311,Mikel Amondarain,21,Argentinien,FC Bologna,1025,8500000,Mittelfeld,2005,Midfielder,mikel amondarain,amondarain,m amondarain,426626.0,M. Amondarain,matched
+434,746833,Caleb Wiley,21,Vereinigte Staaten,Preston North End,466,8000000,Abwehr,2004,Defender,caleb wiley,wiley,c wiley,265733.0,C. Wiley,matched
+435,1099668,Ousmane Diao,22,Senegal,FC Midtjylland,865,8000000,Abwehr,2004,Defender,ousmane diao,diao,o diao,404026.0,O. Diao,matched
+436,856068,Jeyland Mitchell,22,Costa Rica,Racing Straßburg,667,8000000,Abwehr,2004,Defender,jeyland mitchell,mitchell,j mitchell,297583.0,J. Mitchell,matched
+437,1004738,João Cruz,20,Brasilien,Athletico Paranaense,679,8000000,Mittelfeld,2006,Midfielder,joao cruz,cruz,j cruz,54783.0,Jean Paulo da Cruz,matched
+438,829838,Hennes Behrens,21,Deutschland,FC Augsburg,167,8000000,Abwehr,2005,Defender,hennes behrens,behrens,h behrens,,,unmatched
+439,915421,Christian Zawieschitzky,19,Österreich,FC Red Bull Salzburg,409,8000000,Torwart,2007,Goalkeeper,christian zawieschitzky,zawieschitzky,c zawieschitzky,445566.0,Christian Zawieschitzky,matched
+440,1178488,Idrissa Gueye,20,Senegal,Udinese Calcio,410,8000000,Sturm,2006,Attacker,idrissa gueye,gueye,i gueye,434410.0,I. Gueye,matched
+441,1017261,Amin Chiakha,20,Algerien|Dänemark,Rosenborg BK,195,8000000,Sturm,2006,Attacker,amin chiakha,chiakha,a chiakha,393073.0,Amin Chiakha,matched
+442,961087,Pablo García,20,Spanien,Racing Santander,630,8000000,Sturm,2006,Attacker,pablo garcia,garcia,p garcia,,,unmatched
+443,1097113,Kaïl Boudache,20,Algerien|Frankreich,Olympique Lyon,1041,8000000,Sturm,2006,Attacker,kail boudache,boudache,k boudache,405237.0,K. Boudache,matched
+444,1378320,Mbekezeli Mbokazi,21,Südafrika,Chicago Fire FC,432,8000000,Abwehr,2005,Defender,mbekezeli mbokazi,mbokazi,m mbokazi,510799.0,M. Mbokazi,matched
+445,1045124,Jay Robinson,19,England,AC Monza,2919,8000000,Sturm,2007,Attacker,jay robinson,robinson,j robinson,154355.0,J. Robinson,matched
+446,1380311,Prince Amoako Junior,19,Ghana,FC Nordsjaelland,2778,8000000,Sturm,2007,Attacker,prince amoako junior,junior,p junior,,,unmatched
+447,1011936,Kaye Furo,19,Belgien|Nigeria,FC Brentford,1148,8000000,Sturm,2007,Attacker,kaye furo,furo,k furo,393193.0,Kaye Iyowuna Furo,matched
+448,1291699,Leonel Flores,19,Argentinien,CA Boca Juniors,189,8000000,Sturm,2007,Attacker,leonel flores,flores,l flores,,,unmatched
+449,1066953,Mateo Chávez,22,Mexiko,AZ Alkmaar,1090,8000000,Abwehr,2004,Defender,mateo chavez,chavez,m chavez,390002.0,M. Chávez,matched
+450,1069801,Olwethu Makhanya,22,Südafrika,Glasgow Rangers,124,8000000,Abwehr,2004,Defender,olwethu makhanya,makhanya,o makhanya,392387.0,O. Makhanya,matched
 451,648032,James Abankwah,22,Irland|Ghana,Udinese Calcio,410,8000000,Abwehr,2004,Defender,james abankwah,abankwah,j abankwah,,,pending
 452,820635,Costantino Favasuli,22,Italien,SSC Neapel,6195,8000000,Abwehr,2004,Defender,costantino favasuli,favasuli,c favasuli,,,pending
 453,1160814,Rayan Fofana,20,Elfenbeinküste|Frankreich,Le Havre AC,738,8000000,Sturm,2006,Attacker,rayan fofana,fofana,r fofana,,,pending
