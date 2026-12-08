@@ -1,0 +1,1723 @@
+tm_player_id,api_player_id,season,league_id,league_name,league_country,team_id,team_name,appearances,minutes,rating,goals,goals_imputed,assists,assists_imputed,shots_total,passes_total,suspected_mismatch
+571149,425819,2024,88,Eredivisie,Netherlands,209,Feyenoord,9,253,6.73,0,False,2,False,1,147,False
+571149,425819,2024,88,Eredivisie,Netherlands,426,Sparta Rotterdam,17,252,6.73,0,True,2,False,1,147,False
+571149,425819,2024,90,KNVB Beker,Netherlands,209,Feyenoord,1,89,7.2,0,True,0,False,1,50,False
+571149,425819,2024,2,UEFA Champions League,World,209,Feyenoord,6,53,6.5,0,True,0,False,1,26,False
+571149,425819,2024,667,Friendlies Clubs,World,209,Feyenoord,0,0,,0,False,,False,,,False
+571604,289761,2024,135,Serie A,Italy,499,Atalanta,8,273,6.74,0,True,0,False,3,194,False
+571604,289761,2024,10,Friendlies,World,768,Italy,1,90,,0,False,0,True,,,False
+571604,289761,2024,547,Super Cup,Italy,499,Atalanta,1,62,6.7,0,True,0,False,1,25,False
+571604,289761,2024,2,UEFA Champions League,World,499,Atalanta,2,34,6.7,0,True,0,False,,13,False
+571604,289761,2024,137,Coppa Italia,Italy,499,Atalanta,0,0,,0,False,,False,,,False
+571604,289761,2024,531,UEFA Super Cup,World,499,Atalanta,0,0,,0,False,,False,,,False
+571604,289761,2024,32,World Cup - Qualification Europe,World,768,Italy,0,,,0,False,0,False,,,False
+597432,288206,2024,78,Bundesliga,Germany,182,Union Berlin,33,1750,6.92,2,False,2,False,11,797,False
+597432,288206,2024,81,DFB Pokal,Germany,182,Union Berlin,2,90,7.2,0,True,0,False,,47,False
+597432,288206,2024,10,Friendlies,World,775,Austria,2,63,6.9,0,False,0,True,,42,False
+597432,288206,2024,32,World Cup - Qualification Europe,World,775,Austria,1,45,6.9,0,False,0,False,1,31,False
+597432,288206,2024,5,UEFA Nations League,World,775,Austria,1,33,6.5,0,False,0,False,,28,False
+597432,288206,2024,4,Euro Championship,World,775,Austria,1,26,6.7,0,False,0,False,,9,False
+620295,329578,2024,78,Bundesliga,Germany,162,Werder Bremen,0,0,,0,False,,False,,,False
+620295,329578,2024,81,DFB Pokal,Germany,162,Werder Bremen,0,0,,0,False,,False,,,False
+620295,329578,2024,89,Eerste Divisie,Netherlands,416,FC Volendam,,,,,False,,False,,,False
+628451,282125,2024,39,Premier League,England,49,Chelsea,16,803,6.61,0,False,1,False,,422,False
+628451,282125,2024,45,FA Cup,England,49,Chelsea,1,46,7.2,0,False,0,False,,30,False
+628451,282125,2024,848,UEFA Europa Conference League,World,49,Chelsea,1,6,6.2,0,False,0,False,,6,False
+628451,282125,2024,48,League Cup,England,49,Chelsea,0,0,,0,False,,False,,,False
+628451,282125,2024,5,UEFA Nations League,World,1,Belgium,0,0,,0,False,,False,,,False
+645686,284457,2024,39,Premier League,England,66,Aston Villa,8,476,6.55,0,False,0,False,1,253,False
+645686,284457,2024,45,FA Cup,England,66,Aston Villa,2,153,6.7,0,False,0,False,,114,False
+645686,284457,2024,2,UEFA Champions League,World,66,Aston Villa,4,140,6.63,0,False,0,False,,58,False
+645686,284457,2024,48,League Cup,England,66,Aston Villa,2,101,6.45,0,False,0,False,,105,False
+645686,284457,2024,702,Premier League 2 Division One,England,7190,Aston Villa U21,1,90,,0,False,0,True,,,False
+645686,284457,2024,46,EFL Trophy,England,7190,Aston Villa U21,1,77,6.3,0,False,0,False,,63,False
+646707,338839,2024,88,Eredivisie,Netherlands,201,AZ Alkmaar,29,2191,7.05,1,False,4,False,8,1582,False
+646707,338839,2024,3,UEFA Europa League,World,201,AZ Alkmaar,10,719,6.76,0,True,0,False,,428,False
+646707,338839,2024,90,KNVB Beker,Netherlands,201,AZ Alkmaar,2,180,7.3,1,False,0,False,2,120,False
+646707,338839,2024,89,Eerste Divisie,Netherlands,418,Jong AZ,0,0,,0,False,,False,,,False
+646707,338839,2024,667,Friendlies Clubs,World,201,AZ Alkmaar,0,0,,0,False,,False,,,False
+646740,296667,2024,140,La Liga,Spain,529,Barcelona,28,1014,6.91,1,False,1,False,4,724,False
+646740,296667,2024,2,UEFA Champions League,World,529,Barcelona,11,303,6.7,0,True,0,False,2,164,False
+646740,296667,2024,143,Copa del Rey,Spain,529,Barcelona,3,152,7.13,1,False,0,False,1,84,False
+646740,296667,2024,556,Super Cup,Spain,529,Barcelona,2,132,7.8,1,False,1,False,1,49,False
+646740,296667,2024,5,UEFA Nations League,World,9,Spain,0,5,,0,False,0,False,,,False
+646740,296667,2024,10,Friendlies,World,9,Spain,0,0,,0,False,,False,,,False
+646750,333682,2024,140,La Liga,Spain,532,Valencia,37,3320,6.85,1,False,0,False,4,1998,False
+646750,333682,2024,143,Copa del Rey,Spain,532,Valencia,4,296,6.4,0,False,0,False,,85,False
+646750,333682,2024,480,Olympics Men,World,10182,Spain U23,4,270,6.97,0,True,1,False,3,285,False
+648032,320335,2024,40,Championship,England,38,Watford,19,1389,6.85,0,True,0,False,4,893,False
+648032,320335,2024,137,Coppa Italia,Italy,494,Udinese,2,129,6.6,0,False,0,False,1,88,False
+648032,320335,2024,135,Serie A,Italy,494,Udinese,18,89,6.52,0,True,0,False,1,46,False
+648032,320335,2024,705,Campionato Primavera - 1,Italy,24743,Udinese U20,1,40,,0,False,0,True,,,False
+648032,320335,2024,893,UEFA U19 Championship - Qualification,World,10377,Republic of Ireland U19,0,0,,0,False,,False,,,False
+648032,320335,2024,5,UEFA Nations League,World,776,Rep. Of Ireland,0,,,0,False,0,False,,,False
+648032,320335,2024,32,World Cup - Qualification Europe,World,776,Rep. Of Ireland,0,,,0,False,0,False,,,False
+648046,129643,2024,5,UEFA Nations League,World,776,Rep. Of Ireland,8,394,6.65,2,False,0,False,9,60,False
+648046,129643,2024,32,World Cup - Qualification Europe,World,776,Rep. Of Ireland,4,339,6.75,3,False,0,False,7,47,False
+648046,129643,2024,39,Premier League,England,51,Brighton,15,261,6.58,1,False,0,False,5,57,False
+648046,129643,2024,10,Friendlies,World,776,Rep. Of Ireland,2,160,5.9,0,False,0,True,3,9,False
+648046,129643,2024,48,League Cup,England,51,Brighton,3,153,6.6,0,True,0,False,5,29,False
+648046,129643,2024,39,Premier League,England,48,West Ham,8,150,6.58,0,False,0,False,5,57,False
+648046,129643,2024,45,FA Cup,England,51,Brighton,0,0,,0,False,,False,,,False
+649317,13489,2024,307,Pro League,Saudi-Arabia,2939,Al-Nassr,13,1094,7.21,8,False,0,False,44,231,False
+649317,13489,2024,39,Premier League,England,66,Aston Villa,20,626,6.77,7,False,0,False,26,159,False
+649317,13489,2024,17,AFC Champions League Elite,World,2939,Al-Nassr,5,447,7.18,4,False,0,False,22,89,False
+649317,13489,2024,2,UEFA Champions League,World,66,Aston Villa,7,237,6.97,3,False,0,False,8,53,False
+649317,13489,2024,48,League Cup,England,66,Aston Villa,2,180,7.45,2,False,0,False,10,46,False
+649317,13489,2024,9,Copa America,World,8,Colombia,1,13,6.3,0,True,0,False,,6,False
+649317,13489,2024,45,FA Cup,England,66,Aston Villa,0,0,,0,False,,False,,,False
+649317,13489,2024,10,Friendlies,World,8,Colombia,1,,,0,False,0,False,,,False
+651005,311083,2024,203,Süper Lig,Turkey,549,Beşiktaş,12,674,6.96,1,False,2,False,2,440,False
+651005,311083,2024,135,Serie A,Italy,502,Fiorentina,9,407,6.65,0,True,0,False,4,216,False
+651005,311083,2024,3,UEFA Europa League,World,549,Beşiktaş,7,382,6.91,0,True,0,False,6,205,False
+651005,311083,2024,61,Ligue 1,France,85,Paris Saint Germain,0,0,,0,False,,False,,,False
+651005,311083,2024,137,Coppa Italia,Italy,502,Fiorentina,0,0,,0,False,,False,,,False
+651005,311083,2024,206,Türkiye Kupası,Turkey,549,Beşiktaş,1,,,0,False,0,False,,,False
+651005,311083,2024,10,Friendlies,World,8201,Italy U21,2,,,0,False,0,False,,,False
+651005,311083,2024,914,Tournoi Maurice Revello,World,8201,Italy U21,3,,,2,False,0,False,,,False
+651580,408728,2024,235,Premier League,Russia,555,CSKA Moscow,29,1596,7.28,1,False,1,False,18,898,False
+651580,408728,2024,237,Cup,Russia,555,CSKA Moscow,11,888,,3,False,0,True,,,False
+651580,408728,2024,663,Super Cup,Russia,555,CSKA Moscow,8,706,7.42,2,False,3,False,7,431,False
+654234,279993,2024,207,Super League,Switzerland,551,FC Basel 1893,36,2339,7.01,4,False,4,False,36,826,False
+654234,279993,2024,209,Schweizer Cup,Switzerland,551,FC Basel 1893,5,300,,1,False,0,True,,,False
+654234,279993,2024,667,Friendlies Clubs,World,551,FC Basel 1893,0,0,,0,False,,False,,,False
+654982,340573,2024,39,Premier League,England,46,Leicester,32,2194,6.89,2,False,3,False,19,956,False
+654982,340573,2024,480,Olympics Men,World,10179,Morocco U23,5,438,,1,False,0,True,,,False
+654982,340573,2024,45,FA Cup,England,46,Leicester,2,150,7.4,0,False,2,False,1,74,False
+654982,340573,2024,48,League Cup,England,46,Leicester,2,83,7.0,1,False,0,False,2,45,False
+654982,340573,2024,144,Jupiler Pro League,Belgium,742,Genk,1,69,7.3,0,False,1,False,,41,False
+654982,340573,2024,10,Friendlies,World,31,Morocco,1,3,,0,False,0,True,,,False
+654982,340573,2024,667,Friendlies Clubs,World,742,Genk,0,0,,0,False,,False,,,False
+654991,346866,2024,135,Serie A,Italy,496,Juventus,23,699,6.85,3,False,3,False,8,247,False
+654991,346866,2024,2,UEFA Champions League,World,496,Juventus,7,224,6.84,1,False,0,False,4,72,False
+654991,346866,2024,137,Coppa Italia,Italy,496,Juventus,1,90,7.0,0,False,0,False,1,34,False
+654991,346866,2024,893,UEFA U19 Championship - Qualification,World,10327,Belgium U19,0,0,,0,False,,False,,,False
+654991,346866,2024,5,UEFA Nations League,World,1,Belgium,0,,,0,False,0,False,,,False
+655006,335056,2024,61,Ligue 1,France,95,Strasbourg,32,2574,7.06,2,False,7,False,19,1113,False
+655006,335056,2024,32,World Cup - Qualification Europe,World,1,Belgium,2,26,6.6,0,False,0,False,,24,False
+655006,335056,2024,702,Premier League 2 Division One,England,7192,Chelsea U21,0,0,,0,False,,False,,,False
+655006,335056,2024,39,Premier League,England,49,Chelsea,0,0,,0,False,,False,,,False
+655006,335056,2024,48,League Cup,England,49,Chelsea,0,0,,0,False,,False,,,False
+655006,335056,2024,45,FA Cup,England,49,Chelsea,0,0,,0,False,,False,,,False
+655006,335056,2024,848,UEFA Europa Conference League,World,49,Chelsea,0,0,,0,False,,False,,,False
+655006,335056,2024,66,Coupe de France,France,95,Strasbourg,2,,,0,False,0,False,,,False
+655006,335056,2024,10,Friendlies,World,8216,Portugal U21,1,,,0,False,0,False,,,False
+655012,322560,2024,61,Ligue 1,France,1063,Saint Etienne,28,1875,7.12,12,False,4,False,31,469,False
+655012,322560,2024,144,Jupiler Pro League,Belgium,261,KVC Westerlo,5,406,7.78,2,False,3,False,11,105,False
+655012,322560,2024,66,Coupe de France,France,1063,Saint Etienne,5,406,7.78,2,False,3,False,11,105,False
+655012,322560,2024,893,UEFA U19 Championship - Qualification,World,10327,Belgium U19,0,0,,0,False,,False,,,False
+655021,340574,2024,147,Cup,Belgium,1393,Union St. Gilloise,21,1521,6.96,0,True,2,False,11,777,False
+655021,340574,2024,144,Jupiler Pro League,Belgium,1393,Union St. Gilloise,29,985,6.88,0,True,0,False,6,380,False
+655021,340574,2024,3,UEFA Europa League,World,1393,Union St. Gilloise,9,167,6.8,0,True,0,False,,102,False
+655021,340574,2024,2,UEFA Champions League,World,1393,Union St. Gilloise,0,0,,0,False,,False,,,False
+655217,322984,2024,218,Bundesliga,Austria,571,Red Bull Salzburg,30,2610,7.22,0,True,0,False,11,2195,False
+655217,322984,2024,2,UEFA Champions League,World,571,Red Bull Salzburg,11,977,6.75,0,False,0,False,3,599,False
+655217,322984,2024,220,Cup,Austria,571,Red Bull Salzburg,2,210,,0,False,0,True,,,False
+655217,322984,2024,5,UEFA Nations League,World,775,Austria,0,,,0,False,0,False,,,False
+659520,283216,2024,61,Ligue 1,France,81,Marseille,21,393,6.86,1,False,0,False,6,245,False
+659520,283216,2024,469,National 3 - Group J,France,9260,Olympique Marseille II,1,71,,0,False,0,True,,,False
+659520,283216,2024,66,Coupe de France,France,81,Marseille,1,16,6.7,0,True,0,False,,13,False
+660438,61774,2024,140,La Liga,Spain,548,Real Sociedad,25,949,6.56,3,False,0,False,17,185,False
+660438,61774,2024,5,UEFA Nations League,World,18,Iceland,8,572,7.08,5,False,0,False,18,127,False
+660438,61774,2024,119,Superliga,Denmark,400,FC Copenhagen,6,478,6.68,5,False,0,False,12,76,False
+660438,61774,2024,848,UEFA Europa Conference League,World,400,FC Copenhagen,6,435,7.2,2,False,2,False,9,79,False
+660438,61774,2024,3,UEFA Europa League,World,548,Real Sociedad,11,407,6.96,4,False,0,False,13,98,False
+660438,61774,2024,143,Copa del Rey,Spain,548,Real Sociedad,4,103,6.5,0,True,0,False,,24,False
+660438,61774,2024,10,Friendlies,World,18,Iceland,0,0,,0,False,,False,,,False
+660860,342063,2024,135,Serie A,Italy,504,Hellas Verona,35,2926,6.91,2,False,0,False,10,1129,False
+660860,342063,2024,32,World Cup - Qualification Europe,World,768,Italy,2,104,7.15,0,False,0,False,,92,False
+660860,342063,2024,137,Coppa Italia,Italy,504,Hellas Verona,1,90,7.2,0,False,0,False,,73,False
+660867,70747,2024,39,Premier League,England,57,Ipswich,13,878,6.83,2,False,0,False,17,130,False
+660867,70747,2024,39,Premier League,England,51,Brighton,12,286,6.83,0,False,0,False,17,130,False
+660867,70747,2024,9,Copa America,World,2380,Paraguay,3,253,7.53,1,False,0,False,11,96,False
+660867,70747,2024,48,League Cup,England,51,Brighton,3,230,7.03,0,False,1,False,8,62,False
+660867,70747,2024,10,Friendlies,World,2380,Paraguay,3,180,7.2,0,False,0,False,3,51,False
+660867,70747,2024,45,FA Cup,England,51,Brighton,1,63,7.7,1,False,0,False,4,12,False
+660867,70747,2024,1039,Premier League International Cup,World,7191,Brighton U21,1,46,,0,False,0,True,,,False
+660867,70747,2024,702,Premier League 2 Division One,England,7191,Brighton U21,0,0,,0,False,,False,,,False
+660867,70747,2024,871,Premier League Cup,England,7191,Brighton U21,0,0,,0,False,,False,,,False
+660867,70747,2024,480,Olympics Men,World,22925,Paraguay U23,,,,,False,,False,,,False
+667457,390586,2024,207,Super League,Switzerland,551,FC Basel 1893,32,2746,7.09,1,False,0,False,6,1845,False
+667457,390586,2024,32,World Cup - Qualification Europe,World,1111,Kosovo,5,443,6.76,0,False,0,False,2,191,False
+667457,390586,2024,209,Schweizer Cup,Switzerland,551,FC Basel 1893,4,417,,0,False,0,True,,,False
+667457,390586,2024,667,Friendlies Clubs,World,551,FC Basel 1893,0,0,,0,False,,False,,,False
+669380,162409,2024,78,Bundesliga,Germany,161,VfL Wolfsburg,31,2476,6.89,0,True,2,False,20,1518,False
+669380,162409,2024,5,UEFA Nations League,World,1117,Greece,7,637,7.24,0,False,2,False,2,431,False
+669380,162409,2024,32,World Cup - Qualification Europe,World,1117,Greece,5,450,6.74,0,False,0,False,3,353,False
+669380,162409,2024,81,DFB Pokal,Germany,161,VfL Wolfsburg,3,300,7.5,0,True,0,False,3,175,False
+669380,162409,2024,2,UEFA Champions League,World,619,PAOK,3,300,7.5,0,True,0,False,3,175,False
+669380,162409,2024,3,UEFA Europa League,World,619,PAOK,1,90,,0,False,0,True,,,False
+669380,162409,2024,10,Friendlies,World,1117,Greece,1,90,,0,False,0,True,,,False
+669380,162409,2024,197,Super League 1,Greece,619,PAOK,0,0,,0,False,,False,,,False
+670681,335051,2024,61,Ligue 1,France,85,Paris Saint Germain,29,1857,7.45,3,False,8,False,20,1568,False
+670681,335051,2024,2,UEFA Champions League,World,85,Paris Saint Germain,17,1435,7.38,1,False,1,False,19,1019,False
+670681,335051,2024,32,World Cup - Qualification Europe,World,27,Portugal,4,337,7.98,3,False,0,False,9,273,False
+670681,335051,2024,66,Coupe de France,France,85,Paris Saint Germain,4,317,7.6,1,False,0,False,3,347,False
+670681,335051,2024,5,UEFA Nations League,World,27,Portugal,5,288,6.78,0,True,0,False,1,216,False
+670681,335051,2024,4,Euro Championship,World,27,Portugal,2,83,6.8,0,True,0,False,,73,False
+670681,335051,2024,2,UEFA Champions League,World,211,Benfica,0,0,7.38,0,False,1,False,19,1019,False
+670681,335051,2024,94,Primeira Liga,Portugal,211,Benfica,0,0,,0,False,,False,,,False
+670681,335051,2024,526,Trophée des Champions,France,85,Paris Saint Germain,1,,,0,False,0,False,,,False
+670681,335051,2024,10,Friendlies,World,27,Portugal,4,,,0,False,0,False,,,False
+670688,330412,2024,871,Premier League Cup,England,7193,Everton U21,1,71,,0,False,0,True,,,False
+670688,330412,2024,39,Premier League,England,45,Everton,4,49,6.47,0,True,0,False,1,10,False
+670688,330412,2024,48,League Cup,England,45,Everton,0,0,,0,False,,False,,,False
+670688,330412,2024,45,FA Cup,England,45,Everton,0,0,,0,False,,False,,,False
+670688,330412,2024,702,Premier League 2 Division One,England,7193,Everton U21,1,,,0,False,0,False,,,False
+670717,308678,2024,140,La Liga,Spain,534,Las Palmas,27,1952,6.87,1,False,0,False,16,947,False
+670717,308678,2024,893,UEFA U19 Championship - Qualification,World,10343,Portugal U19,3,258,,0,False,0,True,,,False
+670717,308678,2024,94,Primeira Liga,Portugal,228,Sporting CP,2,20,6.45,0,True,0,False,,14,False
+670717,308678,2024,143,Copa del Rey,Spain,534,Las Palmas,0,0,,0,False,,False,,,False
+670717,308678,2024,10,Friendlies,World,8216,Portugal U21,2,,,0,False,0,False,,,False
+670717,308678,2024,,Euro U19 - Qualification,,10343,Portugal U19,3,,,0,False,0,False,,,False
+670858,284492,2024,39,Premier League,England,34,Newcastle,27,2192,7.27,0,False,4,False,7,1313,False
+670858,284492,2024,48,League Cup,England,34,Newcastle,6,447,7.18,0,False,0,False,5,214,False
+670858,284492,2024,5,UEFA Nations League,World,10,England,2,135,7.1,0,False,0,False,,107,False
+670858,284492,2024,45,FA Cup,England,34,Newcastle,1,21,7.3,0,False,0,False,,29,False
+670858,284492,2024,667,Friendlies Clubs,World,34,Newcastle,0,0,,0,False,,False,,,False
+670858,284492,2024,39,Premier League,England,49,Chelsea,,,,,False,,False,,,False
+670882,286894,2024,78,Bundesliga,Germany,165,Borussia Dortmund,34,1797,7.03,8,False,3,False,34,503,False
+670882,286894,2024,2,UEFA Champions League,World,165,Borussia Dortmund,14,850,7.04,4,False,0,False,16,237,False
+670882,286894,2024,81,DFB Pokal,Germany,165,Borussia Dortmund,2,158,6.6,0,True,0,False,,52,False
+670882,286894,2024,667,Friendlies Clubs,World,165,Borussia Dortmund,0,0,,0,False,,False,,,False
+671669,454973,2024,991,Campeonato de Portugal Prio - Promotion Round,Portugal,232,Guimaraes B,2,,,1,False,0,False,,,False
+680218,314509,2024,144,Jupiler Pro League,Belgium,733,Standard Liege,34,2295,7.27,0,True,1,False,,658,False
+680218,314509,2024,147,Cup,Belgium,733,Standard Liege,21,1890,7.57,0,True,0,True,,662,False
+680218,314509,2024,667,Friendlies Clubs,World,733,Standard Liege,0,0,,0,False,,False,,,False
+680218,314509,2024,893,UEFA U19 Championship - Qualification,World,10327,Belgium U19,0,0,,0,False,,False,,,False
+683620,319517,2024,88,Eredivisie,Netherlands,209,Feyenoord,29,1994,6.93,3,False,5,False,25,676,False
+683620,319517,2024,2,UEFA Champions League,World,209,Feyenoord,9,765,7.14,3,False,1,False,10,181,False
+683620,319517,2024,893,UEFA U19 Championship - Qualification,World,10340,Netherlands U19,3,211,,0,False,0,True,,,False
+683620,319517,2024,90,KNVB Beker,Netherlands,209,Feyenoord,1,65,7.0,0,True,1,False,,21,False
+683620,319517,2024,667,Friendlies Clubs,World,209,Feyenoord,0,0,,0,False,,False,,,False
+684315,269531,2024,78,Bundesliga,Germany,169,Eintracht Frankfurt,31,1489,6.83,1,False,1,False,5,810,False
+684315,269531,2024,3,UEFA Europa League,World,169,Eintracht Frankfurt,11,359,6.72,0,True,0,False,,175,False
+684315,269531,2024,81,DFB Pokal,Germany,169,Eintracht Frankfurt,3,120,6.75,0,True,0,False,,58,False
+684315,269531,2024,32,World Cup - Qualification Europe,World,25,Germany,1,45,6.2,0,False,0,False,,10,False
+692737,327831,2024,78,Bundesliga,Germany,182,Union Berlin,15,925,6.66,1,False,0,False,10,454,False
+692737,327831,2024,81,DFB Pokal,Germany,182,Union Berlin,2,44,7.3,0,False,0,False,1,46,False
+700106,328225,2024,39,Premier League,England,51,Brighton,28,698,6.84,1,False,4,False,10,212,False
+700106,328225,2024,45,FA Cup,England,51,Brighton,4,123,7.5,0,True,1,False,2,61,False
+700106,328225,2024,48,League Cup,England,51,Brighton,1,75,7.2,0,True,0,False,1,20,False
+700106,328225,2024,78,Bundesliga,Germany,164,FSV Mainz 05,0,0,,0,False,,False,,,False
+700106,328225,2024,81,DFB Pokal,Germany,164,FSV Mainz 05,0,0,,0,False,,False,,,False
+700106,328225,2024,10,Friendlies,World,25,Germany,0,0,,0,False,,False,,,False
+701057,280656,2024,986,Non League Div One - Play-offs,England,8811,Hanworth Villa,,,,,False,,False,,,True
+707242,334879,2024,61,Ligue 1,France,84,Nice,26,1095,6.92,3,False,3,False,25,390,False
+707242,334879,2024,3,UEFA Europa League,World,84,Nice,8,537,7.04,2,False,0,False,11,223,False
+707242,334879,2024,66,Coupe de France,France,84,Nice,3,181,6.2,0,False,0,False,,22,False
+707242,334879,2024,10,Friendlies,World,1532,Algeria,0,0,,0,False,,False,,,False
+707242,334879,2024,62,Ligue 2,France,97,Lorient,,,,,False,,False,,,False
+707450,346865,2024,136,Serie B,Italy,514,Salernitana,36,3030,7.23,3,False,1,False,14,1426,False
+707450,346865,2024,137,Coppa Italia,Italy,514,Salernitana,2,105,7.55,0,False,0,False,,68,False
+707450,346865,2024,135,Serie A,Italy,502,Fiorentina,0,0,,0,False,,False,,,False
+707450,346865,2024,848,UEFA Europa Conference League,World,502,Fiorentina,0,0,,0,False,,False,,,False
+708454,271276,2024,144,Jupiler Pro League,Belgium,569,Club Brugge KV,28,1060,7.08,9,False,3,False,36,248,False
+708454,271276,2024,147,Cup,Belgium,569,Club Brugge KV,4,185,,2,False,0,True,,,False
+708454,271276,2024,145,Challenger Pro League,Belgium,14130,Club Brugge II,2,126,7.25,1,False,1,False,4,37,False
+708454,271276,2024,2,UEFA Champions League,World,569,Club Brugge KV,5,51,6.4,0,False,0,False,1,8,False
+708454,271276,2024,32,World Cup - Qualification Europe,World,1,Belgium,1,8,6.3,0,False,0,False,,1,False
+708454,271276,2024,893,UEFA U19 Championship - Qualification,World,10327,Belgium U19,0,0,,0,False,,False,,,False
+708454,271276,2024,667,Friendlies Clubs,World,569,Club Brugge KV,0,0,,0,False,,False,,,False
+708454,271276,2024,144,Jupiler Pro League,Belgium,261,KVC Westerlo,,,,,False,,False,,,False
+709957,336560,2024,135,Serie A,Italy,895,Como,15,1033,6.89,0,False,0,False,4,544,False
+709957,336560,2024,179,Premiership,Scotland,247,Celtic,11,650,7.17,0,False,3,False,9,644,False
+709957,336560,2024,2,UEFA Champions League,World,247,Celtic,7,209,6.88,0,True,1,False,1,130,False
+709957,336560,2024,185,League Cup,Scotland,247,Celtic,3,154,,0,False,0,True,,,False
+709957,336560,2024,140,La Liga,Spain,529,Barcelona,0,0,,0,False,,False,,,False
+709957,336560,2024,137,Coppa Italia,Italy,895,Como,0,0,,0,False,,False,,,False
+709957,336560,2024,181,FA Cup,Scotland,247,Celtic,0,0,,0,False,,False,,,False
+709957,336560,2024,893,UEFA U19 Championship - Qualification,World,10349,Spain U19,0,0,,0,False,,False,,,False
+709957,336560,2024,141,Segunda División,Spain,539,Levante,,,,,False,,False,,,False
+711999,270508,2024,39,Premier League,England,41,Southampton,26,1663,6.69,1,False,1,False,6,698,False
+711999,270508,2024,48,League Cup,England,41,Southampton,3,216,7.13,0,False,0,False,3,156,False
+711999,270508,2024,45,FA Cup,England,41,Southampton,2,150,7.0,0,False,1,False,,74,False
+711999,270508,2024,914,Tournoi Maurice Revello,World,10287,France U20,1,62,,0,False,0,True,,,False
+711999,270508,2024,39,Premier League,England,49,Chelsea,0,0,6.69,0,False,1,False,6,698,False
+711999,270508,2024,48,League Cup,England,49,Chelsea,0,0,7.13,0,False,0,False,3,156,False
+711999,270508,2024,45,FA Cup,England,49,Chelsea,0,0,7.0,0,False,1,False,,74,False
+711999,270508,2024,848,UEFA Europa Conference League,World,49,Chelsea,0,0,,0,False,,False,,,False
+712117,334729,2024,218,Bundesliga,Austria,571,Red Bull Salzburg,18,651,6.76,1,False,0,False,5,336,False
+712117,334729,2024,2,UEFA Champions League,World,571,Red Bull Salzburg,8,327,6.48,0,True,0,False,2,143,False
+712117,334729,2024,220,Cup,Austria,571,Red Bull Salzburg,2,180,,0,False,0,True,,,False
+712117,334729,2024,39,Premier League,England,40,Liverpool,0,0,,0,False,,False,,,False
+712117,334729,2024,702,Premier League 2 Division One,England,7196,Liverpool U21,0,0,,0,False,,False,,,False
+712117,334729,2024,45,FA Cup,England,40,Liverpool,0,0,,0,False,,False,,,False
+717329,287923,2024,79,2. Bundesliga,Germany,166,Hannover 96,34,2149,6.92,7,False,1,False,49,342,False
+717329,287923,2024,81,DFB Pokal,Germany,166,Hannover 96,1,90,6.9,0,True,0,False,5,10,False
+717329,287923,2024,667,Friendlies Clubs,World,166,Hannover 96,0,0,,0,False,,False,,,False
+717411,263538,2024,39,Premier League,England,55,Brentford,31,1441,6.79,0,False,0,False,5,739,False
+717411,263538,2024,32,World Cup - Qualification Europe,World,772,Ukraine,6,435,6.83,0,False,0,False,1,277,False
+717411,263538,2024,48,League Cup,England,55,Brentford,3,270,6.93,0,False,0,False,,166,False
+717411,263538,2024,914,Tournoi Maurice Revello,World,23313,Ukraine U23,4,125,,1,False,0,True,,,False
+717411,263538,2024,5,UEFA Nations League,World,772,Ukraine,2,118,6.85,0,False,0,False,1,48,False
+717411,263538,2024,45,FA Cup,England,55,Brentford,1,63,6.7,0,False,0,False,,21,False
+718303,312840,2024,88,Eredivisie,Netherlands,201,AZ Alkmaar,25,1679,6.76,2,False,3,False,28,412,False
+718303,312840,2024,3,UEFA Europa League,World,201,AZ Alkmaar,10,698,6.86,0,False,1,False,15,166,False
+718303,312840,2024,90,KNVB Beker,Netherlands,201,AZ Alkmaar,5,342,6.8,1,False,0,False,3,29,False
+718303,312840,2024,89,Eerste Divisie,Netherlands,418,Jong AZ,2,129,6.75,0,False,0,False,2,49,False
+718303,312840,2024,667,Friendlies Clubs,World,201,AZ Alkmaar,0,0,,0,False,,False,,,False
+719673,343576,2024,40,Championship,England,70,Middlesbrough,24,1788,7.05,3,False,7,False,22,626,False
+719673,343576,2024,32,World Cup - Qualification Europe,World,1108,Scotland,6,344,6.98,1,False,1,False,4,91,False
+719673,343576,2024,5,UEFA Nations League,World,1108,Scotland,6,319,6.9,0,False,1,False,2,94,False
+719673,343576,2024,39,Premier League,England,40,Liverpool,0,0,,0,False,,False,,,False
+719673,343576,2024,45,FA Cup,England,70,Middlesbrough,0,0,,0,False,,False,,,False
+719673,343576,2024,45,FA Cup,England,40,Liverpool,0,0,,0,False,,False,,,False
+719673,343576,2024,10,Friendlies,World,1108,Scotland,0,0,,0,False,,False,,,False
+720286,401073,2024,235,Premier League,Russia,597,Lokomotiv,27,2361,7.62,13,False,7,False,36,1072,False
+720286,401073,2024,237,Cup,Russia,597,Lokomotiv,8,555,,1,False,0,True,,,False
+720286,401073,2024,10,Friendlies,World,4,Russia,2,103,7.6,1,False,0,False,2,72,False
+720948,328035,2024,80,3. Liga,Germany,183,Dynamo Dresden,18,709,6.52,1,False,1,False,5,134,False
+720948,328035,2024,79,2. Bundesliga,Germany,185,SC Paderborn 07,6,187,6.55,0,False,0,False,,47,False
+720948,328035,2024,1003,Regionalliga - Relegation Round,Germany,12827,Paderborn II,2,178,,2,False,0,True,,,False
+720948,328035,2024,81,DFB Pokal,Germany,185,SC Paderborn 07,2,77,6.45,0,False,0,False,,20,False
+724129,340077,2024,893,UEFA U19 Championship - Qualification,World,10327,Belgium U19,6,450,,3,False,0,True,,,False
+724129,340077,2024,848,UEFA Europa Conference League,World,631,Gent,4,222,,1,False,0,True,,,False
+724129,340077,2024,469,National 3 - Group J,France,9234,Lille II,1,81,,0,False,0,True,,,False
+724129,340077,2024,147,Cup,Belgium,631,Gent,0,0,,0,False,,False,,,False
+724129,340077,2024,61,Ligue 1,France,79,Lille,,,,,False,,False,,,False
+724129,340077,2024,144,Jupiler Pro League,Belgium,631,Gent,,,,,False,,False,,,False
+724129,340077,2024,66,Coupe de France,France,79,Lille,,,,,False,,False,,,False
+724129,340077,2024,2,UEFA Champions League,World,79,Lille,,,,,False,,False,,,False
+727089,365331,2024,144,Jupiler Pro League,Belgium,1393,Union St. Gilloise,39,3306,7.01,1,False,3,False,13,1276,False
+727089,365331,2024,3,UEFA Europa League,World,1393,Union St. Gilloise,10,885,7.11,0,True,0,False,5,415,False
+727089,365331,2024,2,UEFA Champions League,World,1393,Union St. Gilloise,10,885,7.11,0,True,0,False,5,415,False
+727089,365331,2024,147,Cup,Belgium,1393,Union St. Gilloise,3,270,,1,False,0,True,,,False
+727089,365331,2024,893,UEFA U19 Championship - Qualification,World,10327,Belgium U19,0,0,,0,False,,False,,,False
+728733,284570,2024,135,Serie A,Italy,495,Genoa,26,721,6.51,0,True,0,False,2,219,False
+728733,284570,2024,702,Premier League 2 Division One,England,7189,Arsenal U21,0,0,,0,False,,False,,,False
+728733,284570,2024,137,Coppa Italia,Italy,495,Genoa,0,0,,0,False,,False,,,False
+728733,284570,2024,40,Championship,England,58,Millwall,,,,,False,,False,,,False
+742521,306727,2024,140,La Liga,Spain,547,Girona,32,524,6.44,1,False,0,False,2,291,False
+742521,306727,2024,143,Copa del Rey,Spain,547,Girona,29,412,6.52,0,True,0,True,7,224,False
+742521,306727,2024,2,UEFA Champions League,World,547,Girona,6,95,6.64,0,True,0,False,,40,False
+742770,198352,2024,119,Superliga,Denmark,401,Randers FC,27,1378,6.83,6,False,3,False,30,229,False
+742770,198352,2024,532,AFC U23 Asian Cup,World,10927,Australia U23,3,164,,0,False,0,True,,,False
+742770,198352,2024,121,DBU Pokalen,Denmark,401,Randers FC,4,31,6.4,0,True,0,True,,6,False
+742770,198352,2024,61,Ligue 1,France,93,Reims,0,0,,0,False,,False,,,False
+742770,198352,2024,10,Friendlies,World,20,Australia,0,0,,0,False,,False,,,False
+742770,198352,2024,62,Ligue 2,France,114,Paris FC,,,,,False,,False,,,False
+743122,301322,2024,144,Jupiler Pro League,Belgium,569,Club Brugge KV,24,1176,6.96,1,False,1,False,6,665,False
+743122,301322,2024,2,UEFA Champions League,World,569,Club Brugge KV,12,239,5.94,1,False,0,False,2,112,False
+743122,301322,2024,893,UEFA U19 Championship - Qualification,World,10327,Belgium U19,2,147,,0,False,0,True,,,False
+743122,301322,2024,145,Challenger Pro League,Belgium,14130,Club Brugge II,1,69,7.3,0,False,0,False,,36,False
+743122,301322,2024,667,Friendlies Clubs,World,569,Club Brugge KV,0,0,,0,False,,False,,,False
+743122,301322,2024,147,Cup,Belgium,569,Club Brugge KV,,,,,False,,False,,,False
+743387,340152,2024,140,La Liga,Spain,536,Sevilla,36,290,6.62,1,False,1,False,3,72,False
+743387,340152,2024,893,UEFA U19 Championship - Qualification,World,10327,Belgium U19,3,127,,0,False,0,True,,,False
+743387,340152,2024,1006,Primera División RFEF - Play Offs,Spain,730,Sevilla Atletico,1,71,,1,False,0,True,,,False
+743387,340152,2024,143,Copa del Rey,Spain,536,Sevilla,1,68,7.7,0,True,1,False,3,16,False
+743413,307123,2024,39,Premier League,England,50,Manchester City,9,527,6.96,2,False,0,False,6,306,False
+743413,307123,2024,45,FA Cup,England,50,Manchester City,6,476,7.64,3,False,2,False,3,205,False
+743413,307123,2024,702,Premier League 2 Division One,England,7197,Manchester City U21,6,469,,2,False,0,True,,,False
+743413,307123,2024,46,EFL Trophy,England,7197,Manchester City U21,2,180,6.6,0,False,0,False,4,84,False
+743413,307123,2024,14,UEFA Youth League,World,7914,Manchester City U19,2,180,,0,False,0,True,,,False
+743413,307123,2024,32,World Cup - Qualification Europe,World,10,England,2,180,7.5,0,False,0,False,1,127,False
+743413,307123,2024,48,League Cup,England,50,Manchester City,2,163,7.0,0,False,0,False,3,88,False
+743413,307123,2024,2,UEFA Champions League,World,50,Manchester City,1,9,6.2,0,False,0,False,,2,False
+743413,307123,2024,987,U18 Premier League - Championship,England,15381,Manchester City U18,,,,,False,,False,,,False
+743496,323625,2024,61,Ligue 1,France,108,Auxerre,23,1466,6.95,0,True,0,False,10,697,False
+743496,323625,2024,66,Coupe de France,France,108,Auxerre,13,1,,0,True,0,True,,1,False
+743496,323625,2024,469,National 3 - Group J,France,9935,Auxerre II,0,0,,0,False,,False,,,False
+743498,336564,2024,39,Premier League,England,47,Tottenham,16,849,6.55,1,False,0,False,8,245,False
+743498,336564,2024,3,UEFA Europa League,World,47,Tottenham,8,140,7.33,2,False,0,False,5,61,False
+743498,336564,2024,40,Championship,England,44,Burnley,1,89,7.0,1,False,0,False,2,20,False
+743498,336564,2024,914,Tournoi Maurice Revello,World,10287,France U20,2,56,,0,False,0,True,,,False
+743498,336564,2024,48,League Cup,England,47,Tottenham,1,18,6.2,0,True,0,False,,8,False
+743498,336564,2024,48,League Cup,England,44,Burnley,0,0,6.2,0,False,0,False,,8,False
+743498,336564,2024,45,FA Cup,England,47,Tottenham,0,0,,0,False,,False,,,False
+743515,347211,2024,62,Ligue 2,France,104,RED Star FC 93,20,1710,7.14,0,True,0,False,,782,False
+743515,347211,2024,469,National 3 - Group J,France,9944,Strasbourg II,1,90,,0,False,0,True,,,False
+743515,347211,2024,61,Ligue 1,France,95,Strasbourg,0,0,,0,False,,False,,,False
+743515,347211,2024,66,Coupe de France,France,95,Strasbourg,0,0,,0,False,,False,,,False
+743599,321648,2024,203,Süper Lig,Turkey,994,Göztepe,14,461,6.84,1,False,0,False,19,102,False
+743599,321648,2024,71,Serie A,Brazil,134,Atletico Paranaense,13,382,6.63,0,True,0,False,6,79,False
+743599,321648,2024,206,Türkiye Kupası,Turkey,994,Göztepe,1,73,7.3,0,True,0,False,1,11,False
+743599,321648,2024,73,Copa Do Brasil,Brazil,134,Atletico Paranaense,0,0,,0,False,,False,,,False
+743599,321648,2024,11,CONMEBOL Sudamericana,World,134,Atletico Paranaense,0,0,,0,False,,False,,,False
+743599,321648,2024,606,Paranaense - 1,Brazil,134,Atletico Paranaense,,,,,False,,False,,,False
+743599,321648,2024,740,Brasileiro U20 A,Brazil,12984,Athletico PR U20,6,,,9,False,0,False,,,False
+744149,288102,2024,39,Premier League,England,52,Crystal Palace,21,1336,6.96,0,True,2,False,10,677,False
+744149,288102,2024,45,FA Cup,England,52,Crystal Palace,4,307,7.0,0,True,0,False,,101,False
+744149,288102,2024,528,Community Shield,England,52,Crystal Palace,4,303,7.05,0,True,0,False,,127,False
+744149,288102,2024,32,World Cup - Qualification Europe,World,10,England,2,85,6.85,0,False,0,False,,56,False
+744149,288102,2024,48,League Cup,England,52,Crystal Palace,3,47,6.8,0,True,1,False,1,29,False
+744149,288102,2024,10,Friendlies,World,10,England,1,28,6.9,0,False,0,False,,36,False
+744149,288102,2024,4,Euro Championship,World,10,England,0,,,0,False,0,False,,,False
+744728,327897,2024,1003,Regionalliga - Relegation Round,Germany,4674,Bayern München II,4,316,,2,False,0,True,,,False
+744728,327897,2024,81,DFB Pokal,Germany,157,Bayern München,2,13,6.7,0,True,0,False,,3,False
+744728,327897,2024,137,Coppa Italia,Italy,487,Lazio,1,12,6.2,0,False,0,False,,6,False
+744728,327897,2024,135,Serie A,Italy,487,Lazio,15,11,6.3,0,True,0,False,,4,False
+744728,327897,2024,2,UEFA Champions League,World,157,Bayern München,4,2,,0,True,0,False,,,False
+744728,327897,2024,78,Bundesliga,Germany,157,Bayern München,6,1,,0,True,0,False,,3,False
+744728,327897,2024,667,Friendlies Clubs,World,157,Bayern München,0,0,,0,False,,False,,,False
+744728,327897,2024,893,UEFA U19 Championship - Qualification,World,10336,Germany U19,0,0,,0,False,,False,,,False
+745173,349562,2024,301,Pro League,United-Arab-Emirates,2871,Al-Jazira,24,1969,7.14,2,False,1,False,13,640,False
+745173,349562,2024,,League Cup,,2871,Al-Jazira,7,630,,1,False,0,True,,,False
+745851,312256,2024,40,Championship,England,62,Sheffield Utd,49,3191,6.91,0,True,2,False,25,1729,False
+745851,312256,2024,48,League Cup,England,62,Sheffield Utd,2,180,8.1,0,True,1,False,7,137,False
+745851,312256,2024,45,FA Cup,England,62,Sheffield Utd,0,0,,0,False,,False,,,False
+746712,396637,2024,135,Serie A,Italy,502,Fiorentina,37,2202,6.85,1,False,0,False,4,1243,False
+746712,396637,2024,848,UEFA Europa Conference League,World,502,Fiorentina,13,766,6.78,0,True,0,False,4,474,False
+746712,396637,2024,137,Coppa Italia,Italy,502,Fiorentina,1,90,7.0,0,False,0,False,1,65,False
+746712,396637,2024,893,UEFA U19 Championship - Qualification,World,10338,Italy U19,0,0,,0,False,,False,,,False
+746712,396637,2024,5,UEFA Nations League,World,768,Italy,0,,,0,False,0,False,,,False
+746833,265733,2024,253,Major League Soccer,USA,1608,Atlanta United FC,21,1885,7.0,1,False,1,False,5,812,False
+746833,265733,2024,40,Championship,England,38,Watford,10,723,6.93,0,False,1,False,1,321,False
+746833,265733,2024,61,Ligue 1,France,95,Strasbourg,6,266,6.34,0,False,1,False,1,95,False
+746833,265733,2024,469,National 3 - Group J,France,9944,Strasbourg II,1,90,,0,False,0,True,,,False
+746833,265733,2024,257,US Open Cup,USA,1608,Atlanta United FC,2,83,,0,False,0,True,,,False
+746833,265733,2024,10,Friendlies,World,2384,USA,2,37,6.7,0,False,0,False,2,25,False
+746833,265733,2024,66,Coupe de France,France,95,Strasbourg,0,0,,0,False,,False,,,False
+746833,265733,2024,848,UEFA Europa Conference League,World,49,Chelsea,0,0,,0,False,,False,,,False
+746833,265733,2024,536,CONCACAF Nations League,World,2384,USA,0,0,,0,False,,False,,,False
+746833,265733,2024,39,Premier League,England,49,Chelsea,,,,,False,,False,,,False
+746833,265733,2024,480,Olympics Men,World,17883,United States U23,,,,,False,,False,,,False
+747720,354533,2024,89,Eerste Divisie,Netherlands,418,Jong AZ,12,971,7.6,7,False,3,False,29,288,False
+747720,354533,2024,88,Eredivisie,Netherlands,201,AZ Alkmaar,17,314,6.74,1,False,0,False,11,110,False
+747720,354533,2024,3,UEFA Europa League,World,201,AZ Alkmaar,3,187,6.77,0,False,0,False,3,58,False
+747720,354533,2024,90,KNVB Beker,Netherlands,201,AZ Alkmaar,3,150,7.5,2,False,0,False,2,31,False
+747720,354533,2024,893,UEFA U19 Championship - Qualification,World,10340,Netherlands U19,3,112,,0,False,0,True,,,False
+747720,354533,2024,14,UEFA Youth League,World,16384,AZ U19,1,61,,0,False,0,True,,,False
+747720,354533,2024,667,Friendlies Clubs,World,201,AZ Alkmaar,0,0,,0,False,,False,,,False
+748804,340153,2024,88,Eredivisie,Netherlands,194,Ajax,29,1653,7.03,4,False,2,False,35,623,False
+748804,340153,2024,3,UEFA Europa League,World,194,Ajax,11,595,6.94,3,False,2,False,10,163,False
+748804,340153,2024,893,UEFA U19 Championship - Qualification,World,10327,Belgium U19,3,162,,0,False,0,True,,,False
+748804,340153,2024,90,KNVB Beker,Netherlands,194,Ajax,1,84,6.2,0,True,0,False,,29,False
+748804,340153,2024,89,Eerste Divisie,Netherlands,425,Jong Ajax,0,0,,0,False,,False,,,False
+748804,340153,2024,667,Friendlies Clubs,World,194,Ajax,0,0,,0,False,,False,,,False
+749560,438830,2024,1000,Segunda División RFEF - Play-offs,Spain,9802,Tenerife II,7,362,,0,False,0,True,,,False
+749560,438830,2024,977,Tercera División RFEF - Promotion - Play-offs,Spain,9574,Las Palmas II,14,338,,1,False,0,True,,,False
+749560,438830,2024,977,Tercera División RFEF - Promotion - Play-offs,Spain,9702,Villarreal III,,,,,False,,False,,,False
+763079,360114,2024,61,Ligue 1,France,116,Lens,13,975,7.16,0,True,0,False,6,534,False
+763079,360114,2024,39,Premier League,England,50,Manchester City,11,504,6.73,0,True,0,False,,391,False
+763079,360114,2024,480,Olympics Men,World,10963,Uzbekistan U23,3,270,,0,False,0,True,,,False
+763079,360114,2024,848,UEFA Europa Conference League,World,116,Lens,2,154,7.0,0,True,0,False,1,57,False
+763079,360114,2024,532,AFC U23 Asian Cup,World,10963,Uzbekistan U23,2,154,7.0,0,True,0,False,1,57,False
+763079,360114,2024,45,FA Cup,England,50,Manchester City,4,90,7.05,1,False,0,False,1,89,False
+763079,360114,2024,66,Coupe de France,France,116,Lens,4,90,7.05,1,False,0,False,1,89,False
+763079,360114,2024,2,UEFA Champions League,World,50,Manchester City,2,90,6.9,0,True,0,False,1,57,False
+763079,360114,2024,469,National 3 - Group J,France,9233,Lens II,0,0,,0,False,,False,,,False
+764859,269163,2024,140,La Liga,Spain,538,Celta Vigo,33,1347,6.71,4,False,5,False,24,343,False
+764859,269163,2024,143,Copa del Rey,Spain,538,Celta Vigo,2,89,6.55,0,True,0,False,2,19,False
+764859,269163,2024,10,Friendlies,World,5,Sweden,1,28,,0,False,0,True,,,False
+764859,269163,2024,893,UEFA U19 Championship - Qualification,World,10380,Sweden U19,0,0,,0,False,,False,,,False
+764859,269163,2024,32,World Cup - Qualification Europe,World,5,Sweden,0,,,0,False,0,False,,,False
+777005,348888,2024,78,Bundesliga,Germany,170,FC Augsburg,29,646,6.68,2,False,1,False,10,190,False
+777005,348888,2024,1003,Regionalliga - Relegation Round,Germany,9324,Augsburg II,5,386,,1,False,0,True,,,False
+777005,348888,2024,893,UEFA U19 Championship - Qualification,World,10336,Germany U19,5,308,,2,False,0,True,,,False
+777005,348888,2024,81,DFB Pokal,Germany,170,FC Augsburg,4,87,7.1,0,True,0,False,4,28,False
+780136,342230,2024,207,Super League,Switzerland,644,FC Luzern,37,2977,7.0,3,False,2,False,22,1689,False
+780136,342230,2024,209,Schweizer Cup,Switzerland,644,FC Luzern,37,2977,7.0,3,False,2,False,22,1689,False
+780136,342230,2024,893,UEFA U19 Championship - Qualification,World,10346,Serbia U19,6,540,,1,False,0,True,,,False
+780136,342230,2024,32,World Cup - Qualification Europe,World,14,Serbia,4,269,7.2,1,False,0,False,3,153,False
+780817,376401,2024,977,Tercera División RFEF - Promotion - Play-offs,Spain,9752,Málaga II,23,1683,,24,False,0,True,,,False
+780817,376401,2024,141,Segunda División,Spain,535,Malaga,19,978,6.83,4,False,0,False,16,174,False
+780817,376401,2024,143,Copa del Rey,Spain,535,Malaga,0,0,,0,False,,False,,,False
+787912,268571,2024,78,Bundesliga,Germany,173,RB Leipzig,28,1130,6.94,0,True,0,False,5,853,False
+787912,268571,2024,2,UEFA Champions League,World,173,RB Leipzig,6,268,6.78,0,True,0,False,,218,False
+787912,268571,2024,81,DFB Pokal,Germany,173,RB Leipzig,3,233,7.0,0,True,0,False,,191,False
+792331,338958,2024,119,Superliga,Denmark,400,FC Copenhagen,7,229,6.74,0,True,0,False,1,84,False
+792331,338958,2024,121,DBU Pokalen,Denmark,400,FC Copenhagen,7,229,6.74,0,True,0,False,1,84,False
+792331,338958,2024,32,World Cup - Qualification Europe,World,5,Sweden,3,122,6.63,0,False,0,False,1,89,False
+792331,338958,2024,848,UEFA Europa Conference League,World,400,FC Copenhagen,0,0,,0,False,,False,,,False
+792380,328033,2024,78,Bundesliga,Germany,157,Bayern München,24,1457,7.14,1,False,0,False,6,1532,False
+792380,328033,2024,32,World Cup - Qualification Europe,World,25,Germany,4,312,7.5,0,False,0,False,2,324,False
+792380,328033,2024,2,UEFA Champions League,World,157,Bayern München,8,298,7.16,0,True,0,False,,344,False
+792380,328033,2024,5,UEFA Nations League,World,25,Germany,4,205,6.88,1,False,0,False,1,162,False
+792380,328033,2024,81,DFB Pokal,Germany,157,Bayern München,2,94,7.0,0,True,0,False,1,112,False
+792380,328033,2024,10,Friendlies,World,25,Germany,1,19,6.9,0,False,0,False,,29,False
+792380,328033,2024,667,Friendlies Clubs,World,157,Bayern München,0,0,,0,False,,False,,,False
+798043,324957,2024,78,Bundesliga,Germany,182,Union Berlin,30,1672,6.74,3,False,3,False,17,578,False
+798043,324957,2024,81,DFB Pokal,Germany,182,Union Berlin,2,34,6.9,0,True,0,False,1,21,False
+798043,324957,2024,78,Bundesliga,Germany,165,Borussia Dortmund,0,0,6.74,0,False,3,False,17,578,False
+798043,324957,2024,667,Friendlies Clubs,World,165,Borussia Dortmund,0,0,,0,False,,False,,,False
+798929,343189,2024,135,Serie A,Italy,503,Torino,32,1423,6.81,3,False,1,False,19,473,False
+798929,343189,2024,32,World Cup - Qualification Europe,World,1097,Lithuania,8,720,7.28,3,False,1,False,14,252,False
+798929,343189,2024,5,UEFA Nations League,World,1097,Lithuania,4,360,7.18,1,False,0,False,3,179,False
+798929,343189,2024,137,Coppa Italia,Italy,503,Torino,1,46,6.7,0,False,0,False,1,17,False
+799993,334309,2024,1003,Regionalliga - Relegation Round,Germany,9364,Hoffenheim II,28,2169,,7,False,0,True,,,False
+800946,327993,2024,80,3. Liga,Germany,12867,Stuttgart II,19,1710,6.99,0,False,0,False,,585,False
+800946,327993,2024,893,UEFA U19 Championship - Qualification,World,10336,Germany U19,2,180,,0,False,0,True,,,False
+800946,327993,2024,78,Bundesliga,Germany,172,VfB Stuttgart,0,0,,0,False,,False,,,False
+800946,327993,2024,81,DFB Pokal,Germany,172,VfB Stuttgart,0,0,,0,False,,False,,,False
+800946,327993,2024,2,UEFA Champions League,World,172,VfB Stuttgart,0,0,,0,False,,False,,,False
+800946,327993,2024,14,UEFA Youth League,World,10273,Stuttgart U19,1,,,0,True,0,True,,,False
+800948,371910,2024,144,Jupiler Pro League,Belgium,554,Anderlecht,36,2542,6.95,3,False,0,False,10,1523,False
+800948,371910,2024,147,Cup,Belgium,554,Anderlecht,36,2542,6.95,3,False,0,False,10,1523,False
+800948,371910,2024,3,UEFA Europa League,World,554,Anderlecht,10,720,7.18,0,True,1,False,3,426,False
+800948,371910,2024,893,UEFA U19 Championship - Qualification,World,10346,Serbia U19,6,473,,0,False,0,True,,,False
+800948,371910,2024,5,UEFA Nations League,World,14,Serbia,4,95,6.75,0,False,0,False,1,18,False
+800948,371910,2024,32,World Cup - Qualification Europe,World,14,Serbia,2,24,6.5,0,False,0,False,,15,False
+800948,371910,2024,667,Friendlies Clubs,World,489,AC Milan,0,0,,0,False,,False,,,False
+800948,371910,2024,10,Friendlies,World,14,Serbia,0,0,,0,False,,False,,,False
+802515,361352,2024,119,Superliga,Denmark,407,Brondby,31,1758,7.12,3,False,5,False,16,1122,False
+802515,361352,2024,121,DBU Pokalen,Denmark,407,Brondby,31,1758,7.12,3,False,5,False,16,1122,False
+802515,361352,2024,848,UEFA Europa Conference League,World,407,Brondby,4,267,6.85,1,False,0,False,6,231,False
+802515,361352,2024,893,UEFA U19 Championship - Qualification,World,10331,Denmark U19,3,146,,0,False,0,True,,,False
+802515,361352,2024,32,World Cup - Qualification Europe,World,21,Denmark,0,,,0,False,0,False,,,False
+807386,419916,2024,94,Primeira Liga,Portugal,228,Sporting CP,28,790,6.96,5,False,5,False,33,154,False
+807386,419916,2024,119,Superliga,Denmark,398,FC Nordsjaelland,7,587,7.3,2,False,3,False,24,92,False
+807386,419916,2024,2,UEFA Champions League,World,228,Sporting CP,9,331,6.7,1,False,0,False,12,65,False
+807386,419916,2024,893,UEFA U19 Championship - Qualification,World,10331,Denmark U19,6,277,,0,False,0,True,,,False
+807386,419916,2024,5,UEFA Nations League,World,21,Denmark,1,23,6.7,0,True,0,False,,4,False
+807386,419916,2024,493,UEFA U19 Championship,World,10331,Denmark U19,0,0,,0,False,,False,,,False
+807386,419916,2024,97,Taça da Liga,Portugal,228,Sporting CP,3,,,0,False,0,False,,,False
+807386,419916,2024,96,Taça de Portugal,Portugal,228,Sporting CP,7,,,5,False,0,False,,,False
+807386,419916,2024,10,Friendlies,World,8189,Denmark U21,2,,,0,False,0,False,,,False
+807386,419916,2024,,Euro U19 - Qualification,,10331,Denmark U19,6,,,0,False,1,False,,,False
+810092,336657,2024,61,Ligue 1,France,85,Paris Saint Germain,29,2052,6.97,1,False,2,False,9,1616,False
+810092,336657,2024,2,UEFA Champions League,World,85,Paris Saint Germain,15,603,6.83,1,False,0,False,5,368,False
+810092,336657,2024,66,Coupe de France,France,85,Paris Saint Germain,4,178,7.12,1,False,0,False,1,159,False
+810092,336657,2024,526,Trophée des Champions,France,85,Paris Saint Germain,4,178,7.12,1,False,0,False,1,159,False
+810092,336657,2024,5,UEFA Nations League,World,2,France,4,101,6.97,0,False,0,False,1,80,False
+810092,336657,2024,32,World Cup - Qualification Europe,World,2,France,2,100,6.95,0,False,0,False,,98,False
+810092,336657,2024,10,Friendlies,World,2,France,2,87,6.7,0,False,0,True,,24,False
+810092,336657,2024,4,Euro Championship,World,2,France,0,,,0,False,0,False,,,False
+810895,343320,2024,61,Ligue 1,France,91,Monaco,33,1756,7.09,6,False,3,False,42,889,False
+810895,343320,2024,2,UEFA Champions League,World,91,Monaco,10,547,6.63,2,False,0,False,10,250,False
+810895,343320,2024,480,Olympics Men,World,10179,Morocco U23,6,310,,0,False,0,True,,,False
+810895,343320,2024,66,Coupe de France,France,91,Monaco,1,45,6.3,0,True,0,False,1,17,False
+810895,343320,2024,893,UEFA U19 Championship - Qualification,World,10334,France U19,0,0,,0,False,,False,,,False
+810895,343320,2024,526,Trophée des Champions,France,91,Monaco,1,,,0,False,0,False,,,False
+810895,343320,2024,10,Friendlies,World,31,Morocco,2,,,0,False,0,False,,,False
+811779,284324,2024,39,Premier League,England,33,Manchester United,36,2196,6.8,6,False,2,False,55,750,False
+811779,284324,2024,39,Premier League,England,49,Chelsea,36,2195,6.8,6,False,2,False,55,750,False
+811779,284324,2024,3,UEFA Europa League,World,33,Manchester United,15,974,7.05,1,False,4,False,28,322,False
+811779,284324,2024,45,FA Cup,England,33,Manchester United,3,192,6.73,0,True,1,False,9,43,False
+811779,284324,2024,48,League Cup,England,33,Manchester United,3,177,8.3,3,False,3,False,6,69,False
+811779,284324,2024,10,Friendlies,World,26,Argentina,2,115,7.3,0,False,0,True,2,29,False
+811779,284324,2024,9,Copa America,World,26,Argentina,1,66,6.9,0,False,0,False,1,21,False
+813137,356888,2024,135,Serie A,Italy,497,AS Roma,37,1225,6.74,2,False,1,False,20,549,False
+813137,356888,2024,3,UEFA Europa League,World,497,AS Roma,12,564,6.78,1,False,0,False,6,293,False
+813137,356888,2024,914,Tournoi Maurice Revello,World,8201,Italy U21,5,200,,0,False,0,True,,,False
+813137,356888,2024,137,Coppa Italia,Italy,497,AS Roma,2,152,6.9,0,False,0,False,,53,False
+813137,356888,2024,5,UEFA Nations League,World,768,Italy,1,10,6.5,0,False,0,False,,2,False
+813137,356888,2024,32,World Cup - Qualification Europe,World,768,Italy,1,10,6.3,0,False,0,False,,3,False
+813137,356888,2024,667,Friendlies Clubs,World,497,AS Roma,0,0,,0,False,,False,,,False
+814976,278408,2024,62,Ligue 2,France,110,Estac Troyes,24,1035,6.81,1,False,2,False,7,449,False
+814976,278408,2024,66,Coupe de France,France,110,Estac Troyes,2,72,6.3,0,True,0,False,1,19,False
+814976,278408,2024,61,Ligue 1,France,93,Reims,1,25,6.2,0,False,0,False,,10,False
+814976,278408,2024,62,Ligue 2,France,3012,Annecy,,,,,False,,False,,,False
+816585,339887,2024,78,Bundesliga,Germany,169,Eintracht Frankfurt,33,674,6.78,4,False,1,False,23,279,False
+816585,339887,2024,3,UEFA Europa League,World,169,Eintracht Frankfurt,12,330,6.85,1,False,1,False,7,158,False
+816585,339887,2024,32,World Cup - Qualification Europe,World,777,Türkiye,1,21,7.0,0,False,0,False,2,18,False
+816585,339887,2024,10,Friendlies,World,777,Türkiye,1,14,,0,False,0,True,,,False
+816585,339887,2024,5,UEFA Nations League,World,777,Türkiye,1,9,6.6,0,False,0,False,,8,False
+816585,339887,2024,81,DFB Pokal,Germany,169,Eintracht Frankfurt,3,8,6.3,0,True,0,False,,2,False
+819636,342188,2024,79,2. Bundesliga,Germany,158,Fortuna Düsseldorf,19,723,6.78,5,False,0,False,20,137,False
+819636,342188,2024,893,UEFA U19 Championship - Qualification,World,10336,Germany U19,6,539,,8,False,0,True,,,False
+819636,342188,2024,1003,Regionalliga - Relegation Round,Germany,9369,Fortuna Düsseldorf II,1,64,,0,False,0,True,,,False
+819636,342188,2024,81,DFB Pokal,Germany,158,Fortuna Düsseldorf,1,26,6.2,0,False,0,False,,4,False
+819636,342188,2024,78,Bundesliga,Germany,161,VfL Wolfsburg,0,0,,0,False,,False,,,False
+820374,284322,2024,39,Premier League,England,33,Manchester United,26,1656,6.74,0,True,0,False,7,818,False
+820374,284322,2024,4,Euro Championship,World,10,England,6,375,6.87,0,False,0,False,1,198,False
+820374,284322,2024,3,UEFA Europa League,World,33,Manchester United,10,192,6.91,2,False,1,False,4,89,False
+820374,284322,2024,10,Friendlies,World,10,England,3,179,6.7,0,False,0,True,,20,False
+820374,284322,2024,45,FA Cup,England,33,Manchester United,2,145,6.7,0,True,0,False,1,35,False
+820374,284322,2024,5,UEFA Nations League,World,10,England,1,77,6.6,0,False,0,False,,78,False
+820374,284322,2024,48,League Cup,England,33,Manchester United,2,34,6.2,0,True,0,False,,16,False
+820635,348532,2024,136,Serie B,Italy,508,Bari,29,1647,6.82,1,False,1,False,3,444,False
+820635,348532,2024,136,Serie B,Italy,1687,Catanzaro,29,1185,6.82,1,False,1,False,3,444,False
+820635,348532,2024,137,Coppa Italia,Italy,508,Bari,1,77,6.3,0,False,0,False,,18,False
+822959,325975,2024,78,Bundesliga,Germany,167,1899 Hoffenheim,31,2567,7.29,5,False,2,False,33,1370,False
+822959,325975,2024,3,UEFA Europa League,World,167,1899 Hoffenheim,8,631,7.39,1,False,1,False,10,379,False
+822959,325975,2024,893,UEFA U19 Championship - Qualification,World,10336,Germany U19,6,539,,2,False,0,True,,,False
+822959,325975,2024,81,DFB Pokal,Germany,167,1899 Hoffenheim,2,91,6.9,0,False,0,False,1,45,False
+822959,325975,2024,81,DFB Pokal,Germany,157,Bayern München,2,91,6.9,0,True,0,False,1,45,False
+822959,325975,2024,5,UEFA Nations League,World,25,Germany,1,25,6.9,0,False,0,False,,23,False
+822959,325975,2024,78,Bundesliga,Germany,157,Bayern München,,,7.29,,False,2,False,33,1370,False
+823486,342022,2024,39,Premier League,England,55,Brentford,12,527,6.89,0,False,1,False,2,173,False
+823486,342022,2024,848,UEFA Europa Conference League,World,502,Fiorentina,8,438,6.6,0,True,1,False,4,205,False
+823486,342022,2024,135,Serie A,Italy,502,Fiorentina,5,123,6.8,0,False,0,False,1,47,False
+823486,342022,2024,137,Coppa Italia,Italy,502,Fiorentina,0,0,,0,False,,False,,,False
+834397,340151,2024,893,UEFA U19 Championship - Qualification,World,10327,Belgium U19,6,540,,0,False,0,True,,,False
+834397,340151,2024,147,Cup,Belgium,742,Genk,5,480,,0,False,0,True,,,False
+834397,340151,2024,144,Jupiler Pro League,Belgium,742,Genk,2,180,7.18,0,False,0,False,,759,False
+834397,340151,2024,145,Challenger Pro League,Belgium,19045,KRC Genk II,1,90,6.82,0,False,0,False,,357,False
+834397,340151,2024,667,Friendlies Clubs,World,742,Genk,0,0,,0,False,,False,,,False
+834397,340151,2024,32,World Cup - Qualification Europe,World,1,Belgium,0,,,0,False,0,False,,,False
+834899,306854,2024,144,Jupiler Pro League,Belgium,741,Cercle Brugge,32,1685,6.77,4,False,5,False,43,269,False
+834899,306854,2024,848,UEFA Europa Conference League,World,998,Trabzonspor,8,469,6.65,2,False,0,False,12,63,False
+834899,306854,2024,3,UEFA Europa League,World,998,Trabzonspor,8,469,6.65,2,False,0,False,12,63,False
+834899,306854,2024,848,UEFA Europa Conference League,World,741,Cercle Brugge,8,469,6.65,2,False,0,False,12,63,False
+834899,306854,2024,667,Friendlies Clubs,World,741,Cercle Brugge,0,0,,0,False,,False,,,False
+834899,306854,2024,475,Paulista - A1,Brazil,131,Corinthians,,,,,False,,False,,,False
+834899,306854,2024,147,Cup,Belgium,741,Cercle Brugge,1,,,0,False,0,False,,,False
+834899,306854,2024,3,UEFA Europa League,World,741,Cercle Brugge,4,,,0,False,0,False,,,False
+842420,294824,2024,253,Major League Soccer,USA,1614,CF Montreal,25,1741,6.72,1,False,1,False,15,878,False
+842420,294824,2024,772,Leagues Cup,World,1614,CF Montreal,2,117,6.45,0,False,0,False,,63,False
+842420,294824,2024,10,Friendlies,World,5529,Canada,2,11,6.7,0,False,0,False,1,10,False
+842420,294824,2024,259,Canadian Championship,Canada,1614,CF Montreal,0,0,,0,False,,False,,,False
+842420,294824,2024,536,CONCACAF Nations League,World,5529,Canada,0,0,,0,False,,False,,,False
+843595,293168,2024,702,Premier League 2 Division One,England,7197,Manchester City U21,21,1943,,1,False,0,True,,,False
+843595,293168,2024,14,UEFA Youth League,World,7914,Manchester City U19,5,434,,0,False,0,True,,,False
+843595,293168,2024,893,UEFA U19 Championship - Qualification,World,10332,England U19,3,270,,0,False,0,True,,,False
+843595,293168,2024,46,EFL Trophy,England,7197,Manchester City U21,2,180,7.0,0,False,0,False,1,202,False
+843595,293168,2024,39,Premier League,England,50,Manchester City,0,0,,0,False,,False,,,False
+843595,293168,2024,45,FA Cup,England,50,Manchester City,0,0,,0,False,,False,,,False
+843595,293168,2024,2,UEFA Champions League,World,50,Manchester City,0,0,,0,False,,False,,,False
+843595,293168,2024,987,U18 Premier League - Championship,England,15381,Manchester City U18,,,,,False,,False,,,False
+846310,339874,2024,78,Bundesliga,Germany,169,Eintracht Frankfurt,23,714,6.68,1,False,0,False,3,406,False
+846310,339874,2024,893,UEFA U19 Championship - Qualification,World,10331,Denmark U19,6,495,,1,False,0,True,,,False
+846310,339874,2024,81,DFB Pokal,Germany,169,Eintracht Frankfurt,2,32,6.8,0,True,0,False,,29,False
+846310,339874,2024,3,UEFA Europa League,World,169,Eintracht Frankfurt,0,0,,0,False,,False,,,False
+846310,339874,2024,493,UEFA U19 Championship,World,10331,Denmark U19,0,0,,0,False,,False,,,False
+846310,339874,2024,119,Superliga,Denmark,400,FC Copenhagen,,,,,False,,False,,,False
+847278,331865,2024,218,Bundesliga,Austria,571,Red Bull Salzburg,9,756,6.87,2,False,1,False,24,168,False
+847278,331865,2024,2,UEFA Champions League,World,571,Red Bull Salzburg,5,318,6.72,2,False,0,False,8,57,False
+847278,331865,2024,220,Cup,Austria,571,Red Bull Salzburg,3,177,,4,False,0,True,,,False
+847278,331865,2024,10,Friendlies,World,1501,Ivory Coast,3,71,,0,False,0,True,,,False
+849410,319572,2024,61,Ligue 1,France,95,Strasbourg,14,1166,7.06,0,False,2,False,5,697,False
+849410,319572,2024,1098,Paulista Série B,Brazil,10187,Argentina U23,5,390,,0,False,0,True,,,False
+849410,319572,2024,140,La Liga,Spain,536,Sevilla,7,286,6.69,0,False,0,False,5,134,False
+849410,319572,2024,143,Copa del Rey,Spain,536,Sevilla,2,180,,0,False,0,True,,,False
+849410,319572,2024,10,Friendlies,World,26,Argentina,1,34,6.9,0,False,0,True,,32,False
+849410,319572,2024,66,Coupe de France,France,95,Strasbourg,1,33,,0,False,0,True,,,False
+849410,319572,2024,39,Premier League,England,51,Brighton,0,0,,0,False,,False,,,False
+849410,319572,2024,45,FA Cup,England,51,Brighton,0,0,,0,False,,False,,,False
+849410,319572,2024,48,League Cup,England,51,Brighton,0,0,,0,False,,False,,,False
+849410,319572,2024,667,Friendlies Clubs,World,451,Boca Juniors,0,0,,0,False,,False,,,False
+849410,319572,2024,128,Liga Profesional Argentina,Argentina,451,Boca Juniors,,,,,False,,False,,,False
+849410,319572,2024,1060,CONMEBOL - Pre-Olympic Tournament,World,10187,Argentina U23,,,,,False,,False,,,False
+849865,368659,2024,40,Championship,England,58,Millwall,41,2181,6.84,12,False,0,False,45,406,False
+849865,368659,2024,286,Super Liga,Serbia,702,Vojvodina,5,335,7.1,1,False,0,False,8,75,False
+849865,368659,2024,848,UEFA Europa Conference League,World,702,Vojvodina,2,177,,0,False,0,True,,,False
+849865,368659,2024,45,FA Cup,England,58,Millwall,2,153,6.9,1,False,0,False,4,30,False
+849865,368659,2024,3,UEFA Europa League,World,702,Vojvodina,2,118,,0,False,0,True,,,False
+849865,368659,2024,5,UEFA Nations League,World,14,Serbia,1,8,6.6,0,False,0,False,,5,False
+849865,368659,2024,10,Friendlies,World,14,Serbia,0,0,,0,False,,False,,,False
+854097,342228,2024,469,National 3 - Group J,France,9243,Montpellier II,5,378,,0,False,0,True,,,False
+854097,342228,2024,61,Ligue 1,France,82,Montpellier,13,249,6.22,0,True,0,False,2,175,False
+854097,342228,2024,66,Coupe de France,France,82,Montpellier,13,249,6.22,0,True,0,False,2,175,False
+854885,326105,2024,41,League One,England,1379,Lincoln,38,2304,6.71,7,False,6,False,29,373,False
+854885,326105,2024,45,FA Cup,England,1379,Lincoln,3,230,7.2,3,False,0,False,2,11,False
+854885,326105,2024,46,EFL Trophy,England,1379,Lincoln,3,130,6.4,0,False,0,False,,30,False
+854885,326105,2024,48,League Cup,England,1379,Lincoln,1,11,7.3,1,False,0,False,1,4,False
+856068,297583,2024,536,CONCACAF Nations League,World,29,Costa Rica,5,394,6.82,0,True,0,False,1,140,False
+856068,297583,2024,9,Copa America,World,29,Costa Rica,3,270,6.97,0,False,0,False,,79,False
+856068,297583,2024,2,UEFA Champions League,World,209,Feyenoord,11,186,6.44,0,True,0,False,1,63,False
+856068,297583,2024,10,Friendlies,World,29,Costa Rica,2,102,7.7,0,False,0,True,,77,False
+856068,297583,2024,88,Eredivisie,Netherlands,209,Feyenoord,19,14,6.7,0,True,0,False,1,6,False
+856068,297583,2024,667,Friendlies Clubs,World,209,Feyenoord,0,0,,0,False,,False,,,False
+856068,297583,2024,162,Primera División,Costa-Rica,822,LD Alajuelense,,,,,False,,False,,,False
+856068,297583,2024,90,KNVB Beker,Netherlands,209,Feyenoord,1,,,0,True,0,True,,,False
+861410,291964,2024,140,La Liga,Spain,541,Real Madrid,28,1274,7.22,3,False,4,False,25,815,False
+861410,291964,2024,5,UEFA Nations League,World,777,Türkiye,7,591,7.84,2,False,1,False,18,315,False
+861410,291964,2024,32,World Cup - Qualification Europe,World,777,Türkiye,7,573,7.51,1,False,4,False,7,307,False
+861410,291964,2024,4,Euro Championship,World,777,Türkiye,5,342,7.34,1,False,2,False,7,170,False
+861410,291964,2024,143,Copa del Rey,Spain,541,Real Madrid,4,220,7.92,2,False,4,False,7,130,False
+861410,291964,2024,2,UEFA Champions League,World,541,Real Madrid,7,148,6.83,0,True,0,False,5,101,False
+861410,291964,2024,10,Friendlies,World,777,Türkiye,1,45,8.2,0,True,0,False,2,27,False
+861410,291964,2024,556,Super Cup,Spain,541,Real Madrid,1,,,0,False,0,False,,,False
+861410,291964,2024,1168,FIFA Intercontinental Cup,World,541,Real Madrid,1,,,0,False,0,False,,,False
+861410,291964,2024,531,UEFA Super Cup,World,541,Real Madrid,1,,,0,False,0,False,,,False
+864112,360032,2024,90,KNVB Beker,Netherlands,413,NEC Nijmegen,35,2529,6.64,6,False,2,False,34,723,False
+864112,360032,2024,88,Eredivisie,Netherlands,413,NEC Nijmegen,35,1446,6.66,1,False,2,False,23,402,False
+864112,360032,2024,89,Eerste Divisie,Netherlands,199,De Graafschap,,,,,False,,False,,,False
+865682,343286,2024,144,Jupiler Pro League,Belgium,260,OH Leuven,34,2244,7.05,1,False,5,False,28,923,False
+865682,343286,2024,147,Cup,Belgium,260,OH Leuven,33,1631,6.82,4,False,3,False,27,520,False
+865682,343286,2024,893,UEFA U19 Championship - Qualification,World,10340,Netherlands U19,6,403,,2,False,0,True,,,False
+865682,343286,2024,78,Bundesliga,Germany,173,RB Leipzig,,,,,False,,False,,,False
+866246,347316,2024,39,Premier League,England,47,Tottenham,27,1202,6.73,0,False,1,False,7,688,False
+866246,347316,2024,113,Allsvenskan,Sweden,364,Djurgardens IF,12,927,7.32,3,False,1,False,22,452,False
+866246,347316,2024,3,UEFA Europa League,World,47,Tottenham,12,792,7.07,0,True,2,False,6,373,False
+866246,347316,2024,48,League Cup,England,47,Tottenham,4,196,7.0,1,False,0,False,2,74,False
+866246,347316,2024,32,World Cup - Qualification Europe,World,5,Sweden,4,170,6.83,0,False,0,False,4,53,False
+866246,347316,2024,45,FA Cup,England,47,Tottenham,2,142,6.95,0,False,0,False,1,67,False
+866246,347316,2024,893,UEFA U19 Championship - Qualification,World,10380,Sweden U19,1,90,,0,False,0,True,,,False
+866246,347316,2024,5,UEFA Nations League,World,5,Sweden,3,52,6.77,0,False,0,False,,48,False
+866246,347316,2024,10,Friendlies,World,5,Sweden,1,31,6.9,0,False,0,True,,16,False
+866246,347316,2024,667,Friendlies Clubs,World,47,Tottenham,0,0,,0,False,,False,,,False
+867357,353943,2024,144,Jupiler Pro League,Belgium,734,Kortrijk,32,2299,7.05,8,False,1,False,42,467,False
+867357,353943,2024,144,Jupiler Pro League,Belgium,261,KVC Westerlo,31,2214,7.05,8,False,1,False,42,467,False
+867357,353943,2024,147,Cup,Belgium,261,KVC Westerlo,31,2214,7.05,8,False,1,False,42,467,False
+867357,353943,2024,147,Cup,Belgium,734,Kortrijk,2,129,,0,False,0,True,,,False
+867688,305730,2024,39,Premier League,England,51,Brighton,26,1854,6.9,5,False,2,False,14,943,False
+867688,305730,2024,45,FA Cup,England,51,Brighton,3,308,6.97,0,True,0,False,3,174,False
+867688,305730,2024,893,UEFA U19 Championship - Qualification,World,10332,England U19,3,270,,0,False,0,True,,,False
+867688,305730,2024,48,League Cup,England,51,Brighton,2,112,6.7,0,True,0,False,1,39,False
+876631,327631,2024,61,Ligue 1,France,95,Strasbourg,30,2356,6.94,4,False,5,False,20,912,False
+876631,327631,2024,10,Friendlies,World,13,Senegal,2,107,,0,False,0,True,,,False
+876631,327631,2024,66,Coupe de France,France,95,Strasbourg,1,16,7.2,0,True,0,False,1,14,False
+879768,393195,2024,40,Championship,England,60,West Brom,11,347,6.36,0,False,0,False,5,50,False
+879768,393195,2024,3,UEFA Europa League,World,47,Tottenham,7,137,6.63,1,False,0,False,4,20,False
+879768,393195,2024,46,EFL Trophy,England,7202,Tottenham Hotspur U21,1,88,7.2,1,False,0,False,2,15,False
+879768,393195,2024,702,Premier League 2 Division One,England,7202,Tottenham Hotspur U21,1,46,,0,False,0,True,,,False
+879768,393195,2024,39,Premier League,England,47,Tottenham,3,8,6.2,0,False,0,False,,1,False
+879768,393195,2024,48,League Cup,England,47,Tottenham,0,0,,0,False,,False,,,False
+879768,393195,2024,45,FA Cup,England,47,Tottenham,0,0,,0,False,,False,,,False
+879768,393195,2024,1156,National League Cup,England,7202,Tottenham Hotspur U21,0,0,,0,False,,False,,,False
+879768,393195,2024,1039,Premier League International Cup,World,7202,Tottenham Hotspur U21,0,0,,0,False,,False,,,False
+887638,374359,2024,974,Serie C - Supercoppa Lega Finals,Italy,24205,Milan II,27,2240,,1,False,0,True,,,False
+887638,374359,2024,893,UEFA U19 Championship - Qualification,World,10338,Italy U19,5,450,,0,False,0,True,,,False
+887638,374359,2024,493,UEFA U19 Championship,World,10338,Italy U19,4,309,,0,False,0,True,,,False
+887638,374359,2024,135,Serie A,Italy,489,AC Milan,23,123,6.45,0,True,0,False,1,61,False
+887638,374359,2024,137,Coppa Italia,Italy,489,AC Milan,2,28,6.9,0,False,0,False,,20,False
+887638,374359,2024,2,UEFA Champions League,World,489,AC Milan,5,27,7.0,0,True,0,False,,12,False
+887638,374359,2024,667,Friendlies Clubs,World,489,AC Milan,0,0,,0,False,,False,,,False
+887638,374359,2024,705,Campionato Primavera - 1,Italy,24737,Milan U20,,,,,False,,False,,,False
+888023,311016,2024,253,Major League Soccer,USA,2242,FC Cincinnati,25,1268,6.91,6,False,0,False,27,214,False
+888023,311016,2024,1098,Paulista Série B,Brazil,18983,Venezuela U23,5,316,,2,False,0,True,,,False
+888023,311016,2024,772,Leagues Cup,World,2242,FC Cincinnati,4,103,6.63,0,False,0,False,6,22,False
+888023,311016,2024,333,Premier League,Ukraine,550,Shakhtar Donetsk,0,0,,0,False,,False,,,False
+888023,311016,2024,2,UEFA Champions League,World,550,Shakhtar Donetsk,0,0,,0,False,,False,,,False
+888023,311016,2024,333,Premier League,Ukraine,1617,Portland Timbers,0,0,,0,False,,False,,,False
+888023,311016,2024,2,UEFA Champions League,World,1617,Portland Timbers,0,0,,0,False,,False,,,False
+888023,311016,2024,1060,CONMEBOL - Pre-Olympic Tournament,World,18983,Venezuela U23,,,,,False,,False,,,False
+889435,313383,2024,253,Major League Soccer,USA,1595,Seattle Sounders,33,2843,7.09,1,False,2,False,16,1180,False
+889435,313383,2024,772,Leagues Cup,World,1595,Seattle Sounders,5,398,7.24,1,False,0,False,5,169,False
+889435,313383,2024,257,US Open Cup,USA,1595,Seattle Sounders,2,99,,0,False,0,True,,,False
+889435,313383,2024,10,Friendlies,World,16,Mexico,1,7,6.2,0,False,0,False,,3,False
+889435,313383,2024,536,CONCACAF Nations League,World,16,Mexico,0,0,,0,False,,False,,,False
+890290,361497,2024,39,Premier League,England,35,Bournemouth,38,2422,7.23,3,False,2,False,12,1601,False
+890290,361497,2024,5,UEFA Nations League,World,9,Spain,2,385,6.98,0,False,1,False,1,341,False
+890290,361497,2024,45,FA Cup,England,35,Bournemouth,2,180,7.0,0,True,0,False,,126,False
+890290,361497,2024,32,World Cup - Qualification Europe,World,9,Spain,2,180,8.1,0,False,0,False,2,177,False
+890290,361497,2024,48,League Cup,England,35,Bournemouth,1,90,6.9,0,True,0,False,,56,False
+890290,361497,2024,135,Serie A,Italy,496,Juventus,0,0,,0,False,,False,,,False
+890290,361497,2024,667,Friendlies Clubs,World,497,AS Roma,0,0,,0,False,,False,,,False
+890290,361497,2024,893,UEFA U19 Championship - Qualification,World,10340,Netherlands U19,0,0,,0,False,,False,,,False
+890719,313236,2024,39,Premier League,England,42,Arsenal,36,946,6.92,4,False,2,False,12,364,False
+890719,313236,2024,921,UEFA U17 Championship,World,17949,England U17,4,331,,3,False,0,True,,,False
+890719,313236,2024,921,UEFA U17 Championship,World,,,4,331,,3,False,0,True,,,False
+890719,313236,2024,48,League Cup,England,42,Arsenal,4,268,7.22,3,False,0,False,8,120,False
+890719,313236,2024,886,UEFA U17 Championship - Qualification,World,17949,England U17,3,251,,3,False,0,True,,,False
+890719,313236,2024,886,UEFA U17 Championship - Qualification,World,,,3,251,,3,False,0,True,,,False
+890719,313236,2024,2,UEFA Champions League,World,42,Arsenal,14,222,7.02,2,False,0,False,9,59,False
+890719,313236,2024,937,Emirates Cup,World,42,Arsenal,14,222,7.02,2,False,0,False,9,59,False
+890719,313236,2024,702,Premier League 2 Division One,England,7189,Arsenal U21,0,0,,0,False,,False,,,False
+890719,313236,2024,45,FA Cup,England,42,Arsenal,0,0,,0,False,,False,,,False
+890719,313236,2024,46,EFL Trophy,England,7189,Arsenal U21,0,0,,0,False,,False,,,False
+890721,313245,2024,39,Premier League,England,42,Arsenal,23,1370,6.78,1,False,0,False,1,667,False
+890721,313245,2024,2,UEFA Champions League,World,42,Arsenal,13,566,6.9,0,True,1,False,1,226,False
+890721,313245,2024,937,Emirates Cup,World,42,Arsenal,13,566,6.9,0,True,1,False,1,226,False
+890721,313245,2024,32,World Cup - Qualification Europe,World,10,England,4,348,7.2,1,False,0,False,1,269,False
+890721,313245,2024,48,League Cup,England,42,Arsenal,5,279,6.58,0,False,0,False,1,151,False
+890721,313245,2024,45,FA Cup,England,42,Arsenal,1,90,6.7,0,False,0,False,,34,False
+890721,313245,2024,46,EFL Trophy,England,7189,Arsenal U21,1,90,6.7,0,False,0,False,,66,False
+890721,313245,2024,702,Premier League 2 Division One,England,7189,Arsenal U21,5,68,6.9,0,True,0,False,,39,False
+891998,313937,2024,61,Ligue 1,France,84,Nice,28,833,6.74,0,True,0,False,8,436,False
+891998,313937,2024,3,UEFA Europa League,World,84,Nice,5,254,7.03,0,True,0,False,3,197,False
+891998,313937,2024,66,Coupe de France,France,84,Nice,1,63,7.0,0,True,0,False,,16,False
+892160,387521,2024,144,Jupiler Pro League,Belgium,261,KVC Westerlo,35,2701,7.21,6,False,2,False,33,1527,False
+892160,387521,2024,893,UEFA U19 Championship - Qualification,World,10329,Croatia U19,5,383,,0,False,0,True,,,False
+892160,387521,2024,32,World Cup - Qualification Europe,World,3,Croatia,2,92,7.5,0,False,0,False,,84,False
+892160,387521,2024,147,Cup,Belgium,261,KVC Westerlo,0,0,,0,False,,False,,,False
+892160,387521,2024,106,Ekstraklasa,Poland,4248,Radomiak Radom,,,,,False,,False,,,False
+892160,387521,2024,210,HNL,Croatia,608,HNK Hajduk Split,,,,,False,,False,,,False
+893661,354027,2024,144,Jupiler Pro League,Belgium,569,Club Brugge KV,36,2452,6.9,1,False,1,False,9,1854,False
+893661,354027,2024,2,UEFA Champions League,World,569,Club Brugge KV,12,1048,6.73,0,True,0,False,2,604,False
+893661,354027,2024,147,Cup,Belgium,569,Club Brugge KV,3,213,6.53,1,False,0,True,1,152,False
+893661,354027,2024,10,Friendlies,World,2382,Ecuador,2,176,7.2,0,False,0,False,,60,False
+893661,354027,2024,667,Friendlies Clubs,World,569,Club Brugge KV,0,0,,0,False,,False,,,False
+893661,354027,2024,9,Copa America,World,2382,Ecuador,0,0,,0,False,,False,,,False
+895334,361385,2024,140,La Liga,Spain,532,Valencia,38,956,6.81,0,True,0,False,3,462,False
+895334,361385,2024,493,UEFA U19 Championship,World,10349,Spain U19,5,480,,1,False,0,True,,,False
+895334,361385,2024,893,UEFA U19 Championship - Qualification,World,10349,Spain U19,4,360,,4,False,0,True,,,False
+895334,361385,2024,143,Copa del Rey,Spain,532,Valencia,2,180,6.8,0,True,0,False,,95,False
+895334,361385,2024,543,Super Cup,Netherlands,197,PSV Eindhoven,1,62,6.9,0,False,0,False,,59,False
+895606,443803,2024,286,Super Liga,Serbia,573,FK Partizan,10,510,7.2,3,False,0,False,13,157,False
+895606,443803,2024,732,Cup,Serbia,573,FK Partizan,1,13,,0,False,0,True,,,False
+895606,443803,2024,32,World Cup - Qualification Europe,World,14,Serbia,1,1,,0,False,0,False,,2,False
+895937,383018,2024,893,UEFA U19 Championship - Qualification,World,10338,Italy U19,6,523,,1,False,0,True,,,False
+895937,383018,2024,135,Serie A,Italy,499,Atalanta,31,218,6.74,0,True,0,False,,84,False
+895937,383018,2024,137,Coppa Italia,Italy,499,Atalanta,1,90,6.9,0,False,0,False,,36,False
+895937,383018,2024,32,World Cup - Qualification Europe,World,768,Italy,2,85,6.4,0,False,0,False,,10,False
+895937,383018,2024,2,UEFA Champions League,World,499,Atalanta,10,71,6.4,0,True,0,False,,37,False
+895937,383018,2024,547,Super Cup,Italy,499,Atalanta,1,22,6.7,0,True,0,False,,10,False
+895937,383018,2024,531,UEFA Super Cup,World,499,Atalanta,1,0,,0,False,0,True,,,False
+900909,327895,2024,78,Bundesliga,Germany,180,1. FC Heidenheim,29,1780,6.65,3,False,3,False,16,665,False
+900909,327895,2024,848,UEFA Europa Conference League,World,180,1. FC Heidenheim,8,490,7.06,2,False,1,False,12,195,False
+900909,327895,2024,81,DFB Pokal,Germany,180,1. FC Heidenheim,2,79,6.95,1,False,0,False,4,45,False
+900909,327895,2024,667,Friendlies Clubs,World,157,Bayern München,0,0,,0,False,,False,,,False
+903666,386287,2024,61,Ligue 1,France,79,Lille,11,237,6.68,0,True,0,False,6,125,False
+903666,386287,2024,2,UEFA Champions League,World,79,Lille,8,91,6.9,0,True,0,False,1,35,False
+903666,386287,2024,66,Coupe de France,France,79,Lille,1,27,6.7,0,True,0,False,1,10,False
+903666,386287,2024,61,Ligue 1,France,85,Paris Saint Germain,,,,,False,,False,,,False
+904802,341642,2024,88,Eredivisie,Netherlands,194,Ajax,31,2593,7.14,2,False,6,False,13,1556,False
+904802,341642,2024,3,UEFA Europa League,World,194,Ajax,11,881,6.8,0,True,0,False,4,432,False
+904802,341642,2024,5,UEFA Nations League,World,1118,Netherlands,5,289,6.7,0,False,0,False,2,165,False
+904802,341642,2024,90,KNVB Beker,Netherlands,194,Ajax,2,180,7.0,0,False,0,False,,44,False
+904802,341642,2024,667,Friendlies Clubs,World,194,Ajax,0,0,,0,False,,False,,,False
+904802,341642,2024,10,Friendlies,World,1118,Netherlands,0,0,,0,False,,False,,,False
+904802,341642,2024,32,World Cup - Qualification Europe,World,1118,Netherlands,0,,,0,False,0,False,,,False
+904974,342171,2024,1003,Regionalliga - Relegation Round,Germany,4674,Bayern München II,13,867,,2,False,0,True,,,False
+904974,342171,2024,80,3. Liga,Germany,9341,Hannover 96 II,7,614,6.6,0,False,0,False,3,156,False
+904974,342171,2024,14,UEFA Youth League,World,7887,Bayern München U19,5,431,,0,False,0,True,,,False
+904974,342171,2024,79,2. Bundesliga,Germany,166,Hannover 96,5,22,6.2,0,True,0,False,,2,False
+904974,342171,2024,78,Bundesliga,Germany,157,Bayern München,0,0,,0,False,,False,,,False
+904974,342171,2024,81,DFB Pokal,Germany,157,Bayern München,0,0,,0,False,,False,,,False
+904974,342171,2024,2,UEFA Champions League,World,157,Bayern München,0,0,,0,False,,False,,,False
+904974,342171,2024,667,Friendlies Clubs,World,157,Bayern München,0,0,,0,False,,False,,,False
+905011,380587,2024,79,2. Bundesliga,Germany,159,Hertha BSC,33,2658,7.09,5,False,3,False,49,942,False
+905011,380587,2024,81,DFB Pokal,Germany,159,Hertha BSC,3,255,7.0,2,False,0,False,4,86,False
+905011,380587,2024,893,UEFA U19 Championship - Qualification,World,10336,Germany U19,3,186,,1,False,0,True,,,False
+905011,380587,2024,78,Bundesliga,Germany,168,Bayer Leverkusen,,,,,False,,False,,,False
+910905,276184,2024,61,Ligue 1,France,95,Strasbourg,27,2368,6.88,0,False,1,False,4,1694,False
+910905,276184,2024,66,Coupe de France,France,95,Strasbourg,1,90,,0,False,0,True,,,False
+910905,276184,2024,493,UEFA U19 Championship,World,10334,France U19,2,88,,0,False,0,True,,,False
+910905,276184,2024,469,National 3 - Group J,France,9944,Strasbourg II,1,69,,0,False,0,True,,,False
+910905,276184,2024,61,Ligue 1,France,80,Lyon,0,0,7.0,0,False,0,False,,62,False
+910905,276184,2024,937,Emirates Cup,World,80,Lyon,0,0,,0,False,,False,,,False
+910905,276184,2024,145,Challenger Pro League,Belgium,6224,RWDM,,,,,False,,False,,,False
+911224,394183,2024,705,Campionato Primavera - 1,Italy,24739,Roma U20,29,2283,,6,False,0,True,,,False
+911224,394183,2024,135,Serie A,Italy,497,AS Roma,0,0,,0,False,,False,,,False
+911224,394183,2024,137,Coppa Italia,Italy,497,AS Roma,0,0,,0,False,,False,,,False
+911736,323591,2024,103,Eliteserien,Norway,331,Rosenborg,28,2114,7.28,8,False,6,False,39,706,False
+911736,323591,2024,893,UEFA U19 Championship - Qualification,World,10342,Norway U19,4,302,,1,False,0,True,,,False
+911736,323591,2024,105,NM Cupen,Norway,331,Rosenborg,1,24,,0,False,0,True,,,False
+911736,323591,2024,667,Friendlies Clubs,World,331,Rosenborg,0,0,,0,False,,False,,,False
+912902,325346,2024,61,Ligue 1,France,96,Toulouse,29,2545,6.69,0,True,1,False,,727,False
+912902,325346,2024,480,Olympics Men,World,16621,France U23,4,270,6.57,0,True,0,False,,93,False
+912902,325346,2024,66,Coupe de France,France,96,Toulouse,1,90,6.2,0,True,0,False,,25,False
+914562,343027,2024,61,Ligue 1,France,85,Paris Saint Germain,32,1734,7.32,6,False,6,False,35,1030,False
+914562,343027,2024,2,UEFA Champions League,World,85,Paris Saint Germain,17,741,7.43,5,False,3,False,25,324,False
+914562,343027,2024,66,Coupe de France,France,85,Paris Saint Germain,5,408,8.3,4,False,5,False,13,285,False
+914562,343027,2024,526,Trophée des Champions,France,85,Paris Saint Germain,5,408,8.3,4,False,5,False,13,285,False
+914562,343027,2024,893,UEFA U19 Championship - Qualification,World,10334,France U19,3,226,,1,False,0,True,,,False
+914562,343027,2024,5,UEFA Nations League,World,2,France,2,138,7.03,0,False,0,False,6,60,False
+914562,343027,2024,480,Olympics Men,World,16621,France U23,2,54,7.7,0,True,0,False,2,25,False
+914562,343027,2024,32,World Cup - Qualification Europe,World,2,France,1,45,6.7,0,False,0,False,1,25,False
+914562,343027,2024,61,Ligue 1,France,94,Rennes,0,0,7.32,0,False,6,False,35,1030,False
+915418,441271,2024,219,2. Liga,Austria,1400,FC Liefering,25,1788,,1,False,0,True,,,False
+915418,441271,2024,218,Bundesliga,Austria,571,Red Bull Salzburg,1,13,7.3,0,True,0,False,,3,False
+915418,441271,2024,14,UEFA Youth League,World,7928,Salzburg U19,4,1,,0,True,0,False,,2,False
+915421,445566,2024,219,2. Liga,Austria,1400,FC Liefering,14,1244,,0,False,0,True,,,False
+915421,445566,2024,218,Bundesliga,Austria,571,Red Bull Salzburg,0,0,,0,False,,False,,,False
+915421,445566,2024,886,UEFA U17 Championship - Qualification,World,17939,Austria U17,0,0,,0,False,,False,,,False
+915421,445566,2024,921,UEFA U17 Championship,World,17939,Austria U17,0,0,,0,False,,False,,,False
+915421,445566,2024,14,UEFA Youth League,World,7928,Salzburg U19,1,,,0,True,0,True,,,False
+916430,431413,2024,136,Serie B,Italy,880,Reggiana,21,180,6.5,0,True,0,False,,49,False
+916430,431413,2024,137,Coppa Italia,Italy,880,Reggiana,1,90,9.7,0,False,0,False,,21,False
+916623,375930,2024,145,Challenger Pro League,Belgium,19046,RSC Anderlecht II,15,1321,7.31,5,False,2,False,24,244,False
+916623,375930,2024,144,Jupiler Pro League,Belgium,554,Anderlecht,7,213,6.75,2,False,0,False,4,32,False
+916623,375930,2024,3,UEFA Europa League,World,554,Anderlecht,3,24,7.2,1,False,0,False,1,7,False
+916623,375930,2024,147,Cup,Belgium,554,Anderlecht,1,5,,0,False,0,True,,,False
+916623,375930,2024,98,J1 League,Japan,280,Jubilo Iwata,,,,,False,,False,,,False
+918414,386276,2024,144,Jupiler Pro League,Belgium,741,Cercle Brugge,18,516,6.77,3,False,0,False,16,124,False
+918414,386276,2024,848,UEFA Europa Conference League,World,741,Cercle Brugge,7,298,6.83,1,False,0,False,13,39,False
+918414,386276,2024,147,Cup,Belgium,741,Cercle Brugge,1,90,,0,False,0,True,,,False
+918414,386276,2024,78,Bundesliga,Germany,165,Borussia Dortmund,0,0,,0,False,,False,,,False
+918414,386276,2024,667,Friendlies Clubs,World,165,Borussia Dortmund,0,0,,0,False,,False,,,False
+918414,386276,2024,886,UEFA U17 Championship - Qualification,World,17954,Germany U17,0,0,,0,False,,False,,,False
+918414,386276,2024,488,U19 Bundesliga,Germany,7890,Borussia Dortmund U19,,,,,False,,False,,,False
+919515,343316,2024,893,UEFA U19 Championship - Qualification,World,10334,France U19,2,176,,0,False,0,True,,,False
+919515,343316,2024,81,DFB Pokal,Germany,168,Bayer Leverkusen,2,90,7.3,0,True,0,False,1,75,False
+919515,343316,2024,529,Super Cup,Germany,168,Bayer Leverkusen,2,90,7.3,0,True,0,False,1,75,False
+919515,343316,2024,78,Bundesliga,Germany,168,Bayer Leverkusen,10,68,6.23,0,True,0,False,,36,False
+919515,343316,2024,2,UEFA Champions League,World,168,Bayer Leverkusen,4,11,6.7,0,True,0,False,,10,False
+919515,343316,2024,61,Ligue 1,France,94,Rennes,,,,,False,,False,,,False
+922462,328107,2024,40,Championship,England,75,Stoke City,43,2437,6.55,3,False,2,False,31,321,False
+922462,328107,2024,893,UEFA U19 Championship - Qualification,World,10353,Wales U19,3,270,,0,False,0,True,,,False
+922462,328107,2024,48,League Cup,England,75,Stoke City,4,259,6.88,1,False,1,False,8,29,False
+922462,328107,2024,45,FA Cup,England,75,Stoke City,2,165,7.6,2,False,0,False,5,29,False
+922462,328107,2024,5,UEFA Nations League,World,767,Wales,3,64,6.7,0,False,0,False,,11,False
+922462,328107,2024,32,World Cup - Qualification Europe,World,767,Wales,2,56,6.45,0,False,0,False,2,16,False
+922462,328107,2024,10,Friendlies,World,767,Wales,2,47,6.45,0,False,0,False,2,6,False
+922462,328107,2024,39,Premier League,England,40,Liverpool,0,0,,0,False,,False,,,False
+922462,328107,2024,45,FA Cup,England,40,Liverpool,0,0,7.6,0,False,0,False,5,29,False
+922563,327730,2024,39,Premier League,England,48,West Ham,15,662,6.7,0,False,0,False,1,322,False
+922563,327730,2024,702,Premier League 2 Division One,England,7203,West Ham United U21,7,561,,3,False,0,True,,,False
+922563,327730,2024,1039,Premier League International Cup,World,7203,West Ham United U21,4,292,,0,False,0,True,,,False
+922563,327730,2024,46,EFL Trophy,England,7203,West Ham United U21,3,266,6.87,0,False,1,False,1,169,False
+922563,327730,2024,45,FA Cup,England,48,West Ham,1,77,6.9,0,False,0,False,,21,False
+922563,327730,2024,1156,National League Cup,England,7203,West Ham United U21,1,65,,1,False,0,True,,,False
+922563,327730,2024,48,League Cup,England,48,West Ham,0,0,,0,False,,False,,,False
+922769,328105,2024,39,Premier League,England,34,Newcastle,26,324,6.62,1,False,0,False,2,190,False
+922769,328105,2024,45,FA Cup,England,34,Newcastle,3,236,7.53,1,False,0,False,1,179,False
+922769,328105,2024,702,Premier League 2 Division One,England,7199,Newcastle United U21,5,167,6.55,0,True,0,False,,98,False
+922769,328105,2024,1156,National League Cup,England,7199,Newcastle United U21,1,90,,0,False,0,True,,,False
+922769,328105,2024,48,League Cup,England,34,Newcastle,5,2,,0,True,0,False,,1,False
+922769,328105,2024,667,Friendlies Clubs,World,34,Newcastle,0,0,,0,False,,False,,,False
+923504,342654,2024,119,Superliga,Denmark,398,FC Nordsjaelland,31,2396,7.22,9,False,5,False,68,601,False
+923504,342654,2024,121,DBU Pokalen,Denmark,398,FC Nordsjaelland,31,2396,7.22,9,False,5,False,68,601,False
+923504,342654,2024,893,UEFA U19 Championship - Qualification,World,10342,Norway U19,6,377,,7,False,0,True,,,False
+923504,342654,2024,5,UEFA Nations League,World,1090,Norway,1,10,6.9,0,False,0,False,1,3,False
+923535,396407,2024,103,Eliteserien,Norway,325,Tromso,29,2032,6.88,1,False,0,False,20,791,False
+923535,396407,2024,893,UEFA U19 Championship - Qualification,World,10342,Norway U19,6,409,,1,False,0,True,,,False
+923535,396407,2024,848,UEFA Europa Conference League,World,325,Tromso,28,402,6.76,0,True,1,False,4,157,False
+923535,396407,2024,105,NM Cupen,Norway,325,Tromso,1,120,,0,False,0,True,,,False
+923757,329640,2024,62,Ligue 2,France,1304,Dunkerque,16,1440,6.88,0,False,0,False,,700,False
+923757,329640,2024,66,Coupe de France,France,1304,Dunkerque,6,540,7.3,0,False,0,False,,185,False
+923757,329640,2024,893,UEFA U19 Championship - Qualification,World,10334,France U19,1,90,,0,False,0,True,,,False
+923757,329640,2024,62,Ligue 2,France,1301,Rodez,,,,,False,,False,,,False
+923759,343351,2024,61,Ligue 1,France,93,Reims,36,2965,6.85,1,False,0,False,23,1085,False
+923759,343351,2024,66,Coupe de France,France,93,Reims,5,412,7.12,0,True,0,False,3,175,False
+923759,343351,2024,493,UEFA U19 Championship,World,10334,France U19,5,337,,1,False,0,True,,,False
+923759,343351,2024,893,UEFA U19 Championship - Qualification,World,10334,France U19,2,162,,0,False,0,True,,,False
+923759,343351,2024,469,National 3 - Group J,France,9235,Reims II,0,0,,0,False,,False,,,False
+923831,342970,2024,39,Premier League,England,33,Manchester United,21,1169,6.66,0,True,0,False,3,757,False
+923831,342970,2024,3,UEFA Europa League,World,33,Manchester United,9,642,7.12,1,False,1,False,4,401,False
+923831,342970,2024,45,FA Cup,England,33,Manchester United,3,159,6.67,0,True,0,False,,117,False
+923831,342970,2024,48,League Cup,England,33,Manchester United,1,90,6.2,0,True,0,False,,74,False
+923831,342970,2024,61,Ligue 1,France,79,Lille,0,0,,0,False,,False,,,False
+923832,343359,2024,61,Ligue 1,France,83,Nantes,22,1513,7.02,0,True,0,False,5,852,False
+923832,343359,2024,469,National 3 - Group J,France,9244,Nantes II,2,136,,0,False,0,True,,,False
+923832,343359,2024,66,Coupe de France,France,83,Nantes,3,60,6.9,0,True,0,True,,26,False
+923945,413065,2024,1003,Regionalliga - Relegation Round,Germany,9324,Augsburg II,12,961,,0,False,0,True,,,False
+923945,413065,2024,78,Bundesliga,Germany,170,FC Augsburg,20,281,6.66,0,True,0,False,,160,False
+923945,413065,2024,81,DFB Pokal,Germany,170,FC Augsburg,0,0,,0,False,,False,,,False
+924117,394734,2024,79,2. Bundesliga,Germany,171,1. FC Nürnberg,18,1586,6.87,1,False,0,False,13,871,False
+924117,394734,2024,78,Bundesliga,Germany,172,VfB Stuttgart,13,794,6.73,0,True,0,False,2,613,False
+924117,394734,2024,81,DFB Pokal,Germany,171,1. FC Nürnberg,2,210,6.8,0,False,0,False,1,96,False
+924117,394734,2024,81,DFB Pokal,Germany,172,VfB Stuttgart,2,210,6.8,0,True,0,False,1,96,False
+924117,394734,2024,886,UEFA U17 Championship - Qualification,World,17954,Germany U17,0,0,,0,False,,False,,,False
+924857,343558,2024,179,Premiership,Scotland,256,Motherwell,32,2803,7.28,2,False,8,False,31,1226,False
+924857,343558,2024,185,League Cup,Scotland,256,Motherwell,7,595,,2,False,0,True,,,False
+924857,343558,2024,893,UEFA U19 Championship - Qualification,World,10345,Scotland U19,1,90,,0,False,0,True,,,False
+924857,343558,2024,32,World Cup - Qualification Europe,World,1108,Scotland,2,13,6.2,0,False,0,False,,6,False
+924857,343558,2024,181,FA Cup,Scotland,256,Motherwell,0,0,,0,False,,False,,,False
+924857,343558,2024,886,UEFA U17 Championship - Qualification,World,17976,Scotland U17,0,0,,0,False,,False,,,False
+924857,343558,2024,5,UEFA Nations League,World,1108,Scotland,0,,,0,False,0,False,,,False
+925862,329409,2024,253,Major League Soccer,USA,1609,New England Revolution,29,1989,6.93,3,False,1,False,28,600,False
+925862,329409,2024,89,Eerste Divisie,Netherlands,411,Jong PSV U21,9,684,7.29,1,False,0,False,18,240,False
+925862,329409,2024,32,World Cup - Qualification Europe,World,1113,Bosnia & Herzegovina,7,508,7.24,1,False,1,False,8,162,False
+925862,329409,2024,16,CONCACAF Champions League,World,1609,New England Revolution,6,354,7.08,1,False,3,False,4,155,False
+925862,329409,2024,5,UEFA Nations League,World,1113,Bosnia & Herzegovina,6,192,6.62,0,False,1,False,1,46,False
+925862,329409,2024,772,Leagues Cup,World,1609,New England Revolution,2,136,6.9,0,False,0,False,1,11,False
+925862,329409,2024,88,Eredivisie,Netherlands,197,PSV Eindhoven,13,29,6.5,0,True,0,False,1,24,False
+925862,329409,2024,10,Friendlies,World,2384,USA,1,29,7.2,0,False,0,True,1,14,False
+925862,329409,2024,2,UEFA Champions League,World,197,PSV Eindhoven,2,10,6.9,0,True,0,False,,4,False
+925862,329409,2024,90,KNVB Beker,Netherlands,197,PSV Eindhoven,0,0,,0,False,,False,,,False
+925862,329409,2024,667,Friendlies Clubs,World,1609,New England Revolution,0,0,,0,False,,False,,,False
+925862,329409,2024,480,Olympics Men,World,17883,United States U23,0,0,,0,False,,False,,,False
+926309,557462,2024,987,U18 Premier League - Championship,England,15382,Manchester United U18,11,,,1,False,3,False,,,False
+926309,557462,2024,14,UEFA Youth League,World,7960,Manchester United U19,1,,,0,False,1,False,,,False
+926694,340154,2024,78,Bundesliga,Germany,173,RB Leipzig,32,1585,6.61,0,True,2,False,3,948,False
+926694,340154,2024,2,UEFA Champions League,World,173,RB Leipzig,8,351,6.64,0,True,0,False,,234,False
+926694,340154,2024,81,DFB Pokal,Germany,173,RB Leipzig,4,339,6.95,0,True,0,False,,236,False
+926694,340154,2024,10,Friendlies,World,1,Belgium,2,180,6.3,0,False,0,True,,45,False
+926694,340154,2024,5,UEFA Nations League,World,1,Belgium,2,86,6.8,0,False,0,False,,54,False
+926694,340154,2024,2,UEFA Champions League,World,530,Atletico Madrid,0,0,6.64,0,False,0,False,,234,False
+926694,340154,2024,140,La Liga,Spain,530,Atletico Madrid,0,0,,0,False,,False,,,False
+926694,340154,2024,667,Friendlies Clubs,World,530,Atletico Madrid,0,0,,0,False,,False,,,False
+926694,340154,2024,893,UEFA U19 Championship - Qualification,World,10327,Belgium U19,0,0,,0,False,,False,,,False
+926694,340154,2024,4,Euro Championship,World,1,Belgium,0,,,0,False,0,False,,,False
+926993,388872,2024,119,Superliga,Denmark,400,FC Copenhagen,29,2002,7.09,3,False,2,False,9,863,False
+926993,388872,2024,848,UEFA Europa Conference League,World,400,FC Copenhagen,16,920,6.87,3,False,0,False,10,384,False
+926993,388872,2024,32,World Cup - Qualification Europe,World,21,Denmark,8,505,7.08,1,False,2,False,5,179,False
+926993,388872,2024,893,UEFA U19 Championship - Qualification,World,10331,Denmark U19,5,364,,1,False,0,True,,,False
+926993,388872,2024,5,UEFA Nations League,World,21,Denmark,1,37,6.3,0,True,0,False,,8,False
+926993,388872,2024,493,UEFA U19 Championship,World,10331,Denmark U19,0,0,,0,False,,False,,,False
+926993,388872,2024,121,DBU Pokalen,Denmark,400,FC Copenhagen,7,,,0,False,0,False,,,False
+926993,388872,2024,10,Friendlies,World,10331,Denmark U19,3,,,0,False,0,False,,,False
+926993,388872,2024,,Euro U19 - Qualification,,10331,Denmark U19,5,,,1,False,0,False,,,False
+926993,388872,2024,886,UEFA U17 Championship - Qualification,World,17948,Denmark U17,3,,,0,False,1,False,,,False
+927353,406244,2024,1003,Regionalliga - Relegation Round,Germany,9363,Freiburg II,10,861,,1,False,0,True,,,False
+927353,406244,2024,78,Bundesliga,Germany,160,SC Freiburg,20,339,6.87,2,False,1,False,8,137,False
+927353,406244,2024,893,UEFA U19 Championship - Qualification,World,10350,Switzerland U19,6,235,,0,False,0,True,,,False
+927353,406244,2024,32,World Cup - Qualification Europe,World,15,Switzerland,6,198,7.05,2,False,0,False,6,92,False
+927353,406244,2024,81,DFB Pokal,Germany,160,SC Freiburg,0,0,,0,False,,False,,,False
+927353,406244,2024,488,U19 Bundesliga,Germany,10255,Freiburg U19,,,,,False,,False,,,False
+929090,340625,2024,119,Superliga,Denmark,397,FC Midtjylland,28,1698,6.96,11,False,3,False,53,375,False
+929090,340625,2024,121,DBU Pokalen,Denmark,397,FC Midtjylland,28,1698,6.96,11,False,3,False,53,375,False
+929090,340625,2024,2,UEFA Champions League,World,397,FC Midtjylland,6,414,7.28,3,False,3,False,9,79,False
+929090,340625,2024,3,UEFA Europa League,World,397,FC Midtjylland,6,224,6.65,1,False,0,False,5,40,False
+929090,340625,2024,10,Friendlies,World,1513,Guinea-Bissau,0,0,,0,False,,False,,,False
+929943,392254,2024,488,U19 Bundesliga,Germany,7886,Bayer Leverkusen U19,23,1961,,7,False,0,True,,,False
+929943,392254,2024,886,UEFA U17 Championship - Qualification,World,17954,Germany U17,6,524,,5,False,0,True,,,False
+929943,392254,2024,715,DFB Junioren Pokal,Germany,7886,Bayer Leverkusen U19,2,155,,0,False,0,True,,,False
+929943,392254,2024,2,UEFA Champions League,World,168,Bayer Leverkusen,6,14,6.3,0,True,0,False,,6,False
+929943,392254,2024,14,UEFA Youth League,World,7886,Bayer Leverkusen U19,6,14,6.3,0,True,0,False,,6,False
+929943,392254,2024,81,DFB Pokal,Germany,168,Bayer Leverkusen,3,3,,0,True,0,False,,5,False
+929943,392254,2024,78,Bundesliga,Germany,168,Bayer Leverkusen,0,0,,0,False,,False,,,False
+929994,395559,2024,488,U19 Bundesliga,Germany,7886,Bayer Leverkusen U19,24,1938,,13,False,0,True,,,False
+929994,395559,2024,886,UEFA U17 Championship - Qualification,World,17943,Bosnia-Herzegovina U17,6,502,,3,False,0,True,,,False
+929994,395559,2024,32,World Cup - Qualification Europe,World,1113,Bosnia & Herzegovina,7,362,7.33,1,False,2,False,9,117,False
+929994,395559,2024,715,DFB Junioren Pokal,Germany,7886,Bayer Leverkusen U19,2,184,,0,False,0,True,,,False
+929994,395559,2024,14,UEFA Youth League,World,7886,Bayer Leverkusen U19,4,52,6.52,0,True,0,False,1,26,False
+929994,395559,2024,78,Bundesliga,Germany,168,Bayer Leverkusen,0,0,,0,False,,False,,,False
+929994,395559,2024,81,DFB Pokal,Germany,168,Bayer Leverkusen,0,0,,0,False,,False,,,False
+929994,395559,2024,2,UEFA Champions League,World,168,Bayer Leverkusen,0,0,,0,False,,False,,,False
+931160,343792,2024,61,Ligue 1,France,94,Rennes,20,1129,7.06,1,False,0,False,11,620,False
+931160,343792,2024,469,National 3 - Group J,France,9249,Rennes II,8,567,,0,False,0,True,,,False
+931160,343792,2024,66,Coupe de France,France,94,Rennes,0,0,,0,False,,False,,,False
+932187,499380,2024,207,Super League,Switzerland,644,FC Luzern,0,0,,0,False,,False,,,False
+934527,383006,2024,135,Serie A,Italy,503,Torino,21,385,6.69,1,False,0,False,8,83,False
+934527,383006,2024,893,UEFA U19 Championship - Qualification,World,10380,Sweden U19,3,95,,0,False,0,True,,,False
+934527,383006,2024,705,Campionato Primavera - 1,Italy,24742,Torino U20,1,90,,0,False,0,True,,,False
+934527,383006,2024,137,Coppa Italia,Italy,503,Torino,1,29,7.3,0,False,0,False,2,8,False
+934878,451504,2024,135,Serie A,Italy,495,Genoa,33,787,6.64,1,False,1,False,6,151,False
+934878,451504,2024,705,Campionato Primavera - 1,Italy,24732,Genoa U20,1,90,,0,False,0,True,,,False
+934878,451504,2024,137,Coppa Italia,Italy,495,Genoa,1,5,6.3,0,False,0,False,1,2,False
+937955,386859,2024,140,La Liga,Spain,529,Barcelona,35,596,6.73,0,True,0,False,2,432,False
+937955,386859,2024,893,UEFA U19 Championship - Qualification,World,10349,Spain U19,3,224,,0,False,0,True,,,False
+937955,386859,2024,1006,Primera División RFEF - Play Offs,Spain,712,Barcelona B,1,72,,0,False,0,True,,,False
+937955,386859,2024,2,UEFA Champions League,World,529,Barcelona,14,48,6.8,0,True,0,False,1,38,False
+937955,386859,2024,143,Copa del Rey,Spain,529,Barcelona,3,11,6.7,0,True,0,False,,15,False
+937955,386859,2024,886,UEFA U17 Championship - Qualification,World,12520,Spain U17,0,0,,0,False,,False,,,False
+937955,386859,2024,886,UEFA U17 Championship - Qualification,World,,,0,0,,0,False,,False,,,False
+937958,386828,2024,140,La Liga,Spain,529,Barcelona,34,2771,7.79,9,False,13,False,95,1365,False
+937958,386828,2024,2,UEFA Champions League,World,529,Barcelona,13,1101,7.68,5,False,3,False,39,505,False
+937958,386828,2024,5,UEFA Nations League,World,9,Spain,5,611,7.84,3,False,1,False,15,248,False
+937958,386828,2024,4,Euro Championship,World,9,Spain,7,506,7.26,1,False,4,False,14,178,False
+937958,386828,2024,143,Copa del Rey,Spain,529,Barcelona,3,287,8.43,2,False,3,False,9,126,False
+937958,386828,2024,10,Friendlies,World,9,Spain,3,180,,0,False,0,True,,,False
+937958,386828,2024,32,World Cup - Qualification Europe,World,9,Spain,2,152,8.7,0,False,3,False,6,78,False
+937958,386828,2024,556,Super Cup,Spain,529,Barcelona,2,122,8.0,2,False,0,False,5,41,False
+937958,386828,2024,886,UEFA U17 Championship - Qualification,World,12520,Spain U17,0,0,,0,False,,False,,,False
+937958,386828,2024,886,UEFA U17 Championship - Qualification,World,,,0,0,,0,False,,False,,,False
+938158,392270,2024,848,UEFA Europa Conference League,World,49,Chelsea,9,408,7.26,6,False,0,False,20,72,False
+938158,392270,2024,893,UEFA U19 Championship - Qualification,World,10349,Spain U19,3,116,,0,False,0,True,,,False
+938158,392270,2024,45,FA Cup,England,49,Chelsea,1,90,6.7,0,False,0,False,1,9,False
+938158,392270,2024,39,Premier League,England,49,Chelsea,3,71,6.47,0,False,0,False,,16,False
+938158,392270,2024,48,League Cup,England,49,Chelsea,1,14,6.2,0,False,0,False,1,1,False
+938158,392270,2024,886,UEFA U17 Championship - Qualification,World,12520,Spain U17,0,0,,0,False,,False,,,False
+938158,392270,2024,886,UEFA U17 Championship - Qualification,World,,,0,0,,0,False,,False,,,False
+938158,392270,2024,140,La Liga,Spain,529,Barcelona,,,,,False,,False,,,False
+939964,369674,2024,78,Bundesliga,Germany,169,Eintracht Frankfurt,28,925,6.9,2,False,3,False,4,312,False
+939964,369674,2024,3,UEFA Europa League,World,169,Eintracht Frankfurt,12,400,6.76,1,False,1,False,5,124,False
+939964,369674,2024,493,UEFA U19 Championship,World,10334,France U19,5,207,,1,False,0,True,,,False
+939964,369674,2024,893,UEFA U19 Championship - Qualification,World,10334,France U19,2,78,,0,False,0,True,,,False
+939964,369674,2024,81,DFB Pokal,Germany,169,Eintracht Frankfurt,0,0,,0,False,,False,,,False
+943837,340279,2024,140,La Liga,Spain,543,Real Betis,22,1237,6.67,4,False,0,False,31,188,False
+943837,340279,2024,848,UEFA Europa Conference League,World,543,Real Betis,8,290,6.56,0,True,0,False,8,47,False
+943837,340279,2024,143,Copa del Rey,Spain,543,Real Betis,4,213,6.85,3,False,0,False,18,29,False
+943837,340279,2024,140,La Liga,Spain,529,Barcelona,0,0,6.67,0,False,0,False,31,188,False
+943837,340279,2024,606,Paranaense - 1,Brazil,134,Atletico Paranaense,,,,,False,,False,,,False
+944570,339872,2024,974,Serie C - Supercoppa Lega Finals,Italy,1715,Juventus U23,10,743,,4,False,0,True,,,False
+944570,339872,2024,893,UEFA U19 Championship - Qualification,World,10374,Montenegro U19,3,270,,2,False,0,True,,,False
+944570,339872,2024,32,World Cup - Qualification Europe,World,1109,Montenegro,4,180,6.65,1,False,0,False,4,65,False
+944570,339872,2024,135,Serie A,Italy,496,Juventus,22,50,6.52,0,True,0,False,1,20,False
+944570,339872,2024,2,UEFA Champions League,World,496,Juventus,6,22,6.3,0,True,0,False,,9,False
+944570,339872,2024,137,Coppa Italia,Italy,496,Juventus,1,9,6.7,0,False,0,False,,5,False
+944570,339872,2024,667,Friendlies Clubs,World,579,Buducnost Podgorica,0,0,,0,False,,False,,,False
+944570,339872,2024,886,UEFA U17 Championship - Qualification,World,17966,Montenegro U17,0,0,,0,False,,False,,,False
+944570,339872,2024,355,First League,Montenegro,579,Buducnost Podgorica,,,,,False,,False,,,False
+945021,338735,2024,144,Jupiler Pro League,Belgium,1393,Union St. Gilloise,36,2140,7.2,2,False,4,False,24,813,False
+945021,338735,2024,147,Cup,Belgium,1393,Union St. Gilloise,36,2140,7.2,2,False,4,False,24,813,False
+945021,338735,2024,3,UEFA Europa League,World,1393,Union St. Gilloise,9,661,6.82,0,True,0,False,7,293,False
+945021,338735,2024,32,World Cup - Qualification Europe,World,1116,Israel,6,281,6.53,0,False,0,False,4,74,False
+945021,338735,2024,5,UEFA Nations League,World,1116,Israel,5,203,6.74,0,False,0,False,2,52,False
+945021,338735,2024,2,UEFA Champions League,World,1393,Union St. Gilloise,0,0,,0,False,,False,,,False
+945021,338735,2024,893,UEFA U19 Championship - Qualification,World,10366,Israel U19,0,0,,0,False,,False,,,False
+945021,338735,2024,10,Friendlies,World,1116,Israel,0,0,,0,False,,False,,,False
+946883,341700,2024,94,Primeira Liga,Portugal,228,Sporting CP,18,970,6.79,3,False,0,False,8,410,False
+946883,341700,2024,2,UEFA Champions League,World,228,Sporting CP,3,239,6.7,0,True,0,False,1,75,False
+946883,341700,2024,893,UEFA U19 Championship - Qualification,World,10349,Spain U19,0,0,,0,False,,False,,,False
+946883,341700,2024,97,Taça da Liga,Portugal,228,Sporting CP,3,,,0,False,0,False,,,False
+946883,341700,2024,96,Taça de Portugal,Portugal,228,Sporting CP,7,,,0,False,0,False,,,False
+946883,341700,2024,550,Super Cup,Portugal,228,Sporting CP,1,,,0,False,0,False,,,False
+947360,333137,2024,61,Ligue 1,France,91,Monaco,25,400,6.55,0,True,1,False,2,155,False
+947360,333137,2024,914,Tournoi Maurice Revello,World,10287,France U20,4,263,,0,False,0,True,,,False
+947360,333137,2024,66,Coupe de France,France,91,Monaco,1,71,6.9,0,True,0,False,,31,False
+947360,333137,2024,2,UEFA Champions League,World,91,Monaco,10,20,6.25,0,True,0,False,,10,False
+947411,339201,2024,40,Championship,England,746,Sunderland,45,3180,6.86,4,False,1,False,33,1033,False
+947411,339201,2024,886,UEFA U17 Championship - Qualification,World,17949,England U17,3,205,,1,False,0,True,,,False
+947411,339201,2024,886,UEFA U17 Championship - Qualification,World,,,3,205,,1,False,0,True,,,False
+947411,339201,2024,921,UEFA U17 Championship,World,17949,England U17,3,179,,0,False,0,True,,,False
+947411,339201,2024,921,UEFA U17 Championship,World,,,3,179,,0,False,0,True,,,False
+947411,339201,2024,48,League Cup,England,746,Sunderland,1,70,7.0,0,False,0,False,,32,False
+947411,339201,2024,45,FA Cup,England,746,Sunderland,1,60,6.0,0,False,0,False,,12,False
+948272,386306,2024,1006,Primera División RFEF - Play Offs,Spain,9575,Real Madrid II,1,9,,0,False,0,True,,,False
+948272,386306,2024,140,La Liga,Spain,541,Real Madrid,0,0,,0,False,,False,,,False
+948272,386306,2024,893,UEFA U19 Championship - Qualification,World,10349,Spain U19,0,0,,0,False,,False,,,False
+950091,343311,2024,79,2. Bundesliga,Germany,171,1. FC Nürnberg,17,1192,7.0,10,False,2,False,54,257,False
+950091,343311,2024,893,UEFA U19 Championship - Qualification,World,10364,Greece U19,2,152,,1,False,0,True,,,False
+950091,343311,2024,81,DFB Pokal,Germany,171,1. FC Nürnberg,1,70,6.7,0,False,0,False,2,14,False
+950091,343311,2024,886,UEFA U17 Championship - Qualification,World,17956,Greece U17,0,0,,0,False,,False,,,False
+950393,424277,2024,71,Serie A,Brazil,130,Gremio,0,0,,0,False,,False,,,False
+950393,424277,2024,73,Copa Do Brasil,Brazil,130,Gremio,0,0,,0,False,,False,,,False
+950393,424277,2024,13,CONMEBOL Libertadores,World,130,Gremio,0,0,,0,False,,False,,,False
+950393,424277,2024,477,Gaúcho - 1,Brazil,130,Gremio,,,,,False,,False,,,False
+951579,334914,2024,61,Ligue 1,France,80,Lyon,26,965,6.74,0,True,0,False,2,438,False
+951579,334914,2024,493,UEFA U19 Championship,World,10334,France U19,5,441,,0,False,0,True,,,False
+951579,334914,2024,893,UEFA U19 Championship - Qualification,World,10334,France U19,4,360,,0,False,0,True,,,False
+951579,334914,2024,3,UEFA Europa League,World,80,Lyon,12,155,6.85,0,True,0,False,,65,False
+951579,334914,2024,469,National 3 - Group J,France,9256,Olympique Lyonnais II,0,0,,0,False,,False,,,False
+951579,334914,2024,937,Emirates Cup,World,80,Lyon,0,0,,0,False,,False,,,False
+951579,334914,2024,66,Coupe de France,France,80,Lyon,1,,,0,True,0,True,,,False
+955281,389322,2024,61,Ligue 1,France,93,Reims,33,1174,6.53,0,True,2,False,2,526,False
+955281,389322,2024,66,Coupe de France,France,93,Reims,5,189,6.77,0,True,0,False,,68,False
+955281,389322,2024,886,UEFA U17 Championship - Qualification,World,26053,France U17	W,0,0,,0,False,,False,,,False
+955281,389322,2024,469,National 3 - Group J,France,9235,Reims II,0,0,,0,False,,False,,,False
+955281,389322,2024,886,UEFA U17 Championship - Qualification,World,12507,France U17,0,0,,0,False,,False,,,False
+955356,412711,2024,493,UEFA U19 Championship,World,10334,France U19,5,247,,2,False,0,True,,,False
+955356,412711,2024,1039,Premier League International Cup,World,22419,Monaco U21,2,166,,0,False,0,True,,,False
+955356,412711,2024,61,Ligue 1,France,91,Monaco,7,96,6.27,0,True,0,False,,29,False
+955356,412711,2024,886,UEFA U17 Championship - Qualification,World,26053,France U17	W,0,0,,0,False,,False,,,False
+955356,412711,2024,2,UEFA Champions League,World,91,Monaco,0,0,,0,False,,False,,,False
+955356,412711,2024,886,UEFA U17 Championship - Qualification,World,12507,France U17,0,0,,0,False,,False,,,False
+955356,412711,2024,66,Coupe de France,France,91,Monaco,1,,,0,True,0,True,,,False
+955356,412711,2024,14,UEFA Youth League,World,7963,Monaco  U19,1,,,0,True,0,True,,,False
+955448,383665,2024,62,Ligue 2,France,88,Caen,19,979,6.73,2,False,2,False,19,307,False
+955448,383665,2024,78,Bundesliga,Germany,173,RB Leipzig,14,153,6.66,0,True,1,False,3,48,False
+955448,383665,2024,493,UEFA U19 Championship,World,10334,France U19,2,125,,0,False,0,True,,,False
+955448,383665,2024,81,DFB Pokal,Germany,173,RB Leipzig,2,10,6.3,0,True,0,False,,6,False
+955448,383665,2024,66,Coupe de France,France,88,Caen,2,10,6.3,0,True,0,False,,6,False
+955448,383665,2024,886,UEFA U17 Championship - Qualification,World,26053,France U17	W,0,0,,0,False,,False,,,False
+955448,383665,2024,469,National 3 - Group J,France,9955,Caen II,0,0,,0,False,,False,,,False
+955448,383665,2024,886,UEFA U17 Championship - Qualification,World,12507,France U17,0,0,,0,False,,False,,,False
+956920,338014,2024,207,Super League,Switzerland,1013,Grasshoppers,19,1181,6.84,1,False,3,False,23,300,False
+956920,338014,2024,78,Bundesliga,Germany,157,Bayern München,0,0,,0,False,,False,,,False
+956920,338014,2024,81,DFB Pokal,Germany,157,Bayern München,0,0,,0,False,,False,,,False
+956920,338014,2024,2,UEFA Champions League,World,157,Bayern München,0,0,,0,False,,False,,,False
+956920,338014,2024,1003,Regionalliga - Relegation Round,Germany,4674,Bayern München II,3,,,4,False,0,False,,,False
+956920,338014,2024,14,UEFA Youth League,World,7887,Bayern München U19,3,,,1,False,0,False,,,False
+957241,370475,2024,89,Eerste Divisie,Netherlands,418,Jong AZ,26,2205,6.96,3,False,8,False,10,1090,False
+957241,370475,2024,14,UEFA Youth League,World,16384,AZ U19,5,450,,0,False,0,True,,,False
+957241,370475,2024,88,Eredivisie,Netherlands,201,AZ Alkmaar,2,92,6.7,0,False,0,False,,49,False
+957241,370475,2024,90,KNVB Beker,Netherlands,201,AZ Alkmaar,1,15,,0,False,0,True,,,False
+957241,370475,2024,3,UEFA Europa League,World,201,AZ Alkmaar,0,0,,0,False,,False,,,False
+957241,370475,2024,886,UEFA U17 Championship - Qualification,World,12514,Netherlands U17,0,0,,0,False,,False,,,False
+958937,400509,2024,550,Super Cup,Portugal,228,Sporting CP,14,400,6.77,1,False,0,False,1,243,False
+958937,400509,2024,94,Primeira Liga,Portugal,228,Sporting CP,9,400,6.77,1,False,0,False,1,243,False
+958937,400509,2024,2,UEFA Champions League,World,228,Sporting CP,5,234,6.9,0,True,1,False,2,135,False
+958937,400509,2024,1039,Premier League International Cup,World,24753,Sporting CP U21,0,0,,0,False,,False,,,False
+958937,400509,2024,865,Liga 3,Portugal,761,Sporting CP B,9,,,2,False,0,False,,,False
+958937,400509,2024,97,Taça da Liga,Portugal,228,Sporting CP,2,,,0,False,0,False,,,False
+958937,400509,2024,96,Taça de Portugal,Portugal,228,Sporting CP,2,,,0,False,0,False,,,False
+958937,400509,2024,14,UEFA Youth League,World,7997,Sporting CP U19,3,,,0,False,1,False,,,False
+958937,400509,2024,10,Friendlies,World,10343,Portugal U19,5,,,2,False,0,False,,,False
+958937,400509,2024,921,UEFA U17 Championship,World,17971,Portugal U17,6,,,0,False,0,False,,,False
+958937,400509,2024,10,Friendlies,World,17971,Portugal U17,3,,,0,False,0,False,,,False
+958937,400509,2024,886,UEFA U17 Championship - Qualification,World,17971,Portugal U17,6,,,1,False,0,False,,,False
+960455,444437,2024,219,2. Liga,Austria,1400,FC Liefering,8,584,,0,False,0,True,,,False
+960455,444437,2024,921,UEFA U17 Championship,World,17939,Austria U17,4,360,,1,False,0,True,,,False
+960455,444437,2024,886,UEFA U17 Championship - Qualification,World,17939,Austria U17,3,217,,0,False,0,True,,,False
+960455,444437,2024,218,Bundesliga,Austria,571,Red Bull Salzburg,,,,,False,,False,,,False
+960455,444437,2024,14,UEFA Youth League,World,7928,Salzburg U19,,,,,False,,False,,,False
+960463,451425,2024,219,2. Liga,Austria,8251,Sturm Graz II,20,1575,,3,False,0,True,,,False
+960463,451425,2024,921,UEFA U17 Championship,World,17939,Austria U17,4,287,,0,False,0,True,,,False
+960463,451425,2024,886,UEFA U17 Championship - Qualification,World,17939,Austria U17,3,135,,0,False,0,True,,,False
+960463,451425,2024,218,Bundesliga,Austria,637,Sturm Graz,7,62,6.57,0,True,0,False,1,19,False
+960463,451425,2024,14,UEFA Youth League,World,24988,Sturm Graz U19,2,22,6.5,0,True,0,False,1,2,False
+960463,451425,2024,2,UEFA Champions League,World,637,Sturm Graz,0,0,,0,False,,False,,,False
+961297,341371,2024,141,Segunda División,Spain,797,Elche,40,846,6.72,1,False,2,False,8,345,False
+961297,341371,2024,143,Copa del Rey,Spain,797,Elche,2,154,7.55,1,False,0,False,2,52,False
+962110,396623,2024,140,La Liga,Spain,529,Barcelona,37,2620,6.96,0,True,3,False,6,2594,False
+962110,396623,2024,2,UEFA Champions League,World,529,Barcelona,13,981,6.58,0,True,1,False,2,858,False
+962110,396623,2024,32,World Cup - Qualification Europe,World,9,Spain,4,315,7.23,0,False,0,False,1,379,False
+962110,396623,2024,143,Copa del Rey,Spain,529,Barcelona,4,283,6.9,0,True,0,False,,263,False
+962110,396623,2024,556,Super Cup,Spain,529,Barcelona,2,180,6.8,0,True,0,False,,113,False
+962110,396623,2024,480,Olympics Men,World,10182,Spain U23,4,139,6.63,0,True,0,False,,115,False
+962110,396623,2024,5,UEFA Nations League,World,9,Spain,3,139,6.63,0,False,0,False,,115,False
+962110,396623,2024,10,Friendlies,World,9,Spain,3,62,,0,False,0,True,,,False
+962110,396623,2024,886,UEFA U17 Championship - Qualification,World,12520,Spain U17,0,0,,0,False,,False,,,False
+962110,396623,2024,886,UEFA U17 Championship - Qualification,World,,,0,0,,0,False,,False,,,False
+964087,359100,2024,705,Campionato Primavera - 1,Italy,24733,Hellas Verona U20,8,658,,1,False,0,True,,,False
+964087,359100,2024,893,UEFA U19 Championship - Qualification,World,10338,Italy U19,2,46,,0,False,0,True,,,False
+964087,359100,2024,135,Serie A,Italy,504,Hellas Verona,35,12,6.9,0,True,0,False,2,8,False
+964087,359100,2024,137,Coppa Italia,Italy,504,Hellas Verona,0,0,,0,False,,False,,,False
+964426,392514,2024,197,Super League 1,Greece,553,Olympiakos Piraeus,15,801,6.91,1,False,2,False,10,427,False
+964426,392514,2024,3,UEFA Europa League,World,553,Olympiakos Piraeus,10,642,7.1,0,True,3,False,6,317,False
+964426,392514,2024,199,Cup,Greece,553,Olympiakos Piraeus,4,204,,1,False,0,True,,,False
+964426,392514,2024,32,World Cup - Qualification Europe,World,1117,Greece,3,132,6.63,0,False,0,False,3,56,False
+964426,392514,2024,893,UEFA U19 Championship - Qualification,World,10364,Greece U19,3,123,,0,False,0,True,,,False
+964426,392514,2024,5,UEFA Nations League,World,1117,Greece,2,84,6.7,0,False,0,False,2,36,False
+964426,392514,2024,886,UEFA U17 Championship - Qualification,World,17956,Greece U17,0,0,,0,False,,False,,,False
+967346,349799,2024,40,Championship,England,746,Sunderland,40,2451,6.77,10,False,5,False,47,260,False
+967346,349799,2024,45,FA Cup,England,746,Sunderland,1,111,6.3,0,False,0,False,2,27,False
+967346,349799,2024,48,League Cup,England,746,Sunderland,0,0,,0,False,,False,,,False
+971570,377122,2024,1098,Paulista Série B,Brazil,10171,Brazil  U23,7,511,,2,False,0,True,,,False
+971570,377122,2024,475,Paulista - A1,Brazil,121,Palmeiras,6,473,7.48,2,False,0,True,11,131,False
+971570,377122,2024,71,Serie A,Brazil,121,Palmeiras,6,456,6.72,0,True,0,False,11,96,False
+971570,377122,2024,140,La Liga,Spain,541,Real Madrid,37,402,6.6,1,False,0,False,19,72,False
+971570,377122,2024,13,CONMEBOL Libertadores,World,121,Palmeiras,5,297,7.1,2,False,1,False,3,41,False
+971570,377122,2024,143,Copa del Rey,Spain,541,Real Madrid,4,206,7.5,3,False,0,False,12,63,False
+971570,377122,2024,73,Copa Do Brasil,Brazil,121,Palmeiras,2,153,7.2,0,True,0,False,3,35,False
+971570,377122,2024,2,UEFA Champions League,World,541,Real Madrid,14,134,6.78,1,False,0,False,7,33,False
+971570,377122,2024,9,Copa America,World,6,Brazil,4,130,6.32,0,True,0,False,1,9,False
+971570,377122,2024,1060,CONMEBOL - Pre-Olympic Tournament,World,10171,Brazil  U23,4,130,6.32,0,True,0,False,1,9,False
+971570,377122,2024,10,Friendlies,World,6,Brazil,4,117,7.17,3,False,0,False,7,13,False
+971570,377122,2024,531,UEFA Super Cup,World,541,Real Madrid,0,0,,0,False,,False,,,False
+971570,377122,2024,1168,FIFA Intercontinental Cup,World,541,Real Madrid,0,0,,0,False,,False,,,False
+973085,356041,2024,39,Premier League,England,51,Brighton,36,2670,6.98,3,False,1,False,26,1300,False
+973085,356041,2024,45,FA Cup,England,51,Brighton,4,354,6.58,0,True,0,False,3,157,False
+973085,356041,2024,48,League Cup,England,51,Brighton,3,153,7.8,1,False,1,False,1,69,False
+974982,354753,2024,94,Primeira Liga,Portugal,228,Sporting CP,31,2526,7.07,2,False,0,False,29,2124,False
+974982,354753,2024,2,UEFA Champions League,World,228,Sporting CP,9,752,6.66,0,True,0,False,1,498,False
+974982,354753,2024,97,Taça da Liga,Portugal,228,Sporting CP,2,,,0,False,0,False,,,False
+974982,354753,2024,96,Taça de Portugal,Portugal,228,Sporting CP,3,,,0,False,0,False,,,False
+974982,354753,2024,550,Super Cup,Portugal,228,Sporting CP,1,,,0,False,0,False,,,False
+974982,354753,2024,10,Friendlies,World,1501,Ivory Coast,2,,,1,False,0,False,,,False
+981196,375974,2024,144,Jupiler Pro League,Belgium,569,Club Brugge KV,26,1732,6.93,2,False,0,False,4,1096,False
+981196,375974,2024,147,Cup,Belgium,569,Club Brugge KV,20,1680,6.98,1,False,3,False,2,1059,False
+981196,375974,2024,2,UEFA Champions League,World,569,Club Brugge KV,10,767,6.82,0,True,0,False,,380,False
+981196,375974,2024,893,UEFA U19 Championship - Qualification,World,10327,Belgium U19,6,168,,0,False,0,True,,,False
+981196,375974,2024,32,World Cup - Qualification Europe,World,1,Belgium,2,89,7.3,0,False,0,False,1,64,False
+981196,375974,2024,667,Friendlies Clubs,World,569,Club Brugge KV,0,0,,0,False,,False,,,False
+981196,375974,2024,5,UEFA Nations League,World,1,Belgium,0,0,,0,False,,False,,,False
+983677,408853,2024,88,Eredivisie,Netherlands,206,Heracles,15,1318,,1,False,0,True,,,False
+983677,408853,2024,90,KNVB Beker,Netherlands,206,Heracles,2,210,,1,False,0,True,,,False
+983677,408853,2024,2,UEFA Champions League,World,415,Twente,2,29,7.3,0,True,1,False,,15,False
+983677,408853,2024,90,KNVB Beker,Netherlands,415,Twente,1,9,,0,False,0,True,,,False
+983677,408853,2024,88,Eredivisie,Netherlands,415,Twente,0,0,,0,False,,False,,,False
+983677,408853,2024,3,UEFA Europa League,World,415,Twente,0,0,,0,False,,False,,,False
+983677,408853,2024,886,UEFA U17 Championship - Qualification,World,12514,Netherlands U17,0,0,,0,False,,False,,,False
+983989,311334,2024,39,Premier League,England,46,Leicester,31,1515,6.83,5,False,2,False,27,515,False
+983989,311334,2024,48,League Cup,England,46,Leicester,2,97,6.3,0,False,0,False,4,44,False
+983989,311334,2024,45,FA Cup,England,46,Leicester,2,90,7.3,1,False,1,False,1,36,False
+983989,311334,2024,10,Friendlies,World,26,Argentina,1,25,6.7,0,False,0,True,,21,False
+983989,311334,2024,39,Premier League,England,51,Brighton,0,0,6.83,0,False,2,False,27,515,False
+983989,311334,2024,45,FA Cup,England,51,Brighton,0,0,7.3,0,False,1,False,1,36,False
+984964,437093,2024,136,Serie B,Italy,863,Juve Stabia,27,1990,7.08,2,False,2,False,11,422,False
+984964,437093,2024,135,Serie A,Italy,502,Fiorentina,0,0,,0,False,,False,,,False
+984964,437093,2024,137,Coppa Italia,Italy,502,Fiorentina,0,0,,0,False,,False,,,False
+984964,437093,2024,848,UEFA Europa Conference League,World,502,Fiorentina,0,0,,0,False,,False,,,False
+985806,355994,2024,909,MLS Next Pro,USA,4026,Orlando City II,27,2332,,8,False,0,True,,,False
+985806,355994,2024,253,Major League Soccer,USA,1598,Orlando City SC,2,7,,0,False,0,False,1,1,False
+985806,355994,2024,772,Leagues Cup,World,1598,Orlando City SC,1,6,,0,False,0,False,,2,False
+985806,355994,2024,16,CONCACAF Champions League,World,1598,Orlando City SC,0,0,,0,False,,False,,,False
+985806,355994,2024,667,Friendlies Clubs,World,1598,Orlando City SC,0,0,,0,False,,False,,,False
+986288,421875,2024,61,Ligue 1,France,77,Angers,7,322,6.4,0,True,0,False,4,57,False
+986288,421875,2024,469,National 3 - Group J,France,9236,Angers SCO II,0,0,,0,False,,False,,,False
+986288,421875,2024,66,Coupe de France,France,77,Angers,0,0,,0,False,,False,,,False
+986291,394950,2024,355,First League,Montenegro,579,Buducnost Podgorica,18,1487,,2,False,0,True,,,False
+986291,394950,2024,893,UEFA U19 Championship - Qualification,World,10374,Montenegro U19,5,440,,0,False,0,True,,,False
+986291,394950,2024,848,UEFA Europa Conference League,World,579,Buducnost Podgorica,4,359,,0,False,0,True,,,False
+986291,394950,2024,32,World Cup - Qualification Europe,World,1109,Montenegro,4,299,6.35,0,False,0,False,4,101,False
+986291,394950,2024,14,UEFA Youth League,World,24972,Budućnost U19,2,98,,0,False,0,True,,,False
+986291,394950,2024,723,Cup,Montenegro,579,Buducnost Podgorica,1,90,,0,False,0,True,,,False
+986291,394950,2024,886,UEFA U17 Championship - Qualification,World,17966,Montenegro U17,0,0,,0,False,,False,,,False
+987366,453706,2024,89,Eerste Divisie,Netherlands,425,Jong Ajax,16,918,7.02,0,True,0,False,7,673,False
+987366,453706,2024,886,UEFA U17 Championship - Qualification,World,12514,Netherlands U17,2,126,,0,False,0,True,,,False
+987366,453706,2024,1039,Premier League International Cup,World,24748,Ajax U21,1,90,,0,False,0,True,,,False
+987366,453706,2024,88,Eredivisie,Netherlands,194,Ajax,0,0,,0,False,,False,,,False
+987366,453706,2024,90,KNVB Beker,Netherlands,194,Ajax,0,0,,0,False,,False,,,False
+987366,453706,2024,3,UEFA Europa League,World,194,Ajax,0,0,,0,False,,False,,,False
+987366,453706,2024,667,Friendlies Clubs,World,194,Ajax,0,0,,0,False,,False,,,False
+988964,410396,2024,705,Campionato Primavera - 1,Italy,24737,Milan U20,21,1437,,4,False,0,True,,,False
+988964,410396,2024,886,UEFA U17 Championship - Qualification,World,12510,Italy U17,6,418,,2,False,0,True,,,False
+988964,410396,2024,974,Serie C - Supercoppa Lega Finals,Italy,24205,Milan II,8,415,,0,False,0,True,,,False
+988964,410396,2024,921,UEFA U17 Championship,World,12510,Italy U17,6,404,,2,False,0,True,,,False
+988964,410396,2024,135,Serie A,Italy,489,AC Milan,5,62,6.9,0,True,0,False,2,29,False
+988964,410396,2024,14,UEFA Youth League,World,15670,Milan U19,5,62,6.9,0,True,0,False,2,29,False
+988964,410396,2024,137,Coppa Italia,Italy,489,AC Milan,0,0,,0,False,,False,,,False
+988964,410396,2024,2,UEFA Champions League,World,489,AC Milan,0,0,,0,False,,False,,,False
+989112,412719,2024,287,Prva Liga,Serbia,4252,Grafičar,9,810,,0,False,0,True,,,False
+989112,412719,2024,286,Super Liga,Serbia,598,FK Crvena Zvezda,7,434,6.83,0,True,0,False,4,251,False
+989112,412719,2024,921,UEFA U17 Championship,World,17977,Serbia U17,4,360,,0,False,0,True,,,False
+989112,412719,2024,886,UEFA U17 Championship - Qualification,World,17977,Serbia U17,3,270,,1,False,0,True,,,False
+989112,412719,2024,732,Cup,Serbia,598,FK Crvena Zvezda,2,180,,0,False,0,True,,,False
+989112,412719,2024,14,UEFA Youth League,World,7894,Crvena Zvezda U19,2,180,7.05,0,True,0,False,2,90,False
+989112,412719,2024,32,World Cup - Qualification Europe,World,14,Serbia,2,135,7.2,0,False,0,False,,78,False
+989112,412719,2024,732,Cup,Serbia,4252,Grafičar,0,0,,0,False,,False,,,False
+989112,412719,2024,2,UEFA Champions League,World,598,FK Crvena Zvezda,0,0,,0,False,,False,,,False
+990148,404891,2024,144,Jupiler Pro League,Belgium,742,Genk,39,1656,6.94,3,False,2,False,33,711,False
+990148,404891,2024,147,Cup,Belgium,742,Genk,15,1095,7.07,5,False,4,False,28,383,False
+990148,404891,2024,32,World Cup - Qualification Europe,World,1117,Greece,6,314,7.17,2,False,1,False,5,121,False
+990148,404891,2024,886,UEFA U17 Championship - Qualification,World,17942,Belgium U17,2,179,,0,False,0,True,,,False
+990148,404891,2024,5,UEFA Nations League,World,1117,Greece,2,118,7.35,1,False,0,False,5,35,False
+990148,404891,2024,667,Friendlies Clubs,World,742,Genk,0,0,,0,False,,False,,,False
+991487,358166,2024,61,Ligue 1,France,95,Strasbourg,23,480,6.65,1,False,1,False,3,183,False
+991487,358166,2024,66,Coupe de France,France,95,Strasbourg,23,480,6.65,1,False,1,False,3,183,False
+991487,358166,2024,469,National 3 - Group J,France,9944,Strasbourg II,4,360,,1,False,0,True,,,False
+994389,394180,2024,1003,Regionalliga - Relegation Round,Germany,,,25,1225,,3,False,0,True,,,False
+994389,394180,2024,488,U19 Bundesliga,Germany,10249,Borussia M'bach U19,9,712,,8,False,0,True,,,False
+994389,394180,2024,715,DFB Junioren Pokal,Germany,10249,Borussia M'bach U19,2,206,,2,False,0,True,,,False
+994389,394180,2024,1039,Premier League International Cup,World,9368,Borussia M'gladbach II,3,101,,1,False,0,True,,,False
+994536,414385,2024,128,Liga Profesional Argentina,Argentina,435,River Plate,30,1708,7.24,3,False,6,False,44,854,False
+994536,414385,2024,13,CONMEBOL Libertadores,World,435,River Plate,10,546,7.14,1,False,0,False,14,247,False
+994536,414385,2024,1098,Paulista Série B,Brazil,10187,Argentina U23,6,241,,0,False,0,True,,,False
+994536,414385,2024,45,FA Cup,England,50,Manchester City,1,14,7.0,0,True,0,False,2,8,False
+994536,414385,2024,39,Premier League,England,50,Manchester City,1,11,6.2,0,True,0,False,,3,False
+994536,414385,2024,130,Copa Argentina,Argentina,435,River Plate,0,0,,0,False,,False,,,False
+994536,414385,2024,667,Friendlies Clubs,World,435,River Plate,0,0,,0,False,,False,,,False
+994536,414385,2024,480,Olympics Men,World,10187,Argentina U23,1,,,0,True,0,True,,,False
+994536,414385,2024,1060,CONMEBOL - Pre-Olympic Tournament,World,10187,Argentina U23,1,,,0,True,0,True,,,False
+997903,359390,2024,88,Eredivisie,Netherlands,209,Feyenoord,33,1983,7.15,2,False,6,False,7,1053,False
+997903,359390,2024,893,UEFA U19 Championship - Qualification,World,10340,Netherlands U19,4,360,,0,False,0,True,,,False
+997903,359390,2024,2,UEFA Champions League,World,209,Feyenoord,3,244,6.97,0,True,0,False,,105,False
+997903,359390,2024,14,UEFA Youth League,World,7981,Feyenoord U19,3,244,6.97,0,True,0,False,,105,False
+997903,359390,2024,90,KNVB Beker,Netherlands,209,Feyenoord,1,90,9.3,1,False,1,False,2,54,False
+997903,359390,2024,667,Friendlies Clubs,World,209,Feyenoord,0,0,,0,False,,False,,,False
+997947,360306,2024,11,CONMEBOL Sudamericana,World,135,Cruzeiro,0,0,,0,False,,False,,,False
+997947,360306,2024,71,Serie A,Brazil,135,Cruzeiro,,,,,False,,False,,,False
+1001305,400679,2024,345,Czech Liga,Czech-Republic,3716,Karviná,13,819,6.94,0,False,0,False,5,257,False
+1001305,400679,2024,345,Czech Liga,Czech-Republic,560,Slavia Praha,15,682,6.94,1,False,0,False,5,257,False
+1001305,400679,2024,347,Cup,Czech-Republic,560,Slavia Praha,2,164,,0,False,0,True,,,False
+1004301,367636,2024,62,Ligue 2,France,99,Clermont Foot,17,1460,7.1,2,False,1,False,7,1076,False
+1004301,367636,2024,893,UEFA U19 Championship - Qualification,World,10334,France U19,5,450,,1,False,0,True,,,False
+1004301,367636,2024,493,UEFA U19 Championship,World,10334,France U19,5,406,,1,False,0,True,,,False
+1004301,367636,2024,66,Coupe de France,France,99,Clermont Foot,1,90,,0,False,0,True,,,False
+1004301,367636,2024,61,Ligue 1,France,94,Rennes,0,0,7.15,0,False,1,False,8,490,False
+1004708,366735,2024,848,UEFA Europa Conference League,World,49,Chelsea,10,585,7.03,0,True,0,False,3,567,False
+1004708,366735,2024,39,Premier League,England,49,Chelsea,23,181,6.32,0,True,0,False,2,123,False
+1004708,366735,2024,702,Premier League 2 Division One,England,7192,Chelsea U21,4,90,7.2,0,True,0,False,,93,False
+1004708,366735,2024,871,Premier League Cup,England,7192,Chelsea U21,1,90,,0,False,0,True,,,False
+1004708,366735,2024,48,League Cup,England,49,Chelsea,1,27,6.7,0,True,0,False,,21,False
+1004708,366735,2024,45,FA Cup,England,49,Chelsea,0,0,,0,False,,False,,,False
+1004708,366735,2024,46,EFL Trophy,England,7192,Chelsea U21,0,0,,0,False,,False,,,False
+1004708,366735,2024,1039,Premier League International Cup,World,7192,Chelsea U21,0,0,,0,False,,False,,,False
+1004834,395040,2024,61,Ligue 1,France,91,Monaco,28,722,6.63,3,False,2,False,20,120,False
+1004834,395040,2024,66,Coupe de France,France,91,Monaco,28,722,6.63,3,False,2,False,20,120,False
+1004834,395040,2024,526,Trophée des Champions,France,91,Monaco,28,722,6.63,3,False,2,False,20,120,False
+1004834,395040,2024,2,UEFA Champions League,World,91,Monaco,8,109,6.76,2,False,0,False,4,15,False
+1004834,395040,2024,144,Jupiler Pro League,Belgium,740,Antwerp,0,0,,0,False,,False,,,False
+1005575,406814,2024,71,Serie A,Brazil,1062,Atletico-MG,0,0,,0,False,,False,,,False
+1005575,406814,2024,73,Copa Do Brasil,Brazil,1062,Atletico-MG,0,0,,0,False,,False,,,False
+1005575,406814,2024,13,CONMEBOL Libertadores,World,1062,Atletico-MG,0,0,,0,False,,False,,,False
+1005575,406814,2024,629,Mineiro - 1,Brazil,1062,Atletico-MG,,,,,False,,False,,,False
+1005583,454958,2024,621,Piauiense,Brazil,13095,Picos,4,89,,0,False,0,True,,,False
+1006411,412759,2024,61,Ligue 1,France,96,Toulouse,24,1116,6.72,0,True,0,False,3,527,False
+1006411,412759,2024,469,National 3 - Group J,France,9949,Toulouse II,2,136,,0,False,0,True,,,False
+1006411,412759,2024,66,Coupe de France,France,96,Toulouse,1,63,7.2,0,True,0,False,,53,False
+1007295,429408,2024,106,Ekstraklasa,Poland,347,Lech Poznan,16,503,6.74,0,True,1,False,,303,False
+1007295,429408,2024,921,UEFA U17 Championship,World,,,1,90,,0,False,0,True,,,False
+1007295,429408,2024,108,Cup,Poland,9133,Lech Poznań II,1,90,,0,False,0,True,,,False
+1007295,429408,2024,921,UEFA U17 Championship,World,17970,Poland U17,1,90,,0,False,0,True,,,False
+1007295,429408,2024,886,UEFA U17 Championship - Qualification,World,,,2,76,,0,False,0,True,,,False
+1007295,429408,2024,886,UEFA U17 Championship - Qualification,World,17970,Poland U17,2,76,,0,False,0,True,,,False
+1007295,429408,2024,108,Cup,Poland,347,Lech Poznan,0,0,,0,False,,False,,,False
+1007383,412227,2024,909,MLS Next Pro,USA,4012,Real Monarchs,16,1204,,5,False,0,True,,,False
+1007383,412227,2024,257,US Open Cup,USA,1606,Real Salt Lake,1,44,,0,False,0,True,,,False
+1007383,412227,2024,,Concacaf U20,,10306,United States U20,2,12,6.3,0,True,0,True,,4,False
+1007383,412227,2024,253,Major League Soccer,USA,1606,Real Salt Lake,1,11,6.2,0,False,0,False,,3,False
+1007383,412227,2024,772,Leagues Cup,World,1606,Real Salt Lake,0,0,,0,False,,False,,,False
+1010854,395762,2024,61,Ligue 1,France,1063,Saint Etienne,17,857,6.52,0,False,0,False,4,295,False
+1010854,395762,2024,493,UEFA U19 Championship,World,10334,France U19,5,189,,0,False,0,True,,,False
+1010854,395762,2024,893,UEFA U19 Championship - Qualification,World,10334,France U19,2,165,,0,False,0,True,,,False
+1010854,395762,2024,469,National 3 - Group J,France,9245,Saint-Étienne II,1,90,,0,False,0,True,,,False
+1010854,395762,2024,848,UEFA Europa Conference League,World,49,Chelsea,1,15,6.7,0,False,0,False,,23,False
+1010854,395762,2024,39,Premier League,England,49,Chelsea,1,7,6.2,0,False,0,False,,7,False
+1010854,395762,2024,886,UEFA U17 Championship - Qualification,World,26053,France U17	W,0,0,,0,False,,False,,,False
+1010854,395762,2024,40,Championship,England,49,Chelsea,0,0,,0,False,,False,,,False
+1010854,395762,2024,45,FA Cup,England,49,Chelsea,0,0,,0,False,,False,,,False
+1010854,395762,2024,66,Coupe de France,France,1063,Saint Etienne,0,0,,0,False,,False,,,False
+1010854,395762,2024,886,UEFA U17 Championship - Qualification,World,12507,France U17,0,0,,0,False,,False,,,False
+1011936,393193,2024,145,Challenger Pro League,Belgium,14130,Club Brugge II,15,999,6.88,7,False,0,False,24,162,False
+1011936,393193,2024,886,UEFA U17 Championship - Qualification,World,17942,Belgium U17,3,208,,2,False,0,True,,,False
+1011936,393193,2024,14,UEFA Youth League,World,7893,Club Brugge U19,3,22,6.3,0,True,0,False,,,False
+1011936,393193,2024,144,Jupiler Pro League,Belgium,569,Club Brugge KV,0,0,,0,False,,False,,,False
+1011936,393193,2024,147,Cup,Belgium,569,Club Brugge KV,0,0,,0,False,,False,,,False
+1011936,393193,2024,2,UEFA Champions League,World,569,Club Brugge KV,0,0,,0,False,,False,,,False
+1012534,383685,2024,39,Premier League,England,51,Brighton,33,1855,6.95,6,False,4,False,27,444,False
+1012534,383685,2024,45,FA Cup,England,51,Brighton,4,350,7.28,1,False,1,False,2,96,False
+1012534,383685,2024,48,League Cup,England,51,Brighton,1,82,6.3,0,True,0,False,1,16,False
+1012534,383685,2024,667,Friendlies Clubs,World,34,Newcastle,0,0,,0,False,,False,,,False
+1012534,383685,2024,667,Friendlies Clubs,World,209,Feyenoord,0,0,,0,False,,False,,,False
+1012534,383685,2024,88,Eredivisie,Netherlands,209,Feyenoord,,,,,False,,False,,,False
+1012534,383685,2024,39,Premier League,England,34,Newcastle,,,,,False,,False,,,False
+1016015,375598,2024,61,Ligue 1,France,79,Lille,29,1218,6.82,0,True,1,False,5,635,False
+1016015,375598,2024,2,UEFA Champions League,World,79,Lille,12,614,6.83,2,False,0,False,6,308,False
+1016015,375598,2024,66,Coupe de France,France,79,Lille,2,160,7.0,0,True,0,False,,80,False
+1016015,375598,2024,469,National 3 - Group J,France,9234,Lille II,1,46,,0,False,0,True,,,False
+1016015,375598,2024,144,Jupiler Pro League,Belgium,266,KV Mechelen,,,,,False,,False,,,False
+1017261,393073,2024,848,UEFA Europa Conference League,World,400,FC Copenhagen,16,469,6.87,4,False,0,False,10,92,False
+1017261,393073,2024,119,Superliga,Denmark,400,FC Copenhagen,26,459,6.61,2,False,0,False,10,50,False
+1017261,393073,2024,121,DBU Pokalen,Denmark,400,FC Copenhagen,26,459,6.61,2,False,0,False,10,50,False
+1017261,393073,2024,886,UEFA U17 Championship - Qualification,World,17948,Denmark U17,0,0,,0,False,,False,,,False
+1018035,371254,2024,244,Veikkausliiga,Finland,1165,KuPS,27,2059,,1,False,0,True,,,False
+1018035,371254,2024,848,UEFA Europa Conference League,World,1165,KuPS,24,1963,7.12,0,True,1,False,14,1258,False
+1018035,371254,2024,899,League Cup,Finland,1165,KuPS,6,540,,0,False,0,True,,,False
+1018035,371254,2024,886,UEFA U17 Championship - Qualification,World,17952,Finland U17,5,450,,1,False,0,True,,,False
+1018035,371254,2024,246,Suomen Cup,Finland,1165,KuPS,5,411,,0,False,0,True,,,False
+1018035,371254,2024,115,Svenska Cupen,Sweden,364,Djurgardens IF,2,103,,0,False,0,True,,,False
+1018035,371254,2024,848,UEFA Europa Conference League,World,364,Djurgardens IF,0,0,,0,False,,False,,,False
+1019173,381830,2024,487,First Amateur Division,Belgium,19685,KAA Gent II,19,1574,,6,False,0,True,,,False
+1019173,381830,2024,144,Jupiler Pro League,Belgium,631,Gent,25,179,6.53,0,True,0,False,1,78,False
+1019173,381830,2024,147,Cup,Belgium,631,Gent,25,179,6.53,0,True,0,False,1,78,False
+1019173,381830,2024,893,UEFA U19 Championship - Qualification,World,10327,Belgium U19,3,153,,0,False,0,True,,,False
+1019173,381830,2024,848,UEFA Europa Conference League,World,631,Gent,7,102,6.55,0,True,0,False,,46,False
+1019174,377009,2024,144,Jupiler Pro League,Belgium,742,Genk,38,3153,7.07,0,True,0,False,5,2739,False
+1019174,377009,2024,147,Cup,Belgium,742,Genk,26,1079,7.01,0,True,0,True,3,575,False
+1019174,377009,2024,5,UEFA Nations League,World,1,Belgium,1,45,6.2,0,False,0,False,,46,False
+1019174,377009,2024,667,Friendlies Clubs,World,742,Genk,0,0,,0,False,,False,,,False
+1019174,377009,2024,667,Friendlies Clubs,World,735,St. Truiden,0,0,,0,False,,False,,,False
+1019174,377009,2024,144,Jupiler Pro League,Belgium,735,St. Truiden,,,,,False,,False,,,False
+1020191,369500,2024,62,Ligue 2,France,3012,Annecy,12,973,7.18,1,False,2,False,6,295,False
+1020191,369500,2024,469,National 3 - Group J,France,9233,Lens II,5,436,,0,False,0,True,,,False
+1020191,369500,2024,61,Ligue 1,France,116,Lens,0,0,,0,False,,False,,,False
+1020191,369500,2024,848,UEFA Europa Conference League,World,116,Lens,0,0,,0,False,,False,,,False
+1034853,358431,2024,1006,Primera División RFEF - Play Offs,Spain,9765,Real Betis II,13,878,,0,False,0,True,,,False
+1034853,358431,2024,848,UEFA Europa Conference League,World,543,Real Betis,7,152,7.3,0,True,0,False,,92,False
+1034853,358431,2024,140,La Liga,Spain,543,Real Betis,13,107,6.2,0,True,0,False,,53,False
+1034853,358431,2024,143,Copa del Rey,Spain,543,Real Betis,2,1,,0,True,0,True,,1,False
+1035765,380873,2024,79,2. Bundesliga,Germany,185,SC Paderborn 07,33,1654,6.96,6,False,4,False,26,349,False
+1035765,380873,2024,81,DFB Pokal,Germany,185,SC Paderborn 07,2,29,6.7,0,False,0,False,,10,False
+1035765,380873,2024,81,DFB Pokal,Germany,182,Union Berlin,2,29,6.7,0,True,0,False,,10,False
+1045123,397997,2024,48,League Cup,England,40,Liverpool,2,112,6.8,0,False,0,False,2,76,False
+1045123,397997,2024,987,U18 Premier League - Championship,England,15380,Liverpool U18,1,90,,0,False,0,True,,,False
+1045123,397997,2024,1039,Premier League International Cup,World,7196,Liverpool U21,1,90,,0,False,0,True,,,False
+1045123,397997,2024,45,FA Cup,England,40,Liverpool,2,87,6.9,0,False,1,False,,48,False
+1045123,397997,2024,2,UEFA Champions League,World,40,Liverpool,4,26,6.2,0,True,0,False,,6,False
+1045123,397997,2024,886,UEFA U17 Championship - Qualification,World,17949,England U17,0,0,,0,False,,False,,,False
+1045123,397997,2024,39,Premier League,England,40,Liverpool,0,0,,0,False,,False,,,False
+1045123,397997,2024,46,EFL Trophy,England,7196,Liverpool U21,0,0,,0,False,,False,,,False
+1045123,397997,2024,886,UEFA U17 Championship - Qualification,World,,,0,0,,0,False,,False,,,False
+1045123,397997,2024,528,Community Shield,England,40,Liverpool,2,,,0,True,0,True,,,False
+1045123,397997,2024,702,Premier League 2 Division One,England,7196,Liverpool U21,2,,,0,True,0,True,,,False
+1045123,397997,2024,14,UEFA Youth League,World,7909,Liverpool U19,2,,,0,True,0,True,,,False
+1045124,154355,2024,986,Non League Div One - Play-offs,England,7264,Witham Town,,,,,False,,False,,,True
+1045344,444975,2024,488,U19 Bundesliga,Germany,7886,Bayer Leverkusen U19,24,1995,,22,False,0,True,,,False
+1045344,444975,2024,886,UEFA U17 Championship - Qualification,World,17983,Ukraine U17,6,387,,6,False,0,True,,,False
+1045344,444975,2024,14,UEFA Youth League,World,7886,Bayer Leverkusen U19,4,351,,1,False,0,True,,,False
+1045344,444975,2024,921,UEFA U17 Championship,World,17983,Ukraine U17,2,174,,0,False,0,True,,,False
+1045344,444975,2024,715,DFB Junioren Pokal,Germany,7886,Bayer Leverkusen U19,1,120,,0,False,0,True,,,False
+1045344,444975,2024,2,UEFA Champions League,World,168,Bayer Leverkusen,4,18,6.2,0,True,0,False,,4,False
+1045344,444975,2024,78,Bundesliga,Germany,168,Bayer Leverkusen,0,0,,0,False,,False,,,False
+1045344,444975,2024,81,DFB Pokal,Germany,168,Bayer Leverkusen,0,0,,0,False,,False,,,False
+1045972,380434,2024,119,Superliga,Denmark,398,FC Nordsjaelland,30,2239,7.2,2,False,4,False,31,1918,False
+1045972,380434,2024,121,DBU Pokalen,Denmark,398,FC Nordsjaelland,1,,,0,False,0,False,,,False
+1045972,380434,2024,10,Friendlies,World,11026,Côte d'Ivoire U20,1,,,0,False,0,False,,,False
+1047136,418888,2024,488,U19 Bundesliga,Germany,10248,Bochum U19,24,1971,,3,False,0,True,,,False
+1047280,380681,2024,1068,FA Youth Cup,England,15381,Manchester City U18,6,525,,1,False,0,True,,,False
+1047280,380681,2024,921,UEFA U17 Championship,World,17949,England U17,4,329,,0,False,0,True,,,False
+1047280,380681,2024,921,UEFA U17 Championship,World,,,4,329,,0,False,0,True,,,False
+1047280,380681,2024,886,UEFA U17 Championship - Qualification,World,17949,England U17,6,268,,4,False,0,True,,,False
+1047280,380681,2024,886,UEFA U17 Championship - Qualification,World,,,6,268,,4,False,0,True,,,False
+1047280,380681,2024,46,EFL Trophy,England,7197,Manchester City U21,3,9,7.0,0,False,1,False,1,6,False
+1047280,380681,2024,702,Premier League 2 Division One,England,7197,Manchester City U21,,,,,False,,False,,,False
+1047280,380681,2024,987,U18 Premier League - Championship,England,15381,Manchester City U18,,,,,False,,False,,,False
+1047280,380681,2024,14,UEFA Youth League,World,7914,Manchester City U19,1,,,0,True,0,True,,,False
+1056966,437643,2024,1006,Primera División RFEF - Play Offs,Spain,9579,Athletic Club II,18,1617,,3,False,0,True,,,False
+1056966,437643,2024,893,UEFA U19 Championship - Qualification,World,10349,Spain U19,5,292,,0,False,0,True,,,False
+1056966,437643,2024,140,La Liga,Spain,531,Athletic Club,8,255,6.64,0,False,0,False,2,96,False
+1056966,437643,2024,143,Copa del Rey,Spain,531,Athletic Club,0,0,,0,False,,False,,,False
+1056966,437643,2024,3,UEFA Europa League,World,531,Athletic Club,0,0,,0,False,,False,,,False
+1056966,437643,2024,1039,Premier League International Cup,World,22414,Athletic Club U21,0,0,,0,False,,False,,,False
+1058354,422156,2024,705,Campionato Primavera - 1,Italy,24743,Udinese U20,9,728,,0,False,0,True,,,False
+1058354,422156,2024,135,Serie A,Italy,494,Udinese,23,8,6.9,0,True,0,False,,6,False
+1058354,422156,2024,137,Coppa Italia,Italy,494,Udinese,1,5,6.7,0,False,0,False,,9,False
+1058359,478991,2024,488,U19 Bundesliga,Germany,7890,Borussia Dortmund U19,24,1567,,2,False,0,True,,,False
+1058359,478991,2024,14,UEFA Youth League,World,7890,Borussia Dortmund U19,6,393,,0,False,0,True,,,False
+1058359,478991,2024,715,DFB Junioren Pokal,Germany,7890,Borussia Dortmund U19,1,29,,0,False,0,True,,,False
+1058363,452330,2024,705,Campionato Primavera - 1,Italy,24737,Milan U20,29,2336,,4,False,0,True,,,False
+1058363,452330,2024,974,Serie C - Supercoppa Lega Finals,Italy,24205,Milan II,0,0,,0,False,,False,,,False
+1058363,452330,2024,14,UEFA Youth League,World,15670,Milan U19,,,,,False,,False,,,False
+1058368,436260,2024,974,Serie C - Supercoppa Lega Finals,Italy,24205,Milan II,18,1420,,5,False,0,True,,,False
+1058368,436260,2024,921,UEFA U17 Championship,World,12510,Italy U17,5,445,,4,False,0,True,,,False
+1058368,436260,2024,886,UEFA U17 Championship - Qualification,World,12510,Italy U17,6,430,,4,False,0,True,,,False
+1058368,436260,2024,135,Serie A,Italy,489,AC Milan,26,214,6.63,0,True,0,False,7,43,False
+1058368,436260,2024,493,UEFA U19 Championship,World,10338,Italy U19,3,161,,2,False,0,True,,,False
+1058368,436260,2024,2,UEFA Champions League,World,489,AC Milan,8,52,6.55,0,True,0,False,2,10,False
+1058368,436260,2024,14,UEFA Youth League,World,15670,Milan U19,8,52,6.55,0,True,0,False,2,10,False
+1058368,436260,2024,137,Coppa Italia,Italy,489,AC Milan,0,0,,0,False,,False,,,False
+1058368,436260,2024,667,Friendlies Clubs,World,489,AC Milan,0,0,,0,False,,False,,,False
+1060087,392482,2024,197,Super League 1,Greece,553,Olympiakos Piraeus,12,497,7.25,4,False,0,False,19,166,False
+1060087,392482,2024,3,UEFA Europa League,World,553,Olympiakos Piraeus,9,422,6.89,0,True,1,False,7,114,False
+1060087,392482,2024,199,Cup,Greece,553,Olympiakos Piraeus,5,274,,0,False,0,True,,,False
+1060087,392482,2024,893,UEFA U19 Championship - Qualification,World,10364,Greece U19,6,264,,0,False,0,True,,,False
+1060087,392482,2024,886,UEFA U17 Championship - Qualification,World,17956,Greece U17,2,134,,1,False,0,True,,,False
+1060087,392482,2024,32,World Cup - Qualification Europe,World,1117,Greece,2,27,6.3,0,False,0,False,,7,False
+1061975,356035,2024,94,Primeira Liga,Portugal,242,Famalicao,24,1068,6.84,1,False,1,False,13,445,False
+1061975,356035,2024,62,Ligue 2,France,78,Bordeaux,,,,,False,,False,,,False
+1061975,356035,2024,63,Ligue 3,France,78,Bordeaux,,,,,False,,False,,,False
+1061975,356035,2024,96,Taça de Portugal,Portugal,242,Famalicao,2,,,0,False,0,False,,,False
+1061975,356035,2024,914,Tournoi Maurice Revello,World,10287,France U20,3,,,0,False,0,False,,,False
+1066953,390002,2024,262,Liga MX,Mexico,2278,Guadalajara Chivas,26,1787,6.98,0,False,4,False,4,678,False
+1066953,390002,2024,16,CONCACAF Champions League,World,2278,Guadalajara Chivas,2,178,6.95,0,False,0,True,,75,False
+1066953,390002,2024,772,Leagues Cup,World,2278,Guadalajara Chivas,2,93,7.3,0,False,1,False,,2,False
+1066953,390002,2024,263,Liga de Expansión MX,Mexico,14278,Tapatío,0,0,,0,False,,False,,,False
+1066953,390002,2024,262,Liga MX,Mexico,14278,Tapatío,0,0,6.98,0,False,4,False,4,678,False
+1066953,390002,2024,88,Eredivisie,Netherlands,201,AZ Alkmaar,,,,,False,,False,,,False
+1067168,392610,2024,1156,National League Cup,England,7191,Brighton U21,5,367,,0,False,0,True,,,False
+1067168,392610,2024,871,Premier League Cup,England,7191,Brighton U21,5,307,,2,False,0,True,,,False
+1067168,392610,2024,1039,Premier League International Cup,World,7191,Brighton U21,4,304,,1,False,0,True,,,False
+1067168,392610,2024,46,EFL Trophy,England,7191,Brighton U21,2,114,7.5,2,False,0,False,2,44,False
+1067168,392610,2024,1068,FA Youth Cup,England,15390,Brighton U18,1,90,,1,False,0,True,,,False
+1067168,392610,2024,39,Premier League,England,51,Brighton,5,14,6.7,0,True,0,False,,9,False
+1067168,392610,2024,987,U18 Premier League - Championship,England,15390,Brighton U18,0,0,,0,False,,False,,,False
+1067168,392610,2024,702,Premier League 2 Division One,England,7191,Brighton U21,,,,,False,,False,,,False
+1067225,385027,2024,333,Premier League,Ukraine,572,Dynamo Kyiv,25,1988,7.22,1,False,1,False,2,734,False
+1067225,385027,2024,3,UEFA Europa League,World,572,Dynamo Kyiv,7,620,6.89,0,True,0,False,1,504,False
+1067225,385027,2024,893,UEFA U19 Championship - Qualification,World,10352,Ukraine U19,5,450,,1,False,0,True,,,False
+1067225,385027,2024,493,UEFA U19 Championship,World,10352,Ukraine U19,4,349,,0,False,0,True,,,False
+1067225,385027,2024,2,UEFA Champions League,World,572,Dynamo Kyiv,2,180,7.15,0,True,1,False,1,183,False
+1067225,385027,2024,914,Tournoi Maurice Revello,World,23313,Ukraine U23,2,180,,0,False,0,True,,,False
+1067225,385027,2024,32,World Cup - Qualification Europe,World,772,Ukraine,1,75,6.5,0,False,0,False,,25,False
+1067225,385027,2024,335,Cup,Ukraine,572,Dynamo Kyiv,1,14,,0,False,0,True,,,False
+1067904,387643,2024,113,Allsvenskan,Sweden,363,Hammarby FF,23,1705,7.34,8,False,3,False,24,474,False
+1067904,387643,2024,78,Bundesliga,Germany,167,1899 Hoffenheim,14,618,6.85,0,True,3,False,14,158,False
+1067904,387643,2024,914,Tournoi Maurice Revello,World,11026,Côte d'Ivoire U20,3,231,,0,False,0,True,,,False
+1067904,387643,2024,115,Svenska Cupen,Sweden,363,Hammarby FF,0,0,,0,False,,False,,,False
+1069801,392387,2024,909,MLS Next Pro,USA,3988,Philadelphia Union II,26,2221,,2,False,0,True,,,False
+1069801,392387,2024,253,Major League Soccer,USA,1599,Philadelphia Union,0,0,,0,False,,False,,,False
+1069801,392387,2024,16,CONCACAF Champions League,World,1599,Philadelphia Union,0,0,,0,False,,False,,,False
+1069801,392387,2024,772,Leagues Cup,World,1599,Philadelphia Union,0,0,,0,False,,False,,,False
+1070979,501906,2024,488,U19 Bundesliga,Germany,10249,Borussia M'bach U19,2,29,,0,False,0,True,,,False
+1073632,462208,2024,921,UEFA U17 Championship,World,17977,Serbia U17,5,360,,2,False,0,True,,,False
+1073632,462208,2024,886,UEFA U17 Championship - Qualification,World,17977,Serbia U17,3,210,,1,False,0,True,,,False
+1073632,462208,2024,286,Super Liga,Serbia,598,FK Crvena Zvezda,5,30,6.57,0,True,0,False,1,24,False
+1073632,462208,2024,32,World Cup - Qualification Europe,World,14,Serbia,1,15,6.9,0,False,0,False,1,7,False
+1073632,462208,2024,732,Cup,Serbia,598,FK Crvena Zvezda,0,0,,0,False,,False,,,False
+1073632,462208,2024,14,UEFA Youth League,World,7894,Crvena Zvezda U19,2,,,0,True,0,True,,,False
+1073748,442546,2024,488,U19 Bundesliga,Germany,10268,Mainz 05 U19,24,2157,,4,False,0,True,,,False
+1073748,442546,2024,886,UEFA U17 Championship - Qualification,World,,,6,452,,1,False,0,True,,,False
+1073748,442546,2024,886,UEFA U17 Championship - Qualification,World,17970,Poland U17,6,452,,1,False,0,True,,,False
+1073748,442546,2024,921,UEFA U17 Championship,World,,,4,360,,0,False,0,True,,,False
+1073748,442546,2024,921,UEFA U17 Championship,World,17970,Poland U17,4,360,,0,False,0,True,,,False
+1073748,442546,2024,1003,Regionalliga - Relegation Round,Germany,1331,FSV Mainz 05 II,4,356,,0,False,0,True,,,False
+1073748,442546,2024,715,DFB Junioren Pokal,Germany,10268,Mainz 05 U19,2,180,,0,False,0,True,,,False
+1074053,395550,2024,893,UEFA U19 Championship - Qualification,World,10352,Ukraine U19,6,436,,6,False,0,True,,,False
+1074053,395550,2024,493,UEFA U19 Championship,World,10352,Ukraine U19,2,152,,1,False,0,True,,,False
+1074053,395550,2024,333,Premier League,Ukraine,572,Dynamo Kyiv,2,51,6.7,1,False,0,False,1,2,False
+1074053,395550,2024,335,Cup,Ukraine,572,Dynamo Kyiv,1,31,,0,False,0,True,,,False
+1074053,395550,2024,32,World Cup - Qualification Europe,World,772,Ukraine,1,19,7.3,1,False,0,False,1,2,False
+1074053,395550,2024,3,UEFA Europa League,World,572,Dynamo Kyiv,2,9,6.3,0,True,0,False,,,False
+1074053,395550,2024,2,UEFA Champions League,World,572,Dynamo Kyiv,0,0,,0,False,,False,,,False
+1074053,395550,2024,886,UEFA U17 Championship - Qualification,World,17983,Ukraine U17,0,0,,0,False,,False,,,False
+1074053,395550,2024,14,UEFA Youth League,World,7898,Dynamo Kyiv U19,,,,,False,,False,,,False
+1074628,402265,2024,62,Ligue 2,France,97,Lorient,31,2331,7.26,2,False,4,False,21,1102,False
+1074628,402265,2024,66,Coupe de France,France,97,Lorient,1,28,6.9,0,True,0,False,,26,False
+1074628,402265,2024,469,National 3 - Group J,France,9240,Lorient II,0,0,,0,False,,False,,,False
+1074990,480754,2024,488,U19 Bundesliga,Germany,7890,Borussia Dortmund U19,16,985,,1,False,0,True,,,False
+1074990,480754,2024,14,UEFA Youth League,World,7890,Borussia Dortmund U19,4,227,,0,False,0,True,,,False
+1077175,453906,2024,135,Serie A,Italy,495,Genoa,17,270,6.73,0,True,0,False,3,62,False
+1077175,453906,2024,705,Campionato Primavera - 1,Italy,24732,Genoa U20,3,240,,1,False,0,True,,,False
+1077175,453906,2024,137,Coppa Italia,Italy,495,Genoa,0,0,,0,False,,False,,,False
+1077670,491103,2024,61,Ligue 1,France,85,Paris Saint Germain,5,180,6.55,0,True,0,False,1,150,False
+1077670,491103,2024,66,Coupe de France,France,85,Paris Saint Germain,2,72,6.2,0,True,0,False,1,110,False
+1077670,491103,2024,2,UEFA Champions League,World,85,Paris Saint Germain,0,0,,0,False,,False,,,False
+1077670,491103,2024,14,UEFA Youth League,World,7921,PSG U19,1,,,0,True,0,True,,,False
+1078155,437569,2024,871,Premier League Cup,England,7195,Leicester City U21,7,496,,0,False,0,True,,,False
+1078155,437569,2024,702,Premier League 2 Division One,England,7195,Leicester City U21,4,115,6.3,0,True,1,False,1,29,False
+1078155,437569,2024,987,U18 Premier League - Championship,England,15394,Leicester City U18,4,115,6.3,0,True,1,False,1,29,False
+1078155,437569,2024,1068,FA Youth Cup,England,15394,Leicester City U18,1,90,,0,False,0,True,,,False
+1078155,437569,2024,46,EFL Trophy,England,7195,Leicester City U21,1,14,6.3,0,False,0,False,1,2,False
+1078163,402329,2024,702,Premier League 2 Division One,England,7189,Arsenal U21,8,638,,0,False,0,True,,,False
+1078163,402329,2024,39,Premier League,England,33,Manchester United,4,170,,0,False,0,True,,,False
+1078163,402329,2024,46,EFL Trophy,England,7189,Arsenal U21,1,90,6.7,0,False,0,False,1,80,False
+1078163,402329,2024,3,UEFA Europa League,World,33,Manchester United,3,90,6.9,0,True,0,False,,49,False
+1078163,402329,2024,14,UEFA Youth League,World,22371,Arsenal U19,3,90,6.9,0,True,0,False,,49,False
+1078163,402329,2024,45,FA Cup,England,33,Manchester United,2,30,6.7,0,True,0,False,1,6,False
+1078163,402329,2024,48,League Cup,England,42,Arsenal,2,10,6.7,0,True,0,False,,16,False
+1078163,402329,2024,702,Premier League 2 Division One,England,7198,Manchester United U21,5,9,6.7,0,True,0,False,,,False
+1078163,402329,2024,45,FA Cup,England,42,Arsenal,0,0,6.7,0,False,0,False,1,6,False
+1078163,402329,2024,987,U18 Premier League - Championship,England,15388,Arsenal U18,0,0,,0,False,,False,,,False
+1078163,402329,2024,2,UEFA Champions League,World,42,Arsenal,0,0,,0,False,,False,,,False
+1078163,402329,2024,937,Emirates Cup,World,42,Arsenal,0,0,,0,False,,False,,,False
+1078163,402329,2024,39,Premier League,England,42,Arsenal,3,,,0,True,0,True,,,False
+1081219,399906,2024,61,Ligue 1,France,82,Montpellier,13,327,6.41,1,False,1,False,9,81,False
+1081219,399906,2024,469,National 3 - Group J,France,9243,Montpellier II,2,122,,1,False,0,True,,,False
+1081219,399906,2024,66,Coupe de France,France,82,Montpellier,0,0,,0,False,,False,,,False
+1086619,409047,2024,135,Serie A,Italy,523,Parma,17,1203,6.64,1,False,0,False,2,619,False
+1086619,409047,2024,136,Serie B,Italy,498,Sampdoria,0,0,,0,False,,False,,,False
+1086619,409047,2024,137,Coppa Italia,Italy,498,Sampdoria,0,0,,0,False,,False,,,False
+1089004,403326,2024,218,Bundesliga,Austria,1394,FC BW Linz,26,2322,6.95,0,False,1,False,18,855,False
+1089004,403326,2024,219,2. Liga,Austria,1400,FC Liefering,3,270,,1,False,0,True,,,False
+1089004,403326,2024,220,Cup,Austria,1394,FC BW Linz,1,90,,0,False,0,True,,,False
+1089004,403326,2024,218,Bundesliga,Austria,571,Red Bull Salzburg,,,,,False,,False,,,False
+1097113,405237,2024,61,Ligue 1,France,84,Nice,,,,,False,,False,,,False
+1097139,438688,2024,61,Ligue 1,France,79,Lille,34,1154,6.76,0,True,1,False,1,548,False
+1097139,438688,2024,2,UEFA Champions League,World,79,Lille,11,622,6.52,0,True,1,False,2,291,False
+1097139,438688,2024,886,UEFA U17 Championship - Qualification,World,26053,France U17	W,5,384,,0,False,0,True,,,False
+1097139,438688,2024,886,UEFA U17 Championship - Qualification,World,12507,France U17,5,384,,0,False,0,True,,,False
+1097139,438688,2024,66,Coupe de France,France,79,Lille,2,2,,0,True,0,False,,2,False
+1097139,438688,2024,469,National 3 - Group J,France,9234,Lille II,0,0,,0,False,,False,,,False
+1099668,404026,2024,119,Superliga,Denmark,397,FC Midtjylland,30,2064,7.05,4,False,1,False,13,1270,False
+1099668,404026,2024,121,DBU Pokalen,Denmark,397,FC Midtjylland,30,2064,7.05,4,False,1,False,13,1270,False
+1099668,404026,2024,3,UEFA Europa League,World,397,FC Midtjylland,10,900,6.79,2,False,0,False,6,496,False
+1099668,404026,2024,2,UEFA Champions League,World,397,FC Midtjylland,6,450,7.18,1,False,0,False,2,266,False
+1100642,412703,2024,3,UEFA Europa League,World,611,Fenerbahçe,7,533,7.09,1,False,1,False,5,290,False
+1100642,412703,2024,203,Süper Lig,Turkey,611,Fenerbahçe,9,424,6.78,0,True,0,False,,294,False
+1100642,412703,2024,32,World Cup - Qualification Europe,World,777,Türkiye,1,15,6.7,0,False,0,False,,,False
+1100642,412703,2024,5,UEFA Nations League,World,777,Türkiye,1,8,6.5,0,False,0,False,,4,False
+1100642,412703,2024,2,UEFA Champions League,World,611,Fenerbahçe,0,0,,0,False,,False,,,False
+1100642,412703,2024,667,Friendlies Clubs,World,611,Fenerbahçe,0,0,,0,False,,False,,,False
+1100642,412703,2024,206,Türkiye Kupası,Turkey,611,Fenerbahçe,4,,,1,False,0,False,,,False
+1100642,412703,2024,10,Friendlies,World,10351,Turkey U19,1,,,0,False,0,False,,,False
+1100642,412703,2024,10,Friendlies,World,19075,Turkey U18,2,,,0,False,0,False,,,False
+1100642,412703,2024,886,UEFA U17 Championship - Qualification,World,17982,Turkey U17,3,,,0,False,0,False,,,False
+1104114,414142,2024,203,Süper Lig,Turkey,994,Göztepe,32,2671,6.8,0,True,2,False,17,1020,False
+1104114,414142,2024,206,Türkiye Kupası,Turkey,994,Göztepe,1,90,6.7,0,True,0,False,1,24,False
+1105532,443829,2024,89,Eerste Divisie,Netherlands,425,Jong Ajax,17,1080,6.82,2,False,0,False,8,491,False
+1105532,443829,2024,88,Eredivisie,Netherlands,194,Ajax,16,505,6.83,1,False,0,False,5,206,False
+1105532,443829,2024,3,UEFA Europa League,World,194,Ajax,8,332,6.8,1,False,0,False,3,123,False
+1105532,443829,2024,886,UEFA U17 Championship - Qualification,World,17942,Belgium U17,4,300,,0,False,0,True,,,False
+1105532,443829,2024,1039,Premier League International Cup,World,24748,Ajax U21,3,183,,0,False,0,True,,,False
+1105532,443829,2024,5,UEFA Nations League,World,1,Belgium,1,2,,0,False,0,False,,5,False
+1105532,443829,2024,90,KNVB Beker,Netherlands,194,Ajax,0,0,,0,False,,False,,,False
+1105532,443829,2024,667,Friendlies Clubs,World,194,Ajax,0,0,,0,False,,False,,,False
+1105532,443829,2024,144,Jupiler Pro League,Belgium,631,Gent,,,,,False,,False,,,False
+1105549,426446,2024,145,Challenger Pro League,Belgium,14130,Club Brugge II,21,419,6.82,2,False,2,False,4,91,False
+1105549,426446,2024,14,UEFA Youth League,World,7893,Club Brugge U19,9,129,6.38,0,True,0,True,3,34,False
+1105549,426446,2024,144,Jupiler Pro League,Belgium,569,Club Brugge KV,,,,,False,,False,,,False
+1107733,405360,2024,40,Championship,England,69,Derby,15,1106,6.81,1,False,0,False,3,327,False
+1107733,405360,2024,702,Premier League 2 Division One,England,7193,Everton U21,3,269,,1,False,0,True,,,False
+1107733,405360,2024,1068,FA Youth Cup,England,15378,Everton U18,2,180,,3,False,0,True,,,False
+1107733,405360,2024,46,EFL Trophy,England,7193,Everton U21,2,152,7.0,1,False,0,False,1,62,False
+1107733,405360,2024,871,Premier League Cup,England,7193,Everton U21,1,90,,0,False,0,True,,,False
+1107733,405360,2024,45,FA Cup,England,45,Everton,1,68,7.7,0,False,1,False,,36,False
+1107733,405360,2024,48,League Cup,England,45,Everton,2,67,6.7,0,False,0,False,,20,False
+1107733,405360,2024,39,Premier League,England,45,Everton,3,45,6.3,0,False,0,False,1,13,False
+1107733,405360,2024,987,U18 Premier League - Championship,England,15378,Everton U18,0,0,,0,False,,False,,,False
+1108466,452685,2024,987,U18 Premier League - Championship,England,15380,Liverpool U18,9,561,,0,False,0,True,,,False
+1108466,452685,2024,1068,FA Youth Cup,England,15380,Liverpool U18,1,90,,0,False,0,True,,,False
+1108466,452685,2024,45,FA Cup,England,40,Liverpool,1,72,6.7,0,False,0,False,1,18,False
+1108466,452685,2024,702,Premier League 2 Division One,England,7196,Liverpool U21,5,18,7.2,1,False,0,False,1,6,False
+1108466,452685,2024,14,UEFA Youth League,World,7909,Liverpool U19,1,16,6.3,0,True,0,False,,12,False
+1108466,452685,2024,39,Premier League,England,40,Liverpool,0,0,,0,False,,False,,,False
+1108466,452685,2024,48,League Cup,England,40,Liverpool,0,0,,0,False,,False,,,False
+1108466,452685,2024,987,U18 Premier League - Championship,England,15391,Chelsea U18,,,,,False,,False,,,False
+1110406,293643,2024,88,Eredivisie,Netherlands,209,Feyenoord,26,786,6.73,3,False,3,False,13,207,False
+1110406,293643,2024,2,UEFA Champions League,World,209,Feyenoord,10,315,6.56,0,True,0,False,5,51,False
+1110406,293643,2024,90,KNVB Beker,Netherlands,209,Feyenoord,1,89,7.3,1,False,0,False,2,27,False
+1110406,293643,2024,10,Friendlies,World,1504,Ghana,2,0,,0,False,0,True,,,False
+1110406,293643,2024,119,Superliga,Denmark,398,FC Nordsjaelland,,,,,False,,False,,,False
+1110406,293643,2024,39,Premier League,England,51,Brighton,,,,,False,,False,,,False
+1111063,469321,2024,89,Eerste Divisie,Netherlands,425,Jong Ajax,28,2028,6.77,0,True,3,False,11,878,False
+1111063,469321,2024,1039,Premier League International Cup,World,24748,Ajax U21,3,170,,0,False,0,True,,,False
+1111063,469321,2024,88,Eredivisie,Netherlands,194,Ajax,3,10,6.7,0,True,0,False,,3,False
+1111063,469321,2024,3,UEFA Europa League,World,194,Ajax,0,0,,0,False,,False,,,False
+1111589,409303,2024,345,Czech Liga,Czech-Republic,560,Slavia Praha,15,946,7.3,4,False,2,False,9,460,False
+1111589,409303,2024,3,UEFA Europa League,World,560,Slavia Praha,8,598,7.15,0,True,1,False,11,269,False
+1111589,409303,2024,2,UEFA Champions League,World,560,Slavia Praha,2,180,7.05,0,True,0,False,1,34,False
+1111589,409303,2024,347,Cup,Czech-Republic,560,Slavia Praha,2,73,,0,False,0,True,,,False
+1111589,409303,2024,103,Eliteserien,Norway,325,Tromso,,,,,False,,False,,,False
+1111777,428084,2024,62,Ligue 2,France,112,Metz,28,2289,7.1,0,True,0,False,10,1738,False
+1111777,428084,2024,66,Coupe de France,France,112,Metz,28,2289,7.1,0,True,0,False,10,1738,False
+1111777,428084,2024,469,National 3 - Group J,France,9942,Metz II,0,0,,0,False,,False,,,False
+1113451,404172,2024,114,Superettan,Sweden,373,GIF Sundsvall,25,1990,6.97,0,False,0,False,2,437,False
+1113451,404172,2024,115,Svenska Cupen,Sweden,378,IFK Norrkoping,5,480,,0,False,0,True,,,False
+1113451,404172,2024,115,Svenska Cupen,Sweden,373,GIF Sundsvall,1,90,,0,False,0,True,,,False
+1113451,404172,2024,113,Allsvenskan,Sweden,378,IFK Norrkoping,,,,,False,,False,,,False
+1118873,442544,2024,921,UEFA U17 Championship,World,17970,Poland U17,3,34,,0,False,0,True,,,False
+1118873,442544,2024,886,UEFA U17 Championship - Qualification,World,17970,Poland U17,2,19,,0,False,0,True,,,False
+1118873,442544,2024,848,UEFA Europa Conference League,World,336,Jagiellonia,0,0,,0,False,,False,,,False
+1118873,442544,2024,727,Super Cup,Poland,336,Jagiellonia,1,,,0,True,0,True,,,False
+1118873,442544,2024,106,Ekstraklasa,Poland,336,Jagiellonia,5,,,0,True,0,True,,,False
+1129198,416062,2024,103,Eliteserien,Norway,319,Brann,14,911,7.05,1,False,0,False,6,591,False
+1129198,416062,2024,1054,2. Division - Play-offs,Norway,16218,Brann II,9,722,,0,False,0,True,,,False
+1129198,416062,2024,493,UEFA U19 Championship,World,10342,Norway U19,4,390,,0,False,0,True,,,False
+1129198,416062,2024,893,UEFA U19 Championship - Qualification,World,10342,Norway U19,4,201,,0,False,0,True,,,False
+1129198,416062,2024,848,UEFA Europa Conference League,World,319,Brann,1,10,6.2,0,True,0,False,,1,False
+1129198,416062,2024,105,NM Cupen,Norway,319,Brann,0,0,,0,False,,False,,,False
+1129198,416062,2024,32,World Cup - Qualification Europe,World,1090,Norway,0,,,0,False,0,False,,,False
+1130514,415431,2024,469,National 3 - Group J,France,9944,Strasbourg II,9,764,,1,False,0,True,,,False
+1130514,415431,2024,66,Coupe de France,France,95,Strasbourg,1,90,7.7,0,True,1,False,1,44,False
+1130514,415431,2024,61,Ligue 1,France,95,Strasbourg,0,0,,0,False,,False,,,False
+1134199,514215,2024,10,Friendlies,World,17971,Portugal U17,2,,,0,False,0,False,,,False
+1134199,514215,2024,10,Friendlies,World,22499,Portugal U16,5,,,1,False,0,False,,,False
+1134251,417830,2024,62,Ligue 2,France,87,Amiens,9,736,6.96,0,False,1,False,3,227,False
+1134251,417830,2024,469,National 3 - Group J,France,9249,Rennes II,6,444,,0,False,0,True,,,False
+1134251,417830,2024,61,Ligue 1,France,94,Rennes,0,0,,0,False,,False,,,False
+1134251,417830,2024,66,Coupe de France,France,94,Rennes,0,0,,0,False,,False,,,False
+1138089,414525,2024,128,Liga Profesional Argentina,Argentina,435,River Plate,0,0,,0,False,,False,,,False
+1138089,414525,2024,13,CONMEBOL Libertadores,World,435,River Plate,0,0,,0,False,,False,,,False
+1138089,414525,2024,667,Friendlies Clubs,World,435,River Plate,0,0,,0,False,,False,,,False
+1138089,414525,2024,810,Super Copa,Argentina,435,River Plate,,,,,False,,False,,,False
+1145504,422780,2024,128,Liga Profesional Argentina,Argentina,451,Boca Juniors,24,901,6.98,0,True,3,False,1,525,False
+1145504,422780,2024,130,Copa Argentina,Argentina,451,Boca Juniors,14,298,6.98,0,True,0,True,,181,False
+1145504,422780,2024,11,CONMEBOL Sudamericana,World,451,Boca Juniors,2,180,7.35,1,False,0,True,2,97,False
+1145504,422780,2024,702,Premier League 2 Division One,England,7192,Chelsea U21,1,76,7.7,0,True,0,False,,78,False
+1145504,422780,2024,39,Premier League,England,49,Chelsea,0,0,,0,False,,False,,,False
+1145504,422780,2024,40,Championship,England,49,Chelsea,0,0,,0,False,,False,,,False
+1145504,422780,2024,871,Premier League Cup,England,7192,Chelsea U21,0,0,,0,False,,False,,,False
+1145504,422780,2024,45,FA Cup,England,49,Chelsea,0,0,,0,False,,False,,,False
+1145504,422780,2024,848,UEFA Europa Conference League,World,49,Chelsea,0,0,,0,False,,False,,,False
+1145504,422780,2024,667,Friendlies Clubs,World,451,Boca Juniors,0,0,,0,False,,False,,,False
+1160814,443579,2024,469,National 3 - Group J,France,9233,Lens II,13,688,,2,False,0,True,,,False
+1160814,443579,2024,61,Ligue 1,France,116,Lens,3,24,6.7,0,True,0,False,,8,False
+1162012,442540,2024,886,UEFA U17 Championship - Qualification,World,,,6,373,,2,False,0,True,,,False
+1162012,442540,2024,921,UEFA U17 Championship,World,,,4,287,,1,False,0,True,,,False
+1162012,442540,2024,106,Ekstraklasa,Poland,336,Jagiellonia,9,225,6.57,0,True,0,False,3,61,False
+1162012,442540,2024,32,World Cup - Qualification Europe,World,24,Poland,2,72,7.0,0,False,0,False,1,23,False
+1162012,442540,2024,848,UEFA Europa Conference League,World,336,Jagiellonia,4,53,6.28,0,True,0,False,1,3,False
+1162012,442540,2024,2,UEFA Champions League,World,336,Jagiellonia,0,0,,0,False,,False,,,False
+1162012,442540,2024,676,Central Youth League,Poland,20590,Jagiellonia U19,1,,,2,False,0,False,,,False
+1162012,442540,2024,108,Cup,Poland,336,Jagiellonia,2,,,0,False,0,False,,,False
+1162012,442540,2024,727,Super Cup,Poland,336,Jagiellonia,1,,,0,False,0,False,,,False
+1162012,442540,2024,3,UEFA Europa League,World,336,Jagiellonia,1,,,0,False,0,False,,,False
+1162012,442540,2024,921,UEFA U17 Championship,World,17970,Poland U17,4,,,1,False,1,False,,,False
+1162012,442540,2024,10,Friendlies,World,17970,Poland U17,1,,,1,False,0,False,,,False
+1162012,442540,2024,886,UEFA U17 Championship - Qualification,World,17970,Poland U17,6,,,2,False,0,False,,,False
+1166473,498791,2024,14,UEFA Youth League,World,24971,Brest U19,5,11,6.2,0,True,0,False,,2,False
+1166473,498791,2024,61,Ligue 1,France,106,Stade Brestois 29,0,0,,0,False,,False,,,False
+1166473,498791,2024,66,Coupe de France,France,106,Stade Brestois 29,0,0,,0,False,,False,,,False
+1168219,432310,2024,80,3. Liga,Germany,1620,FC Viktoria Köln,32,2197,7.24,13,False,1,False,47,267,False
+1168219,432310,2024,32,World Cup - Qualification Europe,World,25,Germany,0,,,0,False,0,False,,,False
+1169411,461977,2024,219,2. Liga,Austria,8251,Sturm Graz II,9,533,,1,False,0,True,,,False
+1169411,461977,2024,14,UEFA Youth League,World,24988,Sturm Graz U19,,,,,False,,False,,,False
+1170286,455245,2024,469,National 3 - Group J,France,9260,Olympique Marseille II,5,280,,1,False,0,True,,,False
+1170286,455245,2024,921,UEFA U17 Championship,World,26053,France U17	W,3,135,,0,False,0,True,,,False
+1170286,455245,2024,921,UEFA U17 Championship,World,12507,France U17,3,135,,0,False,0,True,,,False
+1170286,455245,2024,886,UEFA U17 Championship - Qualification,World,26053,France U17	W,2,132,,0,False,0,True,,,False
+1170286,455245,2024,886,UEFA U17 Championship - Qualification,World,12507,France U17,2,132,,0,False,0,True,,,False
+1170286,455245,2024,61,Ligue 1,France,81,Marseille,12,12,6.2,0,True,0,False,,13,False
+1170286,455245,2024,66,Coupe de France,France,81,Marseille,0,0,,0,False,,False,,,False
+1171981,462278,2024,469,National 3 - Group J,France,9945,Troyes II,11,615,,6,False,0,True,,,False
+1171981,462278,2024,62,Ligue 2,France,110,Estac Troyes,13,178,6.67,0,True,0,False,5,71,False
+1171981,462278,2024,886,UEFA U17 Championship - Qualification,World,26053,France U17	W,2,85,,0,False,0,True,,,False
+1171981,462278,2024,886,UEFA U17 Championship - Qualification,World,12507,France U17,2,85,,0,False,0,True,,,False
+1171981,462278,2024,66,Coupe de France,France,110,Estac Troyes,2,1,,0,True,0,False,,1,False
+1175298,494588,2024,705,Campionato Primavera - 1,Italy,24739,Roma U20,4,247,,0,False,0,True,,,False
+1176345,438281,2024,61,Ligue 1,France,94,Rennes,26,455,6.84,2,False,0,False,4,168,False
+1176345,438281,2024,469,National 3 - Group J,France,9249,Rennes II,3,242,,0,False,0,True,,,False
+1176345,438281,2024,66,Coupe de France,France,94,Rennes,1,,,0,True,0,True,,,False
+1178488,434410,2024,62,Ligue 2,France,112,Metz,18,1129,6.94,6,False,1,False,27,184,False
+1178488,434410,2024,403,Ligue 1,Senegal,5288,Génération Foot,,,,,False,,False,,,False
+1178758,410125,2024,218,Bundesliga,Austria,637,Sturm Graz,26,1989,6.97,4,False,1,False,18,796,False
+1178758,410125,2024,113,Allsvenskan,Sweden,366,IFK Goteborg,11,958,7.05,1,False,0,False,8,488,False
+1178758,410125,2024,2,UEFA Champions League,World,637,Sturm Graz,8,621,6.8,0,True,0,False,4,239,False
+1178758,410125,2024,220,Cup,Austria,637,Sturm Graz,2,151,,0,False,0,True,,,False
+1178758,410125,2024,46,EFL Trophy,England,7191,Brighton U21,1,90,7.2,0,False,0,False,,51,False
+1178758,410125,2024,702,Premier League 2 Division One,England,7191,Brighton U21,0,0,,0,False,,False,,,False
+1178758,410125,2024,39,Premier League,England,51,Brighton,0,0,,0,False,,False,,,False
+1178758,410125,2024,871,Premier League Cup,England,7191,Brighton U21,0,0,,0,False,,False,,,False
+1178758,410125,2024,48,League Cup,England,51,Brighton,0,0,,0,False,,False,,,False
+1178758,410125,2024,45,FA Cup,England,51,Brighton,0,0,,0,False,,False,,,False
+1178758,410125,2024,1039,Premier League International Cup,World,7191,Brighton U21,0,0,,0,False,,False,,,False
+1185888,446249,2024,61,Ligue 1,France,85,Paris Saint Germain,17,336,6.44,1,False,1,False,11,142,False
+1185888,446249,2024,66,Coupe de France,France,85,Paris Saint Germain,2,13,6.7,0,True,0,False,,5,False
+1185888,446249,2024,2,UEFA Champions League,World,85,Paris Saint Germain,0,0,,0,False,,False,,,False
+1185888,446249,2024,14,UEFA Youth League,World,7921,PSG U19,5,,,0,True,0,True,,,False
+1187629,442044,2024,1068,FA Youth Cup,England,15388,Arsenal U18,3,330,,3,False,0,True,,,False
+1187629,442044,2024,14,UEFA Youth League,World,22371,Arsenal U19,4,317,,1,False,0,True,,,False
+1187629,442044,2024,702,Premier League 2 Division One,England,7189,Arsenal U21,3,37,6.65,0,True,0,False,2,4,False
+1187629,442044,2024,987,U18 Premier League - Championship,England,15388,Arsenal U18,3,37,6.65,0,True,0,False,2,4,False
+1187640,442048,2024,1068,FA Youth Cup,England,15381,Manchester City U18,5,353,,2,False,0,True,,,False
+1187640,442048,2024,886,UEFA U17 Championship - Qualification,World,17949,England U17,2,19,,0,False,0,True,,,False
+1187640,442048,2024,886,UEFA U17 Championship - Qualification,World,,,2,19,,0,False,0,True,,,False
+1187640,442048,2024,46,EFL Trophy,England,7197,Manchester City U21,1,13,6.9,0,False,0,False,1,1,False
+1187640,442048,2024,987,U18 Premier League - Championship,England,15391,Chelsea U18,,,,,False,,False,,,False
+1187640,442048,2024,702,Premier League 2 Division One,England,7197,Manchester City U21,,,,,False,,False,,,False
+1187640,442048,2024,987,U18 Premier League - Championship,England,15381,Manchester City U18,,,,,False,,False,,,False
+1187640,442048,2024,14,UEFA Youth League,World,7914,Manchester City U19,,,,,False,,False,,,False
+1189172,494106,2024,88,Eredivisie,Netherlands,415,Twente,0,0,,0,False,,False,,,False
+1189172,494106,2024,3,UEFA Europa League,World,415,Twente,0,0,,0,False,,False,,,False
+1191444,452697,2024,469,National 3 - Group J,France,9949,Toulouse II,12,975,,1,False,0,True,,,False
+1191444,452697,2024,61,Ligue 1,France,96,Toulouse,0,0,,0,False,,False,,,False
+1191444,452697,2024,66,Coupe de France,France,96,Toulouse,0,0,,0,False,,False,,,False
+1200427,514464,2024,469,National 3 - Group J,France,9949,Toulouse II,3,163,,0,False,0,True,,,False
+1214123,503467,2024,488,U19 Bundesliga,Germany,7954,Hertha BSC U19,2,180,,1,False,0,True,,,False
+1214123,503467,2024,1039,Premier League International Cup,World,22417,Hertha BSC U21,1,44,,0,False,0,True,,,False
+1219752,463988,2024,71,Serie A,Brazil,124,Fluminense,3,1,,0,True,0,False,,,False
+1219752,463988,2024,73,Copa Do Brasil,Brazil,124,Fluminense,0,0,,0,False,,False,,,False
+1219752,463988,2024,13,CONMEBOL Libertadores,World,124,Fluminense,0,0,,0,False,,False,,,False
+1220143,500094,2024,72,Serie B,Brazil,128,Santos,2,11,7.3,0,True,0,False,1,2,False
+1231993,459029,2024,1055,Ettan - Relegation Round,Sweden,16596,Hammarby Talang,9,627,,3,False,0,True,,,False
+1231993,459029,2024,921,UEFA U17 Championship,World,17980,Sweden U17,3,269,,0,False,0,True,,,False
+1231993,459029,2024,886,UEFA U17 Championship - Qualification,World,17980,Sweden U17,2,121,,0,False,0,True,,,False
+1231993,459029,2024,115,Svenska Cupen,Sweden,363,Hammarby FF,3,66,,0,False,0,True,,,False
+1231993,459029,2024,113,Allsvenskan,Sweden,363,Hammarby FF,2,63,7.3,0,False,0,False,1,29,False
+1236677,444116,2024,1000,Segunda División RFEF - Play-offs,Spain,24572,Eibar II,33,2294,,0,False,0,True,,,False
+1236677,444116,2024,1000,Segunda División RFEF - Play-offs,Spain,9590,Espanyol II,,,,,False,,False,,,False
+1240763,475575,2024,119,Superliga,Denmark,398,FC Nordsjaelland,25,1209,7.04,2,False,2,False,9,909,False
+1240763,475575,2024,121,DBU Pokalen,Denmark,398,FC Nordsjaelland,25,1209,7.04,2,False,2,False,9,909,False
+1240763,475575,2024,1039,Premier League International Cup,World,24750,Nordsjælland U21,3,226,,0,False,0,True,,,False
+1241211,496896,2024,469,National 3 - Group J,France,9935,Auxerre II,5,450,,0,False,0,True,,,False
+1241211,496896,2024,61,Ligue 1,France,108,Auxerre,6,62,6.15,0,True,0,False,,23,False
+1241211,496896,2024,14,UEFA Youth League,World,25194,Auxerre AJ U19,6,62,6.15,0,True,0,False,,23,False
+1245948,460853,2024,871,Premier League Cup,England,7195,Leicester City U21,6,509,,2,False,0,True,,,False
+1245948,460853,2024,702,Premier League 2 Division One,England,7195,Leicester City U21,6,174,7.1,1,False,1,False,1,42,False
+1245948,460853,2024,987,U18 Premier League - Championship,England,15394,Leicester City U18,6,174,7.1,1,False,1,False,1,42,False
+1245948,460853,2024,46,EFL Trophy,England,7195,Leicester City U21,3,140,7.13,0,False,0,False,3,48,False
+1245948,460853,2024,39,Premier League,England,46,Leicester,7,118,6.59,0,True,0,False,2,25,False
+1245948,460853,2024,1068,FA Youth Cup,England,15394,Leicester City U18,1,90,,0,False,0,True,,,False
+1245948,460853,2024,45,FA Cup,England,46,Leicester,0,0,,0,False,,False,,,False
+1259085,506384,2024,233,Premier League,Egypt,1577,Al Ahly,1,2,6.3,0,False,0,False,,2,False
+1262996,482469,2024,1000,Segunda División RFEF - Play-offs,Spain,9643,Racing Santander II,22,1878,,1,False,0,True,,,False
+1262996,482469,2024,143,Copa del Rey,Spain,4665,Racing Santander,2,102,5.7,0,False,0,False,,2,False
+1262996,482469,2024,141,Segunda División,Spain,4665,Racing Santander,1,90,6.3,0,False,0,False,,33,False
+1279984,426480,2024,188,A-League,Australia,947,Brisbane Roar,18,1375,6.92,1,False,0,False,6,942,False
+1279984,426480,2024,482,Queensland NPL,Australia,10212,Brisbane Roar II,,,,,False,,False,,,False
+1283311,426626,2024,130,Copa Argentina,Argentina,450,Estudiantes L.P.,9,373,6.58,0,True,0,False,3,235,False
+1283311,426626,2024,128,Liga Profesional Argentina,Argentina,450,Estudiantes L.P.,0,0,,0,False,,False,,,False
+1283311,426626,2024,13,CONMEBOL Libertadores,World,450,Estudiantes L.P.,0,0,,0,False,,False,,,False
+1294399,482903,2024,1068,FA Youth Cup,England,15388,Arsenal U18,4,186,,0,False,0,True,,,False
+1294399,482903,2024,14,UEFA Youth League,World,22371,Arsenal U19,2,70,,0,False,0,True,,,False
+1294399,482903,2024,702,Premier League 2 Division One,England,7189,Arsenal U21,,,,,False,,False,,,False
+1294399,482903,2024,987,U18 Premier League - Championship,England,15388,Arsenal U18,,,,,False,,False,,,False
+1301775,491248,2024,14,UEFA Youth League,World,7885,Barcelona U19,10,795,,4,False,0,True,,,False
+1301775,491248,2024,1006,Primera División RFEF - Play Offs,Spain,712,Barcelona B,14,559,,4,False,0,True,,,False
+1364454,505295,2024,141,Segunda División,Spain,722,Albacete,20,1247,6.89,8,False,1,False,28,123,False
+1371793,510686,2024,705,Campionato Primavera - 1,Italy,24727,Cagliari U20,1,20,,0,False,0,True,,,False
+1375227,509470,2024,14,UEFA Youth League,World,7926,Real Madrid U19,,,,,False,,False,,,False
+1378320,510799,2024,288,Premier Soccer League,South-Africa,2700,Orlando Pirates,9,810,7.22,0,False,1,False,5,240,False
+1378320,510799,2024,12,CAF Champions League,World,2700,Orlando Pirates,3,270,6.63,0,True,0,False,,118,False
+1378320,510799,2024,507,Cup,South-Africa,2700,Orlando Pirates,1,90,7.3,0,True,0,False,,57,False
+1390649,513776,2024,140,La Liga,Spain,537,Leganes,10,551,7.12,2,False,1,False,7,177,False
+1390649,513776,2024,977,Tercera División RFEF - Promotion - Play-offs,Spain,9710,Leganés II,3,147,,0,False,0,True,,,False

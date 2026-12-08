@@ -1,0 +1,501 @@
+tm_player_id,tm_rank,name,age,nationality,club,tm_club_id,position,market_value_eur,api_player_id,api_matched_name,match_status,suspected_mismatch,has_stats_2024,usable_for_analysis
+937958,1,Lamine Yamal,19,Spanien,FC Barcelona,131,Attacker,220000000,386828,Lamine Yamal,matched,False,True,True
+670681,2,João Neves,22,Portugal,Paris Saint-Germain,583,Midfielder,140000000,335051,João Neves,matched,False,True,True
+1390649,3,Yan Diomande,20,Elfenbeinküste,Real Madrid,418,Attacker,120000000,513776,Y. Diomande,matched,False,True,True
+914562,4,Désiré Doué,21,Frankreich|Elfenbeinküste,Paris Saint-Germain,583,Attacker,120000000,343027,D. Doué,matched,False,True,True
+861410,5,Arda Güler,21,Türkei,Real Madrid,418,Midfielder,100000000,291964,A. Güler,matched,False,True,True
+962110,6,Pau Cubarsí,19,Spanien,FC Barcelona,131,Defender,100000000,396623,Pau Cubarsí Paredes,matched,False,True,True
+792380,7,Aleksandar Pavlovic,22,Deutschland|Serbien,FC Bayern München,27,Midfielder,90000000,328033,A. Pavlović,matched,False,True,True
+1097139,8,Ayyoub Bouaddi,19,Marokko|Frankreich,Manchester City,281,Midfielder,90000000,438688,A. Bouaddi,matched,False,True,True
+810092,9,Warren Zaïre-Emery,20,Frankreich|Martinique,Paris Saint-Germain,583,Midfielder,80000000,336657,W. Zaïre-Emery,matched,False,True,True
+948294,10,Nico Paz,22,Argentinien|Spanien,Como 1907,1047,Midfielder,80000000,521027,Nicolas Paz,matched,True,False,False
+1056993,11,Estêvão,19,Brasilien,FC Chelsea,631,Attacker,80000000,306974,Estevão Henrique,matched,False,False,False
+845654,12,Kenan Yıldız,21,Türkei|Deutschland,Juventus Turin,506,Attacker,75000000,693018,K. Yildiz,matched,False,False,False
+744149,13,Adam Wharton,22,England,Crystal Palace,873,Midfielder,75000000,288102,A. Wharton,matched,False,True,True
+820374,14,Kobbie Mainoo,21,England|Ghana,Manchester United,985,Midfielder,75000000,284322,K. Mainoo,matched,False,True,True
+743413,15,Nico O'Reilly,21,England|Jamaika,Manchester City,281,Defender,70000000,307123,N. O&apos;Reilly,matched,False,True,True
+880245,16,Mateus Fernandes,22,Portugal,Tottenham Hotspur,148,Midfielder,70000000,,,unmatched,False,False,False
+955357,17,Junior Kroupi,20,Frankreich|Portugal,AFC Bournemouth,989,Attacker,70000000,,,unmatched,False,False,False
+973085,18,Carlos Baleba,22,Kamerun,Manchester United,985,Midfielder,65000000,356041,C. Baleba,matched,False,True,True
+892160,19,Luka Vuskovic,19,Kroatien,Brighton & Hove Albion,1237,Defender,65000000,387521,L. Vušković,matched,False,True,True
+927353,20,Johan Manzambi,21,Schweiz,Aston Villa,405,Midfielder,65000000,406244,J. Manzambi,matched,False,True,True
+890721,21,Myles Lewis-Skelly,20,England|Barbados,FC Arsenal,11,Midfielder,65000000,313245,M. Lewis-Skelly,matched,False,True,True
+1004301,22,Jérémy Jacquet,21,Frankreich|Guadeloupe,FC Liverpool,31,Defender,65000000,367636,J. Jacquet,matched,False,True,True
+890290,23,Dean Huijsen,21,Spanien|Niederlande,Real Madrid,418,Defender,60000000,361497,D. Huijsen,matched,False,True,True
+1075147,24,Lennart Karl,18,Deutschland,FC Bayern München,27,Midfielder,60000000,,,unmatched,False,False,False
+1012564,25,Rayan,20,Brasilien,AFC Bournemouth,989,Attacker,60000000,304395,Rayan Muñoz,matched,False,False,False
+918969,26,Lamine Camara,22,Senegal,AS Monaco,162,Midfielder,55000000,,,unmatched,False,False,False
+670858,27,Lewis Hall,22,England,Newcastle United,762,Defender,55000000,284492,L. Hall,matched,False,True,True
+724129,28,Matias Fernandez-Pardo,21,Belgien|Spanien,Newcastle United,762,Attacker,55000000,340077,M. Fernandez-Pardo,matched,False,True,True
+1012534,29,Yankuba Minteh,22,Gambia,Brighton & Hove Albion,1237,Attacker,55000000,383685,Y. Minteh,matched,False,True,True
+1185888,30,Ibrahim Mbaye,18,Senegal|Frankreich,Aston Villa,405,Attacker,50000000,446249,I. Mbaye,matched,False,True,True
+1187629,31,Max Dowman,16,England,FC Arsenal,11,Attacker,50000000,442044,M. Dowman,matched,False,True,True
+926993,32,Victor Froholdt,20,Dänemark,FC Porto,720,Midfielder,50000000,388872,Victor Mow Froholdt,matched,False,True,True
+743591,33,Sávio,22,Brasilien,Tottenham Hotspur,148,Attacker,50000000,165596,Savio,matched,False,False,False
+905011,34,Ibrahim Maza,21,Algerien|Deutschland,Bayer 04 Leverkusen,15,Midfielder,50000000,380587,I. Maza,matched,False,True,True
+930781,35,Pio Esposito,21,Italien,Inter Mailand,46,Attacker,50000000,,,unmatched,False,False,False
+1067904,36,Bazoumana Touré,20,Elfenbeinküste,Newcastle United,762,Attacker,50000000,387643,B. Touré,matched,False,True,True
+1108466,37,Rio Ngumoha,18,England|Nigeria,FC Liverpool,31,Attacker,50000000,452685,R. Ngumoha,matched,False,True,True
+1168219,38,Said El Mala,20,Deutschland,1.FC Köln,3,Attacker,50000000,432310,S. El Mala,matched,False,True,True
+763079,39,Abdukodir Khusanov,22,Usbekistan,Manchester City,281,Defender,50000000,360114,A. Khusanov,matched,False,True,True
+894914,40,Antonio Nusa,21,Norwegen|Nigeria,RB Leipzig,23826,Attacker,45000000,,,unmatched,False,False,False
+1057316,41,Franco Mastantuono,19,Argentinien|Italien,AC Florenz,430,Attacker,45000000,,,unmatched,False,False,False
+655006,42,Diego Moreira,22,Belgien|Portugal,AC Mailand,5,Midfielder,45000000,335056,Diego Moreira,matched,False,True,True
+816585,43,Can Uzun,21,Türkei|Deutschland,Eintracht Frankfurt,24,Midfielder,45000000,339887,C. Uzun,matched,False,True,True
+904802,44,Jorrel Hato,20,Niederlande|Curacao,FC Chelsea,631,Defender,45000000,341642,J. Hato,matched,False,True,True
+743600,45,Andrey Santos,22,Brasilien,Manchester United,985,Midfielder,45000000,,,unmatched,False,False,False
+923831,46,Leny Yoro,21,Frankreich|Elfenbeinküste,Manchester United,985,Defender,45000000,342970,L. Yoro,matched,False,True,True
+948278,47,Jacobo Ramón,21,Spanien,Como 1907,1047,Defender,45000000,,,unmatched,False,False,False
+895937,48,Marco Palestra,21,Italien,FC Chelsea,631,Defender,45000000,383018,M. Palestra,matched,False,True,True
+822959,49,Tom Bischof,21,Deutschland,FC Bayern München,27,Midfielder,45000000,325975,T. Bischof,matched,False,True,True
+1138758,50,Geovany Quenda,19,Portugal|Guinea-Bissau,FC Chelsea,631,Attacker,42000000,,,unmatched,False,False,False
+974982,51,Ousmane Diomande,22,Elfenbeinküste,Nottingham Forest,703,Defender,42000000,354753,O. Diomande,matched,False,True,True
+727089,52,Noah Sadiki,21,DR Kongo|Belgien,AFC Sunderland,289,Midfielder,40000000,365331,N. Sadiki,matched,False,True,True
+849410,53,Valentín Barco,22,Argentinien,FC Chelsea,631,Midfielder,40000000,319572,V. Barco,matched,False,True,True
+646750,54,Cristhian Mosquera,22,Spanien|Kolumbien,FC Arsenal,11,Defender,40000000,333682,Cristhian Mosquera,matched,False,True,True
+823486,55,Michael Kayode,22,Italien|Nigeria,FC Brentford,1148,Defender,40000000,342022,M. Kayode,matched,False,True,True
+1077175,56,Honest Ahanor,18,Italien|Nigeria,Crystal Palace,873,Defender,40000000,453906,H. Ahanor,matched,False,True,True
+1060087,57,Charalampos Kostoulas,19,Griechenland,Brighton & Hove Albion,1237,Attacker,40000000,392482,C. Kostoulas,matched,False,True,True
+991268,58,Samu Aghehowa,22,Spanien|Nigeria,FC Porto,720,Attacker,40000000,,,unmatched,False,False,False
+796297,59,Jobe Bellingham,21,England|Irland,Borussia Dortmund,16,Midfielder,40000000,,,unmatched,False,False,False
+903693,60,Senny Mayulu,20,Frankreich|DR Kongo,Paris Saint-Germain,583,Midfielder,40000000,,,unmatched,False,False,False
+866246,61,Lucas Bergvall,20,Schweden,Tottenham Hotspur,148,Midfielder,40000000,347316,L. Bergvall,matched,False,True,True
+670103,62,Andreas Schjelderup,22,Norwegen,Benfica Lissabon,294,Attacker,40000000,,,unmatched,False,False,False
+1018920,63,Marc Bernal,19,Spanien,FC Barcelona,131,Midfielder,40000000,384287,Miguel Bernal,matched,True,False,False
+1011131,64,Josh King,19,England,FC Fulham,931,Midfielder,40000000,284598,J. King,matched,True,False,False
+748804,65,Mika Godts,21,Belgien,Paris Saint-Germain,583,Attacker,40000000,340153,M. Godts,matched,False,True,True
+1063338,66,Carlos Espí,21,Spanien,Real Madrid,418,Attacker,40000000,,,unmatched,False,False,False
+1364454,67,Christian Kofane,20,Kamerun,Bayer 04 Leverkusen,15,Attacker,40000000,505295,Christian Kofane,matched,False,True,True
+1000674,68,Gianluca Prestianni,20,Argentinien|Italien,Benfica Lissabon,294,Attacker,40000000,,,unmatched,False,False,False
+971570,69,Endrick,20,Brasilien,Real Madrid,418,Attacker,40000000,377122,Endrick,matched,False,True,True
+957653,70,Rodrigo Mora,19,Portugal,AS Rom,12,Midfielder,38000000,,,unmatched,False,False,False
+943837,71,Vitor Roque,21,Brasilien,SE Palmeiras São Paulo,1023,Attacker,38000000,340279,Vitor Roque,matched,False,True,True
+571604,72,Giorgio Scalvini,22,Italien,Atalanta Bergamo,800,Defender,38000000,289761,G. Scalvini,matched,False,True,True
+1061282,73,Assane Diao,21,Senegal|Spanien,Como 1907,1047,Attacker,35000000,282532,A. Diao,matched,True,False,False
+654982,74,Bilal El Khannouss,22,Marokko|Belgien,VfB Stuttgart,79,Midfielder,35000000,340573,B. El Khannouss,matched,False,True,True
+876631,75,Habib Diarra,22,Senegal|Frankreich,AFC Sunderland,289,Midfielder,35000000,327631,H. Diarra,matched,False,True,True
+990148,76,Konstantinos Karetsas,19,Griechenland|Belgien,Borussia Dortmund,16,Midfielder,35000000,404891,K. Karetsas,matched,False,True,True
+890719,77,Ethan Nwaneri,19,England|Nigeria,Borussia Dortmund,16,Midfielder,35000000,313236,E. Nwaneri,matched,False,True,True
+922693,78,Archie Gray,20,England|Schottland,Tottenham Hotspur,148,Defender,35000000,519046,Anthony Gray,matched,True,False,False
+924117,79,Finn Jeltsch,20,Deutschland,VfB Stuttgart,79,Defender,35000000,394734,Finn Jeltsch,matched,False,True,True
+1111589,80,El Hadji Malick Diouf,21,Senegal,FC Brentford,1148,Defender,35000000,409303,E. Diouf,matched,False,True,True
+867688,81,Jack Hinshelwood,21,England,Brighton & Hove Albion,1237,Midfielder,35000000,305730,J. Hinshelwood,matched,False,True,True
+935230,82,Gonzalo García,22,Spanien,FC Fulham,931,Attacker,35000000,,,unmatched,False,False,False
+1006411,83,Jaydee Canvot,20,Frankreich|Senegal,Crystal Palace,873,Defender,35000000,412759,J. Canvot,matched,False,True,True
+717329,84,Nicolò Tresoldi,22,Deutschland|Italien,Club Brügge,2282,Attacker,35000000,287923,N. Tresoldi,matched,False,True,True
+926952,85,Patrick Dorgu,22,Dänemark|Nigeria,Manchester United,985,Attacker,35000000,,,unmatched,False,False,False
+893661,86,Joel Ordóñez,22,Ecuador,Club Brügge,2282,Defender,33000000,354027,J. Ordoñez,matched,False,True,True
+780136,87,Aleksandar Stanković,21,Serbien|Italien,Inter Mailand,46,Midfielder,32000000,342230,A. Stanković,matched,False,True,True
+929994,88,Kerim Alajbegovic,19,Bosnien-Herzegowina|Deutschland,Juventus Turin,506,Attacker,32000000,395559,Kerim-Sam Alajbegović,matched,False,True,True
+717411,89,Yegor Yarmolyuk,22,Ukraine,FC Brentford,1148,Midfielder,32000000,263538,Y. Yarmolyuk,matched,False,True,True
+849520,90,Santiago Castro,22,Argentinien|Italien,AS Rom,12,Attacker,32000000,,,unmatched,False,False,False
+922769,91,Lewis Miley,20,England,Newcastle United,762,Midfielder,30000000,328105,L. Miley,matched,False,True,True
+1107733,92,Harrison Armstrong,19,England,FC Everton,29,Midfielder,30000000,405360,H. Armstrong,matched,False,True,True
+1020191,93,Ismaëlo Ganiou,21,Frankreich|Burkina Faso,RC Lens,826,Defender,30000000,369500,I. Ganiou,matched,False,True,True
+1078163,94,Ayden Heaven,20,England|Ghana,Manchester United,985,Defender,30000000,402329,A. Heaven,matched,False,True,True
+1004708,95,Josh Acheampong,20,England|Ghana,FC Chelsea,631,Defender,30000000,366735,Joshua Kofi Acheampong,matched,False,True,True
+743515,96,Robin Risser,21,Frankreich,RC Lens,826,Goalkeeper,30000000,347211,R. Risser,matched,False,True,True
+952282,97,Afonso Moreira,21,Portugal,Bayer 04 Leverkusen,15,Attacker,30000000,22627,A. Moreira,matched,True,False,False
+660867,98,Julio Enciso,22,Paraguay,Ipswich Town,677,Midfielder,30000000,70747,J. Enciso,matched,False,True,True
+667457,99,Leon Avdullahu,22,Kosovo|Schweiz,TSG 1899 Hoffenheim,533,Midfielder,30000000,390586,L. Avdullahu,matched,False,True,True
+1190411,100,Jesús Rodríguez,21,Spanien,Como 1907,1047,Attacker,30000000,,,unmatched,False,False,False
+743386,101,Malick Fofana,21,Belgien|Guinea,AFC Sunderland,289,Attacker,30000000,104133,M. Fofana,matched,True,False,False
+1082631,102,Allan,22,Brasilien,Manchester City,281,Attacker,30000000,123557,Allan Pérez,matched,False,False,False
+813137,103,Niccolò Pisilli,22,Italien,AS Rom,12,Midfielder,30000000,356888,N. Pisilli,matched,False,True,True
+1005575,104,Vitor Reis,20,Brasilien,Manchester City,281,Defender,30000000,406814,Vitor Reis,matched,False,True,True
+997903,105,Givairo Read,20,Niederlande|Suriname,Feyenoord Rotterdam,234,Defender,30000000,359390,G. Read,matched,False,True,True
+1004725,106,William Gomes,20,Brasilien,FC Porto,720,Attacker,30000000,,,unmatched,False,False,False
+1279526,107,Christ Inao Oulaï,20,Elfenbeinküste,AC Florenz,430,Midfielder,28000000,,,unmatched,False,False,False
+1084638,108,Karim Coulibaly,19,Deutschland|Elfenbeinküste,Racing Straßburg,667,Defender,28000000,334549,K. Coulibaly,matched,True,False,False
+720286,109,Aleksey Batrakov,21,Russland,Galatasaray,141,Midfielder,28000000,401073,A. Batrakov,matched,False,True,True
+700106,110,Brajan Gruda,22,Deutschland|Albanien,RB Leipzig,23826,Midfielder,28000000,328225,B. Gruda,matched,False,True,True
+1075577,111,Joane Gadou,19,Frankreich|Elfenbeinküste,Borussia Dortmund,16,Defender,28000000,,,unmatched,False,False,False
+981196,112,Joaquin Seys,21,Belgien,Club Brügge,2282,Defender,27000000,375974,J. Seys,matched,False,True,True
+1105541,113,Nathan De Cat,18,Belgien,TSG 1899 Hoffenheim,533,Midfielder,27000000,,,unmatched,False,False,False
+947411,114,Chris Rigg,19,England,AFC Sunderland,289,Midfielder,25000000,339201,C. Rigg,matched,False,True,True
+655217,115,Samson Baidoo,22,Österreich,RC Lens,826,Defender,25000000,322984,S. Baidoo,matched,False,True,True
+859035,116,Kees Smit,20,Niederlande,AZ Alkmaar,1090,Midfielder,25000000,,,unmatched,False,False,False
+1162012,117,Oskar Pietuszewski,18,Polen,FC Porto,720,Attacker,25000000,442540,O. Pietuszewski,matched,False,True,True
+651580,118,Matvey Kislyak,21,Russland,ZSKA Moskau,2410,Midfielder,25000000,408728,M. Kislyak,matched,False,True,True
+743599,119,Emersonn,22,Brasilien,Ipswich Town,677,Attacker,25000000,321648,Emersonn,matched,False,True,True
+743384,120,Chemsdine Talbi,21,Marokko|Belgien,AFC Sunderland,289,Attacker,25000000,,,unmatched,False,False,False
+1018912,121,Xavi Espart,19,Spanien,FC Barcelona,131,Defender,25000000,568001,X. Espart,matched,True,False,False
+939964,122,Jean-Mattéo Bahoya,21,Frankreich|Kamerun,Leeds United,399,Attacker,25000000,369674,J. Bahoya,matched,False,True,True
+628451,123,Roméo Lavia,22,Belgien|Ghana,FC Chelsea,631,Midfielder,25000000,282125,R. Lavia,matched,False,True,True
+646740,124,Gavi,22,Spanien,FC Barcelona,131,Midfielder,25000000,296667,Gavi,matched,False,True,True
+984096,125,Jair Cunha,21,Brasilien,Nottingham Forest,703,Defender,25000000,394343,Jorge Cunha,matched,True,False,False
+1155723,126,Gilberto Mora,18,Mexiko,Club Tijuana,13353,Midfielder,25000000,,,unmatched,False,False,False
+1073632,127,Vasilije Kostov,18,Serbien,Roter Stern Belgrad,159,Midfielder,25000000,462208,V. Kostov,matched,False,True,True
+975347,128,Aladji Bamba,20,Frankreich|Guinea,Newcastle United,762,Midfielder,25000000,398684,A. Bamba,matched,True,False,False
+1421433,129,Zadok Yohanna,19,Nigeria,Brighton & Hove Albion,1237,Attacker,25000000,524411,Z. Yohanna,matched,False,False,False
+670882,130,Jamie Gittens,22,England|Barbados,FC Chelsea,631,Attacker,25000000,286894,J. Bynoe-Gittens,matched,False,True,True
+1018938,131,Jon Martín,20,Spanien,Real Sociedad San Sebastián,681,Defender,25000000,,,unmatched,False,False,False
+1191444,132,Dayann Méthalie,20,Frankreich|Martinique,AFC Sunderland,289,Defender,25000000,452697,D. Methalie,matched,False,True,True
+1029227,133,Breno Bidon,21,Brasilien|Italien,Corinthians São Paulo,199,Midfielder,25000000,,,unmatched,False,False,False
+701057,134,Rico Lewis,22,England|Jamaika,Manchester City,281,Defender,25000000,280656,R. Lewis,matched,True,True,False
+936874,135,Tyrique George,20,England|Nigeria,FC Everton,29,Attacker,25000000,,,unmatched,False,False,False
+1086619,136,Giovanni Leoni,19,Italien,FC Liverpool,31,Defender,25000000,409047,G. Leoni,matched,False,True,True
+834397,137,Mike Penders,21,Belgien,FC Chelsea,631,Goalkeeper,25000000,340151,M. Penders,matched,False,True,True
+923945,138,Noahkai Banks,19,Deutschland|Vereinigte Staaten,FC Augsburg,167,Defender,25000000,413065,Noahkai Kai Daniel Banks,matched,False,True,True
+819636,139,Dzenan Pejcinovic,21,Deutschland|Montenegro,VfB Stuttgart,79,Attacker,25000000,342188,D. Pejčinović,matched,False,True,True
+948279,140,Chema Andrés,21,Spanien,Brighton & Hove Albion,1237,Midfielder,24000000,,,unmatched,False,False,False
+945021,141,Anan Khalaili,22,Israel,Crystal Palace,873,Defender,23000000,338735,A. Khalaili,matched,False,True,True
+931838,142,Hugo Larsson,22,Schweden,FC Fulham,931,Midfielder,23000000,118084,H. Larsson,matched,True,False,False
+1230661,143,Mateus Mané,19,Portugal|England,Wolverhampton Wanderers,543,Attacker,23000000,666717,Mane,matched,True,False,False
+742451,144,Carlos Forbs,22,Portugal|Guinea-Bissau,Club Brügge,2282,Attacker,23000000,,,unmatched,False,False,False
+864121,145,Abdul Fatawu,22,Ghana,Ipswich Town,677,Attacker,23000000,,,unmatched,False,False,False
+1111063,146,Sean Steur,18,Niederlande,Newcastle United,762,Midfielder,22000000,469321,Sean Steur,matched,False,True,True
+1240763,147,Caleb Yirenkyi,20,Ghana,Coventry City,990,Midfielder,22000000,475575,Caleb Marfo Yirenkyi,matched,False,True,True
+910905,148,Mamadou Sarr,21,Senegal|Frankreich,Real Sociedad San Sebastián,681,Defender,22000000,276184,M. Sarr,matched,False,True,True
+887638,149,Davide Bartesaghi,20,Italien,AC Mailand,5,Defender,22000000,374359,D. Bartesaghi,matched,False,True,True
+897424,150,Assan Ouédraogo,20,Deutschland|Burkina Faso,RB Leipzig,23826,Midfielder,22000000,124185,A. Ouédraogo,matched,True,False,False
+741257,151,Álex Jiménez,21,Spanien,AC Florenz,430,Defender,22000000,186498,Alejandro Jiménez,matched,False,False,False
+801734,152,Mathys Tel,21,Frankreich|Guadeloupe,Tottenham Hotspur,148,Attacker,22000000,,,unmatched,False,False,False
+718303,153,Ernest Poku,22,Niederlande|Ghana,Besiktas JK,114,Attacker,22000000,312840,E. Poku,matched,False,True,True
+1178758,154,Malick Yalcouyé,21,Elfenbeinküste|Mali,Brighton & Hove Albion,1237,Midfielder,22000000,410125,M. Yalcouyé,matched,False,True,True
+1130514,155,Samir El Mourabet,21,Marokko|Frankreich,Racing Straßburg,667,Midfielder,22000000,415431,S. El Mourabet,matched,False,True,True
+865682,156,Ezechiel Banzuzi,21,DR Kongo|Niederlande,RB Leipzig,23826,Midfielder,22000000,343286,E. Banzuzi,matched,False,True,True
+900909,157,Paul Wanner,20,Österreich|Deutschland,PSV Eindhoven,383,Midfielder,22000000,327895,P. Wanner,matched,False,True,True
+811779,158,Alejandro Garnacho,22,Argentinien|Spanien,Aston Villa,405,Attacker,22000000,284324,A. Garnacho,matched,False,True,True
+915418,159,Jannik Schuster,20,Österreich,FC Brentford,1148,Defender,22000000,441271,Jannik Schuster,matched,False,True,True
+929090,160,Franculino,22,Guinea-Bissau|Portugal,Trabzonspor,449,Attacker,22000000,340625,Franculino Djú,matched,False,True,True
+982575,161,Gustavo Sá,22,Portugal,Olympiakos Piräus,683,Midfielder,22000000,,,unmatched,False,False,False
+1064471,162,Fer López,22,Spanien,Wolverhampton Wanderers,543,Midfielder,22000000,,,unmatched,False,False,False
+711999,163,Lesley Ugochukwu,22,Frankreich|Nigeria,Galatasaray,141,Midfielder,22000000,270508,L. Ugochukwu,matched,False,True,True
+986288,164,Sidiki Chérif,19,Frankreich|Guinea,Coventry City,990,Attacker,22000000,421875,S. Cherif,matched,False,True,True
+1226357,165,Brian Madjo,17,England|Luxemburg,Aston Villa,405,Attacker,22000000,514519,Brian Madjo,matched,False,False,False
+660860,166,Diego Coppola,22,Italien|Niederlande,Paris FC,10004,Defender,20000000,342063,D. Coppola,matched,False,True,True
+669380,167,Konstantinos Koulierakis,22,Griechenland,AS Rom,12,Defender,20000000,162409,K. Koulierakis,matched,False,True,True
+946883,168,Iván Fresneda,22,Spanien,Sporting Lissabon,336,Defender,20000000,341700,Iván Fresneda,matched,False,True,True
+684315,169,Nnamdi Collins,22,Deutschland|Nigeria,Eintracht Frankfurt,24,Defender,20000000,269531,N. Collins,matched,False,True,True
+1034853,170,Nobel Mendy,22,Senegal|Guinea-Bissau,Hull City,3008,Defender,20000000,358431,N. Mendy,matched,False,True,True
+810895,171,Eliesse Ben Seghir,21,Marokko|Frankreich,Bayer 04 Leverkusen,15,Attacker,20000000,343320,E. Ben Seghir,matched,False,True,True
+1153105,172,Yassir Zabiri,21,Marokko,Racing Santander,630,Attacker,20000000,,,unmatched,False,False,False
+651005,173,Cher Ndour,22,Italien|Senegal,AC Florenz,430,Midfielder,20000000,311083,C. Ndour,matched,False,True,True
+1074628,174,Arthur Avom,21,Kamerun,FC Lorient,1158,Midfielder,20000000,402265,A. Avom,matched,False,True,True
+571149,175,Gjivai Zechiël,22,Niederlande|Suriname,Feyenoord Rotterdam,234,Midfielder,20000000,425819,G. Zechiël,matched,False,True,True
+743496,176,Kévin Danois,22,Frankreich|Guadeloupe,AJ Auxerre,290,Midfielder,20000000,323625,K. Danois,matched,False,True,True
+745173,177,Mamadou Coulibaly,22,Frankreich|Mali,AS Monaco,162,Midfielder,20000000,349562,M. Coulibaly,matched,False,True,True
+747720,178,Jayden Addai,21,Niederlande|Ghana,Como 1907,1047,Attacker,20000000,354533,J. Addai,matched,False,True,True
+989112,179,Veljko Milosavljević,19,Serbien,AFC Bournemouth,989,Defender,20000000,412719,Veljko Milosavljević,matched,False,True,True
+1004741,180,Pedro,20,Brasilien,Zenit St. Petersburg,964,Attacker,20000000,,,unmatched,False,False,False
+1134251,181,Abdelhamid Ait Boudlal,20,Marokko,FC Stade Rennes,273,Defender,20000000,417830,A. Ait Boudlal,matched,False,True,True
+961297,182,Rodrigo Mendoza,21,Spanien,Atlético Madrid,13,Midfielder,20000000,341371,Rodrigo Mendoza,matched,False,True,True
+1151929,183,Gessime Yassine,21,Marokko|Frankreich,Racing Straßburg,667,Attacker,20000000,,,unmatched,False,False,False
+906329,184,Roger Fernandes,21,Portugal|Guinea-Bissau,Al-Ittihad Club,8023,Attacker,20000000,,,unmatched,False,False,False
+1191154,185,Ibrahima Ba,21,Senegal,Sporting Lissabon,336,Defender,20000000,,,unmatched,False,False,False
+923832,186,Nathan Zézé,21,Frankreich|Elfenbeinküste,NEOM SC,34911,Defender,20000000,343359,N. Zézé,matched,False,True,True
+964087,187,Alphadjo Cisse,20,Italien|Guinea,AC Mailand,5,Midfielder,20000000,359100,A. Cissè,matched,False,True,True
+1105547,188,Lucca Brughmans,18,Belgien,KRC Genk,1184,Goalkeeper,20000000,,,unmatched,False,False,False
+1375227,189,Thiago Pitarch,19,Spanien|Marokko,Real Madrid,418,Midfielder,20000000,509470,Thiago Pitarch,matched,False,True,True
+1058359,190,Samuele Inácio,18,Italien|Brasilien,Borussia Dortmund,16,Attacker,20000000,478991,S. Inacio,matched,False,True,True
+935828,191,Mohamed Alì Zoma,22,Italien|Elfenbeinküste,1.FC Nürnberg,4,Attacker,20000000,,,unmatched,False,False,False
+660438,192,Orri Óskarsson,22,Island,Real Sociedad San Sebastián,681,Attacker,20000000,61774,O. Óskarsson,matched,False,True,True
+1171981,193,Mathys Detourbet,19,Frankreich,AS Monaco,162,Attacker,20000000,462278,M. Detourbet,matched,False,True,True
+948275,194,Álvaro Rodríguez,22,Uruguay|Spanien,AFC Bournemouth,989,Attacker,20000000,,,unmatched,False,False,False
+764859,195,Williot Swedberg,22,Schweden,Celta Vigo,940,Attacker,20000000,269163,W. Swedberg,matched,False,True,True
+881116,196,Darío Osorio,22,Chile,Crystal Palace,873,Attacker,20000000,679222,D. Osorio,matched,True,False,False
+1214123,197,Kennet Eichhorn,17,Deutschland,Bayer 04 Leverkusen,15,Midfielder,20000000,503467,K. Eichhorn,matched,False,True,True
+964426,198,Christos Mouzakitis,19,Griechenland,Hull City,3008,Midfielder,20000000,392514,C. Mouzakitis,matched,False,True,True
+1363293,199,Patrick Zabi,20,Elfenbeinküste,Paris FC,10004,Midfielder,20000000,,,unmatched,False,False,False
+1241211,200,Rudy Matondo,18,Frankreich|Kongo,Paris FC,10004,Midfielder,20000000,496896,R. Matondo,matched,False,True,True
+934878,201,Jeff Ekhator,20,Italien|Nigeria,Juventus Turin,506,Attacker,18000000,451504,J. Ekhator,matched,False,True,True
+1131161,202,Robinio Vaz,19,Frankreich|Guinea-Bissau,Hull City,3008,Attacker,18000000,,,unmatched,False,False,False
+1141560,203,Kader Meïté,19,Elfenbeinküste|Frankreich,Al-Hilal SFC,1114,Attacker,18000000,,,unmatched,False,False,False
+817665,204,Pablo,22,Brasilien|Portugal,West Ham United,379,Attacker,18000000,,,unmatched,False,False,False
+923759,205,Valentin Atangana,21,Frankreich|Kamerun,Al-Ahli SFC,18487,Midfielder,18000000,343351,V. Atangana Edoa,matched,False,True,True
+735701,206,Ruben van Bommel,22,Niederlande,PSV Eindhoven,383,Attacker,18000000,,,unmatched,False,False,False
+787912,207,El Chadaille Bitshiabu,21,Frankreich|DR Kongo,Galatasaray,141,Defender,18000000,268571,E. Bitshiabu,matched,False,True,True
+746712,208,Pietro Comuzzo,21,Italien,FC Turin,416,Defender,18000000,396637,P. Comuzzo,matched,False,True,True
+1045123,209,Trey Nyoni,19,England|Simbabwe,FC Liverpool,31,Midfielder,18000000,397997,T. Nyoni,matched,False,True,True
+991487,210,Abdoul Ouattara,21,Elfenbeinküste|Frankreich,Ipswich Town,677,Defender,18000000,358166,A. Ouattara,matched,False,True,True
+1011147,211,Mikey Moore,19,England|Wales,1.FC Köln,3,Attacker,18000000,546846,M. Moore,matched,True,False,False
+743498,212,Wilson Odobert,21,Frankreich|Martinique,Tottenham Hotspur,148,Attacker,18000000,336564,W. Odobert,matched,False,True,True
+923757,213,Ewen Jaouen,20,Frankreich|Deutschland,Newcastle United,762,Goalkeeper,18000000,329640,E. Jaouen,matched,False,True,True
+912902,214,Guillaume Restes,21,Frankreich|Elfenbeinküste,FC Toulouse,415,Goalkeeper,18000000,325346,G. Restes,matched,False,True,True
+926978,215,Lucas Høgsberg,20,Dänemark,Racing Straßburg,667,Defender,18000000,,,unmatched,False,False,False
+645686,216,Lamare Bogarde,22,Niederlande|Suriname,Aston Villa,405,Midfielder,18000000,284457,L. Bogarde,matched,False,True,True
+1189172,217,Ruud Nijstad,18,Niederlande,FC Twente Enschede,317,Defender,18000000,494106,R. Nijstad,matched,False,True,True
+879768,218,Will Lankshear,21,England,FC Middlesbrough,641,Attacker,18000000,393195,W. Lankshear,matched,False,True,True
+967346,219,Eliezer Mayenda,21,Spanien|Frankreich,FC Stade Rennes,273,Attacker,18000000,349799,Eliezer Mayenda,matched,False,True,True
+1073748,220,Kacper Potulski,19,Polen,1.FSV Mainz 05,39,Defender,18000000,442546,K. Potulski,matched,False,True,True
+950091,221,Stefanos Tzimas,20,Griechenland,Brighton & Hove Albion,1237,Attacker,18000000,343311,S. Tzimas,matched,False,True,True
+866655,222,Tyler Dibling,20,England,FC Everton,29,Attacker,17000000,,,unmatched,False,False,False
+807386,223,Conrad Harder,21,Dänemark,Racing Straßburg,667,Attacker,17000000,419916,C. Harder,matched,False,True,True
+597432,224,Leopold Querfeld,22,Österreich,1.FC Union Berlin,89,Defender,17000000,288206,L. Querfeld,matched,False,True,True
+1070979,225,Wael Mohya,17,Deutschland|Marokko,Borussia Mönchengladbach,18,Midfielder,17000000,501906,W. Mohya,matched,False,True,True
+983677,226,Mats Rots,20,Niederlande,TSG 1899 Hoffenheim,533,Defender,16000000,408853,M. Rots,matched,False,True,True
+745851,227,Sydie Peck,22,England,Sheffield United,350,Midfielder,16000000,312256,Sydie Peck,matched,False,True,True
+1221818,228,André,20,Brasilien,Corinthians São Paulo,199,Midfielder,16000000,,,unmatched,False,False,False
+1228661,229,Gabriel Mec,18,Brasilien,FC Porto,720,Attacker,16000000,507527,Gabriel Mec,matched,False,False,False
+670717,230,Dário Essugo,21,Portugal|Angola,Racing Straßburg,667,Midfielder,15000000,308678,Dário Essugo,matched,False,True,True
+926694,231,Arthur Vermeeren,21,Belgien,Royal Antwerpen FC,1096,Midfielder,15000000,340154,A. Vermeeren,matched,False,True,True
+1058514,232,Montrell Culbreath,19,Deutschland|Vereinigte Staaten,Bayer 04 Leverkusen,15,Attacker,15000000,,,unmatched,False,False,False
+655012,233,Lucas Stassin,21,Belgien,FC Sevilla,368,Attacker,15000000,322560,L. Stassin,matched,False,True,True
+742770,234,Mohamed Touré,22,Australien|Liberia,Norwich City,1123,Attacker,15000000,198352,M. Touré,matched,False,True,True
+670688,235,Youssef Chermiti,22,Portugal|Tunesien,Glasgow Rangers,124,Attacker,15000000,330412,Youssef Chermiti,matched,False,True,True
+1294120,236,Flávio Gonçalves,19,Portugal|Frankreich,Sporting Lissabon,336,Attacker,15000000,,,unmatched,False,False,False
+670847,237,Mohamed-Ali Cho,22,Frankreich|England,Hull City,3008,Attacker,15000000,,,unmatched,False,False,False
+846310,238,Oscar Højlund,21,Dänemark,Eintracht Frankfurt,24,Midfielder,15000000,339874,O. HÃ¸jlund,matched,False,True,True
+834899,239,Felipe Augusto,22,Brasilien,Zenit St. Petersburg,964,Attacker,15000000,306854,Felipe Augusto,matched,False,True,True
+648046,240,Evan Ferguson,22,Irland|England,Brighton & Hove Albion,1237,Attacker,15000000,129643,E. Ferguson,matched,False,True,True
+649317,241,Jhon Durán,22,Kolumbien,Benfica Lissabon,294,Attacker,15000000,13489,J. Durán,matched,False,True,True
+1169411,242,Luca Weinhandl,17,Österreich,SK Sturm Graz,122,Midfielder,15000000,461977,Luca Weinhandl,matched,False,True,True
+1002305,243,Sondre Ørjasæter,22,Norwegen,FC Twente Enschede,317,Attacker,15000000,,,unmatched,False,False,False
+1035765,244,Ilyas Ansah,22,Deutschland|Ghana,Hull City,3008,Attacker,15000000,380873,Ilyas  Ansah,matched,False,True,True
+802515,245,Noah Nartey,21,Dänemark|Ghana,Olympique Lyon,1041,Midfielder,15000000,361352,N. Nartey,matched,False,True,True
+1105532,246,Jorthy Mokio,18,DR Kongo|Belgien,Ajax Amsterdam,610,Midfielder,15000000,443829,J. Mokio,matched,False,True,True
+1071596,247,Dro Fernández,18,Spanien|Philippinen,Paris Saint-Germain,583,Midfielder,15000000,,,unmatched,False,False,False
+1200427,248,Alexis Vossah,18,Frankreich|Togo,FC Toulouse,415,Midfielder,15000000,514464,A. Vossah,matched,False,True,True
+994536,249,Claudio Echeverri,20,Argentinien,Benfica Lissabon,294,Midfielder,15000000,414385,C. Echeverri,matched,False,True,True
+1170286,250,Darryl Bakola,18,Frankreich|Kongo,US Sassuolo,6574,Midfielder,15000000,455245,D. Bakola,matched,False,True,True
+620295,251,Mio Backhaus,22,Deutschland|Japan,SC Freiburg,60,Goalkeeper,15000000,329578,M. Backhaus,matched,False,True,True
+1058368,252,Francesco Camarda,18,Italien,AC Mailand,5,Attacker,15000000,436260,F. Camarda,matched,False,True,True
+955356,253,Saïmon Bouabré,20,Frankreich|Elfenbeinküste,Al-Hilal SFC,1114,Midfielder,15000000,412711,Saïmon Bouabré,matched,False,True,True
+944570,254,Vasilije Adžić,20,Montenegro,US Sassuolo,6574,Midfielder,15000000,339872,Vasilije Adžić,matched,False,True,True
+911224,255,Alessandro Romano,20,Italien|Schweiz,Cagliari Calcio,1390,Midfielder,15000000,394183,A. Romano,matched,False,True,True
+1453066,256,Carlos Macià,18,Spanien,FC Villarreal,1050,Midfielder,15000000,548734,C. Macia,matched,False,False,False
+1130445,257,Abdoul Koné,21,Frankreich|Elfenbeinküste,RB Leipzig,23826,Defender,15000000,293402,Amadou Kone,matched,True,False,False
+1005240,258,Christian Mawissa,21,Frankreich|DR Kongo,AS Monaco,162,Defender,15000000,,,unmatched,False,False,False
+1061336,259,Pau Navarro,21,Spanien,FC Villarreal,1050,Defender,15000000,342972,Pablo Navarro,matched,True,False,False
+743598,260,Ângelo,21,Brasilien,Al-Nassr FC,18544,Attacker,15000000,287420,Angelo Tiago,matched,False,False,False
+955448,261,Tidiam Gomis,20,Frankreich|Senegal,RB Leipzig,23826,Attacker,15000000,383665,T. Gomis,matched,False,True,True
+683620,262,Antoni Milambo,21,Niederlande|DR Kongo,FC Brentford,1148,Midfielder,15000000,319517,A. Milambo,matched,False,True,True
+1023191,263,George Hemmings,19,England,Aston Villa,405,Attacker,15000000,,,unmatched,False,False,False
+719673,264,Ben Gannon-Doak,21,Schottland,AFC Bournemouth,989,Attacker,15000000,343576,B. Doak,matched,False,True,True
+934527,265,Alieu Njie,21,Schweden|Gambia,AC Florenz,430,Attacker,15000000,383006,A. Njie,matched,False,True,True
+1233473,266,Arthur Dias,19,Brasilien,Athletico Paranaense,679,Defender,15000000,,,unmatched,False,False,False
+1279984,267,Lucas Herrington,19,Australien|Deutschland,Hull City,3008,Defender,15000000,426480,L. Herrington,matched,False,True,True
+710886,268,Leo Sauer,20,Slowakei,VfB Stuttgart,79,Attacker,15000000,,,unmatched,False,False,False
+937955,269,Héctor Fort,20,Spanien,Real Sociedad San Sebastián,681,Defender,15000000,386859,Héctor Fort,matched,False,True,True
+956920,270,Nestory Irankunda,20,Australien|Tansania,Sporting Lissabon,336,Attacker,15000000,338014,N. Irankunda,matched,False,True,True
+1119009,271,Kauã Elias,20,Brasilien,Shakhtar Donetsk,660,Attacker,15000000,,,unmatched,False,False,False
+1005583,272,Alysson,20,Brasilien,Aston Villa,405,Attacker,15000000,454958,Alysson,matched,False,True,True
+654234,273,Anton Kade,22,Deutschland,FC Augsburg,167,Midfielder,15000000,279993,A. Kade,matched,False,True,True
+842420,274,Nathan Saliba,22,Kanada|Haiti,FC Villarreal,1050,Midfielder,15000000,294824,N. Saliba,matched,False,True,True
+1166473,275,Raphaël Le Guen,20,Frankreich,Stade Brest 29,3911,Defender,15000000,498791,R. Le Guen,matched,False,True,True
+1016015,276,Ngal'ayel Mukau,22,DR Kongo|Belgien,LOSC Lille,1082,Midfielder,15000000,375598,N. Mukau,matched,False,True,True
+1112449,277,Tiago Gabriel,21,Portugal,US Lecce,1005,Defender,15000000,,,unmatched,False,False,False
+918414,278,Paris Brunner,20,Deutschland|DR Kongo,AS Monaco,162,Attacker,15000000,386276,Paris Josua  Brunner,matched,False,True,True
+923504,279,Sindre Walle Egeli,20,Norwegen,Ipswich Town,677,Attacker,15000000,342654,S. Egeli,matched,False,True,True
+1301775,280,Jan Virgili,20,Spanien,Club Brügge,2282,Attacker,15000000,491248,Jan Virgili,matched,False,True,True
+994389,281,Winsley Boteli,20,Schweiz|DR Kongo,FC Sion,321,Attacker,15000000,394180,Winsley Boteli Mokango,matched,False,True,True
+1241207,282,Tylel Tati,18,Frankreich|Senegal,FC Nantes,995,Defender,15000000,206318,Tati,matched,True,False,False
+958937,283,João Simões,19,Portugal,Sporting Lissabon,336,Midfielder,15000000,400509,João Simões,matched,False,True,True
+1245948,284,Jeremy Monga,17,England|Sambia,Swansea City,2288,Attacker,15000000,460853,J. Monga,matched,False,True,True
+728733,285,Brooke Norton-Cuffy,22,England|Dominica,Hull City,3008,Defender,15000000,284570,B. Norton-Cuffy,matched,False,True,True
+990637,286,Zachary Athekame,21,Schweiz|Nigeria,Olympique Lyon,1041,Defender,15000000,,,unmatched,False,False,False
+985806,287,Alex Freeman,22,Vereinigte Staaten,FC Villarreal,1050,Defender,15000000,355994,A. Freeman,matched,False,True,True
+646707,288,Wouter Goes,22,Niederlande,AZ Alkmaar,1090,Defender,15000000,338839,W. Goes,matched,False,True,True
+1187942,289,Khalis Merah,19,Frankreich|Algerien,Olympique Lyon,1041,Midfielder,15000000,,,unmatched,False,False,False
+1088199,290,Arsène Kouassi,22,Burkina Faso|Elfenbeinküste,FC Lorient,1158,Defender,15000000,,,unmatched,False,False,False
+1119447,291,Christopher Bonsu Baah,21,Ghana,Al-Qadsiah FC,26069,Attacker,14000000,,,unmatched,False,False,False
+1100642,292,Yusuf Akçiçek,20,Türkei,Al-Hilal SFC,1114,Defender,14000000,412703,Yusuf Akçiçek,matched,False,True,True
+895334,293,Yarek Gąsiorowski,21,Spanien|Polen,PSV Eindhoven,383,Defender,14000000,361385,Yarek Gasiorowski,matched,False,True,True
+1228231,294,Juan Rodríguez,21,Uruguay,Cagliari Calcio,1390,Defender,14000000,,,unmatched,False,False,False
+1228194,295,Álvaro Montoro,19,Argentinien|Italien,Botafogo Rio de Janeiro,537,Attacker,14000000,,,unmatched,False,False,False
+743122,296,Kyriani Sabbe,21,Belgien,Club Brügge,2282,Defender,13000000,301322,K. Sabbe,matched,False,True,True
+930571,297,Oscar Gloukh,22,Israel,Ajax Amsterdam,610,Midfielder,13000000,361488,O. Gloukh,matched,True,False,False
+881297,298,Adam Daghim,21,Dänemark,TSG 1899 Hoffenheim,533,Attacker,13000000,,,unmatched,False,False,False
+1083070,299,Alisson,21,Brasilien,Shakhtar Donetsk,660,Attacker,13000000,236083,Alisson Jesús,matched,False,False,False
+1113451,300,Kojo Oppong,22,Ghana,Fenerbahce,36,Defender,12000000,404172,K. Peprah Oppong,matched,False,True,True
+709957,301,Álex Valle,22,Spanien,Como 1907,1047,Defender,12000000,336560,Álex Valle,matched,False,True,True
+1111777,302,Sadibou Sané,22,Senegal,AS Monaco,162,Defender,12000000,428084,Sadibou Sané,matched,False,True,True
+854097,303,Stefan Džodić,21,Serbien|Frankreich,UD Almería,3302,Midfielder,12000000,342228,S. Džodić,matched,False,True,True
+777005,304,Mert Kömür,21,Deutschland|Türkei,FC Augsburg,167,Midfielder,12000000,348888,M. Kömür,matched,False,True,True
+904974,305,Noël Aséko,21,Deutschland|Äquatorialguinea,Eintracht Frankfurt,24,Midfielder,12000000,342171,N. Aséko Nkili,matched,False,True,True
+1083207,306,Jonathan Jesus,22,Brasilien,EC Cruzeiro Belo Horizonte,609,Defender,12000000,,,unmatched,False,False,False
+863759,307,Bruno Ogbus,20,Schweiz|Nigeria,SC Freiburg,60,Defender,12000000,,,unmatched,False,False,False
+922563,308,Oliver Scarles,20,England,West Ham United,379,Defender,12000000,327730,O. Scarles,matched,False,True,True
+951579,309,Saël Kumbedi,21,Frankreich|DR Kongo,VfL Wolfsburg,82,Defender,12000000,334914,S. Kumbedi,matched,False,True,True
+919515,310,Jeanuël Belocian,21,Frankreich|Guadeloupe,Racing Santander,630,Defender,12000000,343316,J. Belocian,matched,False,True,True
+709969,311,Ilias Akhomach,22,Marokko|Spanien,FC Villarreal,1050,Attacker,12000000,,,unmatched,False,False,False
+1110406,312,Ibrahim Osman,21,Ghana,Brighton & Hove Albion,1237,Attacker,12000000,293643,I. Osman,matched,False,True,True
+741258,313,Sergi Domínguez,21,Spanien,GNK Dinamo Zagreb,419,Defender,12000000,286316,Samuel Tarife Domínguez,matched,True,False,False
+708454,314,Romeo Vermant,22,Belgien,Club Brügge,2282,Attacker,12000000,271276,R. Vermant,matched,False,True,True
+671669,315,Noah Saviolo,22,Portugal|Belgien,Trabzonspor,449,Attacker,12000000,454973,N. Saviolo,matched,False,True,True
+847278,316,Karim Konaté,22,Elfenbeinküste,FC Red Bull Salzburg,409,Attacker,12000000,331865,K. Konaté,matched,False,True,True
+1089144,317,Gabriel Carvalho,19,Brasilien,Shakhtar Donetsk,660,Attacker,12000000,,,unmatched,False,False,False
+1103958,318,Prosper Peter,19,Frankreich|Nigeria,Angers SCO,1420,Attacker,12000000,29433,Peter Odemwingie,matched,False,False,False
+1095107,319,Noah Fernandez,18,Belgien|Jamaika,PSV Eindhoven,383,Midfielder,12000000,,,unmatched,False,False,False
+1089958,320,Gabriel Bontempo,21,Brasilien,FC Santos,221,Midfielder,12000000,,,unmatched,False,False,False
+950393,321,Viery,21,Brasilien,AC Florenz,430,Defender,12000000,424277,Viery,matched,False,True,True
+998101,322,Alex Tóth,21,Ungarn,AFC Bournemouth,989,Midfielder,12000000,299289,A. Tóth,matched,True,False,False
+1046867,323,Jan Ziółkowski,21,Polen,AC Monza,2919,Defender,12000000,,,unmatched,False,False,False
+800948,324,Jan-Carlo Simić,21,Serbien|Deutschland,Al-Ittihad Club,8023,Defender,12000000,371910,J. Šimić,matched,False,True,True
+938158,325,Marc Guiu,20,Spanien,RB Leipzig,23826,Attacker,12000000,392270,Marc Guiu,matched,False,True,True
+935480,326,Martim Fernandes,20,Portugal,FC Porto,720,Defender,12000000,,,unmatched,False,False,False
+1086258,327,Souza,20,Brasilien,FC Porto,720,Defender,12000000,,,unmatched,False,False,False
+667517,328,Jordan James,22,Wales|England,Wolverhampton Wanderers,543,Midfielder,12000000,102214,J. James,matched,False,False,False
+1186245,329,Víctor Valdepeñas,20,Spanien,AC Florenz,430,Defender,12000000,,,unmatched,False,False,False
+1371793,330,Paul Mendy,19,Senegal,Cagliari Calcio,1390,Attacker,12000000,510686,P. Mendy,matched,False,True,True
+980787,331,Edvin Austbø,21,Norwegen,West Ham United,379,Attacker,12000000,,,unmatched,False,False,False
+668235,332,Marlon Gomes,22,Brasilien,Shakhtar Donetsk,660,Midfielder,12000000,77196,Michele Gomes,matched,False,False,False
+1074584,333,Keny Arroyo,20,Ecuador,EC Cruzeiro Belo Horizonte,609,Attacker,12000000,385458,K. Arroyo,matched,True,False,False
+903666,334,Ethan Mbappé,19,Frankreich|Kamerun,LOSC Lille,1082,Attacker,12000000,386287,E. Mbappé,matched,False,True,True
+929943,335,Francis Onyeka,19,Deutschland|Nigeria,SV 07 Elversberg,64,Midfielder,12000000,392254,Francis-Ikechukwu Onyeka,matched,False,True,True
+1322355,336,Tomás Aranda,19,Argentinien,CA Boca Juniors,189,Midfielder,12000000,,,unmatched,False,False,False
+1188619,337,Alessio Cacciamani,19,Italien,FC Turin,416,Midfielder,12000000,,,unmatched,False,False,False
+947360,338,Kassoum Ouattara,22,Elfenbeinküste|Frankreich,Besiktas JK,114,Defender,12000000,333137,K. Ouattara,matched,False,True,True
+991800,339,Luís Guilherme,20,Brasilien,Sporting Lissabon,336,Attacker,12000000,,,unmatched,False,False,False
+1074053,340,Matviy Ponomarenko,20,Ukraine,Dynamo Kyiv,338,Attacker,12000000,395550,M. Ponomarenko,matched,False,True,True
+983989,341,Facundo Buonanotte,21,Argentinien|Italien,FC Elche,1531,Midfielder,12000000,311334,F. Buonanotte,matched,False,True,True
+1061975,342,Mathias de Amorim,21,Portugal|Frankreich,FC Famalicão,3329,Midfielder,12000000,356035,Mathias De Amorim,matched,False,True,True
+948272,343,César Palacios,22,Spanien,FC Fulham,931,Midfielder,12000000,386306,César Palacios,matched,False,True,True
+926309,344,Shea Lacey,19,England|Irland,Manchester United,985,Attacker,12000000,557462,S. Lacey,matched,False,True,True
+1007383,345,Zavier Gozo,19,Vereinigte Staaten|Elfenbeinküste,Crystal Palace,873,Attacker,12000000,412227,Z. Gozo,matched,False,True,True
+692737,346,Aljoscha Kemlein,22,Deutschland,1.FC Union Berlin,89,Midfielder,12000000,327831,A. Kemlein,matched,False,True,True
+655021,347,Kamiel Van de Perre,22,Belgien,Union Saint-Gilloise,3948,Midfielder,11000000,340574,K. Van de Perre,matched,False,True,True
+1219752,348,Isaque,19,Brasilien,Shakhtar Donetsk,660,Midfielder,11000000,463988,Isaque,matched,False,True,True
+1138089,349,Santiago Beltrán,22,Argentinien|Italien,CA River Plate,209,Goalkeeper,11000000,414525,S. Beltrán,matched,False,True,True
+849582,350,Agustín Giay,22,Argentinien,SE Palmeiras São Paulo,1023,Defender,11000000,,,unmatched,False,False,False
+1186789,351,Kyllian Antonio,18,Frankreich|Guadeloupe,RC Lens,826,Defender,10000000,,,unmatched,False,False,False
+1275068,352,Kauã Prates,18,Brasilien,Borussia Dortmund,16,Defender,10000000,507692,Kauã Prates,matched,False,False,False
+1262996,353,Jorge Salinas,19,Spanien,Racing Santander,630,Defender,10000000,482469,Jorge Salinas,matched,False,True,True
+1007295,354,Wojciech Mońka,19,Polen,Lech Posen,238,Defender,10000000,429408,W. Mońka,matched,False,True,True
+1045852,355,Louey Ben Farhat,20,Deutschland|Tunesien,Karlsruher SC,48,Attacker,10000000,,,unmatched,False,False,False
+1004834,356,George Ilenikhena,20,Nigeria|Frankreich,Al-Ittihad Club,8023,Attacker,10000000,395040,G. Ilenikhena,matched,False,True,True
+1001305,357,David Moses,22,Nigeria,SK Slavia Prag,62,Midfielder,10000000,400679,D. Moses,matched,False,True,True
+931160,358,Djaoui Cissé,22,Frankreich|Mali,FC Stade Rennes,273,Midfielder,10000000,343792,D. Cissé,matched,False,True,True
+707450,359,Lorenzo Amatucci,22,Italien,Deportivo A Coruña,897,Midfielder,10000000,346865,L. Amatucci,matched,False,True,True
+948273,360,Mario Martín,22,Spanien,FC Getafe,3709,Midfielder,10000000,,,unmatched,False,False,False
+1067225,361,Taras Mykhavko,21,Ukraine,Dynamo Kyiv,338,Defender,10000000,385027,T. Mykhavko,matched,False,True,True
+1145504,362,Aarón Anselmino,21,Argentinien,FC Chelsea,631,Defender,10000000,422780,A. Anselmino,matched,False,True,True
+1176345,363,Mahamadou Nagida,21,Kamerun,FC Stade Rennes,273,Defender,10000000,438281,M. Nagida,matched,False,True,True
+926763,364,Chuki,22,Spanien,SV Werder Bremen,86,Midfielder,10000000,,,unmatched,False,False,False
+1045972,365,Mario Dorgeles,22,Elfenbeinküste,SC Braga,1075,Midfielder,10000000,380434,M. Dorgeles,matched,False,True,True
+875337,366,Demir Ege Tıknaz,22,Türkei,SC Braga,1075,Midfielder,10000000,,,unmatched,False,False,False
+957241,367,Elijah Dijkstra,20,Niederlande|Curacao,AZ Alkmaar,1090,Defender,10000000,370475,E. Dijkstra,matched,False,True,True
+1121298,368,Juma Bah,20,Sierra Leone,FC Augsburg,167,Defender,10000000,,,unmatched,False,False,False
+932187,369,Sascha Britschgi,20,Schweiz|Kamerun,Parma Calcio 1913,130,Defender,10000000,499380,S. Britschgi,matched,False,True,True
+997947,370,Otávio,20,Brasilien,EC Cruzeiro Belo Horizonte,609,Goalkeeper,10000000,360306,Otávio Eleodoro Rezende Costa,matched,False,True,True
+680218,371,Matthieu Epolo,21,DR Kongo|Belgien,Standard Lüttich,3057,Goalkeeper,10000000,314509,M. Epolo,matched,False,True,True
+800946,372,Dennis Seimen,20,Deutschland|Rumänien,VfB Stuttgart,79,Goalkeeper,10000000,327993,D. Seimen,matched,False,True,True
+865414,373,Kirill Glebov,21,Russland,ZSKA Moskau,2410,Attacker,10000000,,,unmatched,False,False,False
+1236853,374,Edmund Baidoo,20,Ghana,FC Red Bull Salzburg,409,Attacker,10000000,,,unmatched,False,False,False
+916623,375,Keisuke Goto,21,Japan,SC Freiburg,60,Attacker,10000000,375930,K. Goto,matched,False,True,True
+967319,376,Romain Esse,21,England|Elfenbeinküste,FC Millwall,1028,Attacker,10000000,,,unmatched,False,False,False
+955281,377,Nhoa Sangui,20,Frankreich|Kongo,Paris FC,10004,Defender,10000000,389322,N. Sangui,matched,False,True,True
+1081219,378,Othmane Maamma,21,Marokko|Frankreich,FC Watford,1010,Attacker,10000000,399906,O. Maamma,matched,False,True,True
+1047280,379,Divine Mukasa,19,England|Litauen,West Ham United,379,Midfielder,10000000,380681,D. Mukasa,matched,False,True,True
+952771,380,Adem Avdic,19,Serbien,Roter Stern Belgrad,159,Defender,10000000,448027,A. Avdić,matched,False,False,False
+1231993,381,Adrian Lahdo,18,Schweden|Libanon,Como 1907,1047,Midfielder,10000000,459029,A. Lahdo,matched,False,True,True
+1074990,382,Luca Reggiani,18,Italien,Borussia Dortmund,16,Defender,10000000,480754,L. Reggiani,matched,False,True,True
+1134199,383,Daniel Banjaqui,18,Portugal|Guinea-Bissau,Benfica Lissabon,294,Defender,10000000,514215,Daniel Banjaqui,matched,False,True,True
+984964,384,Niccolò Fortini,20,Italien,FC Turin,416,Defender,10000000,437093,N. Fortini,matched,False,True,True
+925862,385,Esmir Bajraktarević,21,Bosnien-Herzegowina|Vereinigte Staaten,PSV Eindhoven,383,Attacker,10000000,329409,E. Bajraktarevic,matched,False,True,True
+955263,386,Kévin Pedro,20,DR Kongo|Frankreich,AS Saint-Étienne,618,Defender,10000000,,,unmatched,False,False,False
+745461,387,Luca Koleosho,22,Italien|Vereinigte Staaten,Paris FC,10004,Attacker,10000000,,,unmatched,False,False,False
+1063292,388,Deniz Gül,22,Türkei|Schweden,Galatasaray,141,Attacker,10000000,,,unmatched,False,False,False
+1297673,389,Believe Munongo,17,Frankreich|DR Kongo,FC Metz,347,Midfielder,10000000,514248,B. Munongo,matched,False,False,False
+1056966,390,Peio Canales,21,Spanien,Athletic Bilbao,621,Midfielder,10000000,437643,Peio Canales,matched,False,True,True
+1009732,391,Cavan Sullivan,17,Vereinigte Staaten|Deutschland,Philadelphia Union,25467,Midfielder,10000000,330514,C. O'Sullivan,matched,True,False,False
+744728,392,Arijon Ibrahimovic,20,Deutschland|Kosovo,FC Augsburg,167,Midfielder,10000000,327897,A. Ibrahimović,matched,False,True,True
+923535,393,Jens Hjertø-Dahl,21,Norwegen,Hull City,3008,Midfielder,10000000,396407,J. Hjertø-Dahl,matched,False,True,True
+889435,394,Obed Vargas,21,Mexiko|Spanien,Atlético Madrid,13,Midfielder,10000000,313383,O. Vargas,matched,False,True,True
+743387,395,Stanis Idumbo,21,DR Kongo|Belgien,AS Monaco,162,Midfielder,10000000,340152,S. Idumbo-Muzambo,matched,False,True,True
+1236677,396,Milton Delgado,21,Argentinien,CA Boca Juniors,189,Midfielder,10000000,444116,Marc Delgado,matched,False,True,True
+799993,397,Ayoube Amaimouni-Echghouyab,21,Marokko|Spanien,Eintracht Frankfurt,24,Attacker,10000000,334309,Ayoube Amaimouni-Echghouyab,matched,False,True,True
+780817,398,Chupe,22,Spanien,FC Málaga,1084,Attacker,10000000,376401,Chupe,matched,False,True,True
+864112,399,Başar Önal,22,Türkei|Niederlande,LOSC Lille,1082,Attacker,10000000,360032,B. Önal,matched,False,True,True
+867357,400,Nacho Ferri,22,Spanien,Feyenoord Rotterdam,234,Attacker,10000000,353943,Nacho Ferri,matched,False,True,True
+960943,401,Adin Licina,19,Deutschland|Montenegro,US Cremonese,2239,Attacker,10000000,572479,A. Licina,matched,True,False,False
+1058363,402,Christian Comotto,18,Italien,AC Mailand,5,Midfielder,10000000,452330,C. Comotto,matched,False,True,True
+1220143,403,Luca Meirelles,19,Brasilien,Shakhtar Donetsk,660,Attacker,10000000,500094,Luca Meirelles,matched,False,True,True
+897510,404,Mihajlo Cvetković,19,Serbien,RSC Anderlecht,58,Attacker,10000000,,,unmatched,False,False,False
+1019174,405,Matte Smets,22,Belgien,KRC Genk,1184,Defender,10000000,377009,M. Smets,matched,False,True,True
+1045344,406,Artem Stepanov,19,Ukraine,FC Utrecht,200,Attacker,10000000,444975,Artem Stepanov,matched,False,True,True
+937729,407,Diogo Sousa,20,Portugal,Racing Straßburg,667,Midfielder,10000000,54793,Diostenes Rodrigues de Sousa,matched,False,False,False
+895606,408,Ognjen Ugresic,20,Serbien|Ungarn,PAOK Thessaloniki,1091,Midfielder,10000000,443803,O. Ugresić,matched,False,True,True
+911736,409,Sverre Nypan,19,Norwegen,Lommel SK,5026,Midfielder,10000000,323591,S. Nypan,matched,False,True,True
+1132634,410,Martial Tia,20,Mali,Stade Reims,1421,Midfielder,10000000,,,unmatched,False,False,False
+938156,411,Tommy Marqués,20,Spanien,SC Braga,1075,Midfielder,10000000,,,unmatched,False,False,False
+924857,412,Lennon Miller,20,Schottland,Udinese Calcio,410,Midfielder,10000000,343558,L. Miller,matched,False,True,True
+1047136,413,Cajetan Lenz,20,Deutschland|Schweiz,TSG 1899 Hoffenheim,533,Midfielder,10000000,418888,Cajetan Benjamin Lenz,matched,False,True,True
+988964,414,Mattia Liberali,19,Italien,Como 1907,1047,Midfielder,10000000,410396,M. Liberali,matched,False,True,True
+798043,415,Tom Rothe,22,Deutschland,1.FC Union Berlin,89,Defender,10000000,324957,T. Rothe,matched,False,True,True
+891998,416,Antoine Mendy,22,Senegal|Frankreich,OGC Nizza,417,Defender,10000000,313937,A. Mendy,matched,False,True,True
+1118873,417,Bartosz Mazurek,19,Polen,FC Red Bull Salzburg,409,Midfielder,10000000,442544,B. Mazurek,matched,False,True,True
+960463,418,Jacob Peter Hödl,19,Österreich,SK Sturm Graz,122,Midfielder,10000000,451425,Jacob Peter Hödl,matched,False,True,True
+1384266,419,Tobías Andrada,19,Argentinien,CA River Plate,209,Midfielder,10000000,516771,T. Andrada,matched,False,False,False
+1018035,420,Matias Siltanen,19,Finnland,Djurgårdens IF,1044,Midfielder,10000000,371254,M. Siltanen,matched,False,True,True
+974488,421,Pedro Morisco,22,Brasilien,Coritiba FC,776,Goalkeeper,9000000,,,unmatched,False,False,False
+942497,422,Jahmai Simpson-Pusey,21,England,1.FC Köln,3,Defender,9000000,200635,J. Pusey,matched,True,False,False
+1010854,423,Mathis Amougou,20,Frankreich|Kamerun,FC Toulouse,415,Midfielder,9000000,395762,M. Amougou,matched,False,True,True
+952779,424,Andrija Maksimovic,19,Serbien,RB Leipzig,23826,Midfielder,9000000,,,unmatched,False,False,False
+1108203,425,Min-su Kim,20,Südkorea,Glasgow Rangers,124,Attacker,9000000,,,unmatched,False,False,False
+849865,426,Mihailo Ivanović,21,Serbien|Kroatien,FC Millwall,1028,Attacker,9000000,368659,M. Ivanović,matched,False,True,True
+888023,427,Kevin Kelsy,22,Venezuela,Glasgow Rangers,124,Attacker,9000000,311016,K. Kelsy,matched,False,True,True
+1176295,428,Pape Moussa Fall,22,Senegal,FC Metz,347,Attacker,9000000,104067,Papa Fall,matched,True,False,False
+1297993,429,Ignacio Ovando,19,Argentinien,CA Rosario Central,1418,Defender,9000000,510091,Ignacio Ovando,matched,False,False,False
+1033919,430,Mahamadou Doumbia,22,Mali,Al-Ittihad Club,8023,Midfielder,9000000,383886,M. Doumbia,matched,True,False,False
+961046,431,Matheus Gonçalves,21,Brasilien,Al-Ahli SFC,18487,Attacker,9000000,,,unmatched,False,False,False
+707242,432,Badredine Bouanani,21,Algerien|Frankreich,Glasgow Rangers,124,Attacker,9000000,334879,B. Bouanani,matched,False,True,True
+1283311,433,Mikel Amondarain,21,Argentinien,FC Bologna,1025,Midfielder,8500000,426626,M. Amondarain,matched,False,True,True
+746833,434,Caleb Wiley,21,Vereinigte Staaten,Preston North End,466,Defender,8000000,265733,C. Wiley,matched,False,True,True
+1099668,435,Ousmane Diao,22,Senegal,FC Midtjylland,865,Defender,8000000,404026,O. Diao,matched,False,True,True
+856068,436,Jeyland Mitchell,22,Costa Rica,Racing Straßburg,667,Defender,8000000,297583,J. Mitchell,matched,False,True,True
+1004738,437,João Cruz,20,Brasilien,Athletico Paranaense,679,Midfielder,8000000,54783,Jean Paulo da Cruz,matched,False,False,False
+829838,438,Hennes Behrens,21,Deutschland,FC Augsburg,167,Defender,8000000,,,unmatched,False,False,False
+915421,439,Christian Zawieschitzky,19,Österreich,FC Red Bull Salzburg,409,Goalkeeper,8000000,445566,Christian Zawieschitzky,matched,False,True,True
+1178488,440,Idrissa Gueye,20,Senegal,Udinese Calcio,410,Attacker,8000000,434410,I. Gueye,matched,False,True,True
+1017261,441,Amin Chiakha,20,Algerien|Dänemark,Rosenborg BK,195,Attacker,8000000,393073,Amin Chiakha,matched,False,True,True
+961087,442,Pablo García,20,Spanien,Racing Santander,630,Attacker,8000000,,,unmatched,False,False,False
+1097113,443,Kaïl Boudache,20,Algerien|Frankreich,Olympique Lyon,1041,Attacker,8000000,405237,K. Boudache,matched,False,True,True
+1378320,444,Mbekezeli Mbokazi,21,Südafrika,Chicago Fire FC,432,Defender,8000000,510799,M. Mbokazi,matched,False,True,True
+1045124,445,Jay Robinson,19,England,AC Monza,2919,Attacker,8000000,154355,J. Robinson,matched,True,True,False
+1380311,446,Prince Amoako Junior,19,Ghana,FC Nordsjaelland,2778,Attacker,8000000,,,unmatched,False,False,False
+1011936,447,Kaye Furo,19,Belgien|Nigeria,FC Brentford,1148,Attacker,8000000,393193,Kaye Iyowuna Furo,matched,False,True,True
+1291699,448,Leonel Flores,19,Argentinien,CA Boca Juniors,189,Attacker,8000000,,,unmatched,False,False,False
+1066953,449,Mateo Chávez,22,Mexiko,AZ Alkmaar,1090,Defender,8000000,390002,M. Chávez,matched,False,True,True
+1069801,450,Olwethu Makhanya,22,Südafrika,Glasgow Rangers,124,Defender,8000000,392387,O. Makhanya,matched,False,True,True
+648032,451,James Abankwah,22,Irland|Ghana,Udinese Calcio,410,Defender,8000000,320335,J. Abankwah,matched,False,True,True
+820635,452,Costantino Favasuli,22,Italien,SSC Neapel,6195,Defender,8000000,348532,C. Favasuli,matched,False,True,True
+1160814,453,Rayan Fofana,20,Elfenbeinküste|Frankreich,Le Havre AC,738,Attacker,8000000,443579,R. Fofana,matched,False,True,True
+712117,454,Bobby Clark,21,England,Derby County,22,Midfielder,8000000,334729,B. Clark,matched,False,True,True
+1294399,455,Marli Salmon,17,England|Mauritius,FC Arsenal U21,9249,Defender,8000000,482903,M. Salmon,matched,False,True,True
+1058354,456,Matteo Palma,18,Italien|Deutschland,Udinese Calcio,410,Defender,8000000,422156,M. Palma,matched,False,True,True
+814976,457,Martin Adeline,22,Frankreich,Hamburger SV,41,Midfielder,8000000,278408,M. Adeline,matched,False,True,True
+960455,458,Valentin Zabransky,19,Österreich,FC Red Bull Salzburg,409,Defender,8000000,444437,Valentin Zabransky,matched,False,True,True
+1019173,459,Tibe De Vlieger,21,Belgien,KAA Gent,157,Midfielder,8000000,381830,T. De Vlieger,matched,False,True,True
+916430,460,Edoardo Motta,21,Italien,Lazio Rom,398,Goalkeeper,8000000,431413,E. Motta,matched,False,True,True
+747016,461,Sami Ouaissa,22,Niederlande|Marokko,PSV Eindhoven,383,Attacker,8000000,,,unmatched,False,False,False
+800995,462,Ro-Zangelo Daal,22,Niederlande|Curacao,AZ Alkmaar,1090,Attacker,8000000,,,unmatched,False,False,False
+654991,463,Samuel Mbangula,22,Belgien|DR Kongo,FC Bologna,1025,Attacker,8000000,346866,S. Mbangula,matched,False,True,True
+854885,464,Jovon Makama,22,England,Norwich City,1123,Attacker,8000000,326105,J. Makama,matched,False,True,True
+749560,465,Giovani,22,Brasilien,Al-Sadd SC,656,Attacker,8000000,438830,Giovani,matched,False,True,True
+659520,466,Bilal Nadir,22,Marokko|Frankreich,Hamburger SV,41,Midfielder,8000000,283216,B. Nadir,matched,False,True,True
+792331,467,Roony Bardghji,21,Schweden|Syrien,FC Barcelona,131,Attacker,8000000,338958,R. Bardghji,matched,False,True,True
+1460961,468,Jorge Domínguez,16,Spanien|Kongo,Atlético Madrileño,3679,Defender,8000000,529769,Jorge Domínguez,matched,False,False,False
+1220614,469,Ruan Pablo,18,Brasilien,EC Bahia,10010,Attacker,8000000,,,unmatched,False,False,False
+1200423,470,Rémi Himbert,18,Frankreich,Olympique Lyon,1041,Attacker,8000000,497617,R. Himbert,matched,False,False,False
+1054470,471,Julian Hall,18,Vereinigte Staaten|Polen,Red Bull New York,623,Attacker,8000000,,,unmatched,False,False,False
+1259085,472,Hamza Abdelkarim,18,Ägypten,FC Barcelona,131,Attacker,8000000,506384,Hamza Abdelkarim,matched,False,True,True
+1105549,473,Jesse Bisiwu,18,Belgien|Ghana,FC Barcelona,131,Attacker,8000000,426446,J. Bisiwu,matched,False,True,True
+1145064,474,Cyriaque Irié,21,Burkina Faso|Elfenbeinküste,SC Freiburg,60,Attacker,8000000,,,unmatched,False,False,False
+878150,475,Amario Cozier-Duberry,21,England|Montserrat,FC Middlesbrough,641,Attacker,8000000,,,unmatched,False,False,False
+1187640,476,Ryan McAidoo,18,England,Manchester City,281,Attacker,8000000,442048,R. McAidoo,matched,False,True,True
+875334,477,Semih Kılıçsoy,21,Türkei,Besiktas JK,114,Attacker,8000000,,,unmatched,False,False,False
+749559,478,Victor Hugo,22,Brasilien,Clube Atlético Mineiro,330,Midfielder,8000000,,,unmatched,False,False,False
+1104114,479,Anthony Dennis,22,Nigeria,Al-Jazira Club,2524,Midfielder,8000000,414142,A. Dennis,matched,False,True,True
+1089004,480,Soumaïla Diabaté,22,Mali,FC Red Bull Salzburg,409,Midfielder,8000000,403326,S. Diabaté,matched,False,True,True
+720948,481,Mika Baur,22,Deutschland,Celtic Glasgow,371,Midfielder,8000000,328035,M. Baur,matched,False,True,True
+922462,482,Lewis Koumas,21,Wales|England,FC Liverpool,31,Attacker,8000000,328107,L. Koumas,matched,False,True,True
+742521,483,Jhon Solís,22,Kolumbien,Birmingham City,337,Midfielder,8000000,306727,J. Solis,matched,False,True,True
+798929,484,Gvidas Gineitis,22,Litauen,FC Turin,416,Midfielder,8000000,343189,G. Gineitis,matched,False,True,True
+1193844,485,Adri Mehmeti,17,Vereinigte Staaten|Albanien,Red Bull New York,623,Midfielder,8000000,204237,A. Mehmeti,matched,True,False,False
+1194905,486,Abdellah Ouazane,17,Marokko|Niederlande,Ajax Amsterdam II,8817,Midfielder,8000000,,,unmatched,False,False,False
+1225933,487,Edoardo Biondini,17,Italien,FC Empoli,749,Midfielder,8000000,552672,E. Biondini,matched,False,False,False
+1208968,488,Djibril Coulibaly,18,Frankreich|Mali,OGC Nizza,417,Midfielder,8000000,500769,D. Coulibaly,matched,True,False,False
+1067168,489,Harry Howell,18,England,Leicester City,1003,Midfielder,8000000,392610,H. Howell,matched,False,True,True
+1125592,490,Elías Montiel,21,Mexiko,Atlas Guadalajara,8590,Midfielder,8000000,346904,E. Montiel,matched,True,False,False
+1078155,491,Louis Page,18,England,Leicester City,1003,Midfielder,8000000,437569,L. Page,matched,False,True,True
+1365897,492,Zé Lucas,18,Brasilien,EC Cruzeiro Belo Horizonte,609,Midfielder,8000000,,,unmatched,False,False,False
+986291,493,Andrija Bulatovic,19,Montenegro,RC Lens,826,Midfielder,8000000,394950,A. Bulatović,matched,False,True,True
+843595,494,Max Alleyne,21,England|Barbados,FC Burnley,1132,Defender,8000000,293168,Max Alleyne,matched,False,True,True
+1129198,495,Eivind Helland,21,Norwegen,FC Bologna,1025,Defender,8000000,416062,E. Helland,matched,False,True,True
+1497653,496,Bara Sapoko Ndiaye,18,Senegal,FC Bayern München,27,Midfielder,8000000,581422,B. Ndiaye,matched,False,False,False
+1053206,497,Oumar Camara,19,Frankreich|Mali,Vitória Guimarães SC,2420,Attacker,8000000,297853,O. Camara,matched,False,False,False
+987366,498,Aaron Bouwman,19,Niederlande|England,Ajax Amsterdam,610,Defender,8000000,453706,A. Bouwman,matched,False,True,True
+1077670,499,Axel Tape,19,Frankreich|Elfenbeinküste,UD Levante,3368,Defender,8000000,491103,A. Tape,matched,False,True,True
+1175298,500,Emanuele Lulli,19,Italien,AS Rom,12,Defender,8000000,494588,E. Lulli,matched,False,True,True
