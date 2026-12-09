@@ -1,7 +1,5 @@
 # Clean data (data/clean)
 
-Made by `make_clean_data.py` from the files in `data/interim`. No extra API requests.
-
 ## Files
 
 **players.csv**: one row per Transfermarkt player, all 500 from the top 500 U23 by market value.
